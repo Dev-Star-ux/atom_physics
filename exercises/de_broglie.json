@@ -1,0 +1,214 @@
+{
+  "moduleId": "de_broglie",
+  "title": "de Broglie Matter Waves — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "de Broglie wavelength is $\\lambda =$",
+      "choices": [
+        "2d sin $\\theta$",
+        "hf",
+        "e/m",
+        "h/p"
+      ],
+      "answer": 3,
+      "explain": "λ = h/p = h/(mv) non-relativistically.",
+      "reason": "de Broglie wavelength is $\\lambda =$. The other choices contradict this law or belong to a different experiment. Only one statement is the one de Broglie Matter Waves requires.",
+      "solution": "The required statement is: h/p. $\\lambda =$ h/p = h/(mv) non-relativistically."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Faster particles have ____ de Broglie wavelengths.",
+      "answer": "shorter",
+      "accept": [
+        "shorter",
+        "smaller",
+        "less"
+      ],
+      "explain": "λ ∝ 1/p.",
+      "reason": "Faster particles have ____ de Broglie wavelengths. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is shorter. $\\lambda \\propto 1/p$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If momentum doubles, $\\lambda$ becomes what factor of the original?",
+      "answer": 0.5,
+      "tolerance": 0.01,
+      "unit": "×",
+      "explain": "λ ∝ 1/p.",
+      "reason": "If momentum doubles, $\\lambda$ becomes what factor of the original. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $\\lambda \\propto 1/p$. The value is 0.5 $\\times$."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. de Broglie wavelength is $\\lambda$. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: e/m",
+        "The law requires: hf",
+        "The law requires: 2d sin $\\theta$",
+        "The law requires: $\\lambda =$ h/p = h/(mv) non-relativistically."
+      ],
+      "answer": 3,
+      "explain": "λ = h/p = h/(mv) non-relativistically.",
+      "reason": "Harder follow-up. de Broglie wavelength is $\\lambda$. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one de Broglie Matter Waves requires.",
+      "solution": "The law requires: $\\lambda =$ h/p = h/(mv) non-relativistically."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of de Broglie Matter Waves?",
+      "choices": [
+        "Because you only look for zero current, battery drift and galvanometer scale errors cancel out — that is why bridges are precise.",
+        "de Broglie (1924): every particle with momentum p has wavelength $\\lambda =$ h/p.",
+        "The energy diagram and spectrum strip are linked.",
+        "One photon frees at most one electron, and only if it carries more than the metal's work function $\\phi$."
+      ],
+      "answer": 1,
+      "explain": "de Broglie (1924): every particle with momentum p has wavelength λ = h/p.",
+      "reason": "The principle of de Broglie Matter Waves is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: de Broglie (1924): every particle with momentum p has wavelength $\\lambda =$ h/p."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in de Broglie Matter Waves?",
+      "choices": [
+        "2D overlay: curves agree at long $\\lambda$; classical shoots up in the UV while Planck rolls over.",
+        "Step through radiation, spectrum, and stability animations.",
+        "2D: traveling matter wave + $\\lambda(v)$ or $\\lambda(E)$ curve (green marker = now).",
+        "Widen d → fringes squeeze; raise $\\lambda$ → fringes spread."
+      ],
+      "answer": 2,
+      "explain": "2D: traveling matter wave + λ(v) or λ(E) curve (green marker = now).",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: 2D: traveling matter wave + $\\lambda(v)$ or $\\lambda(E)$ curve (green marker = now)."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In de Broglie Matter Waves, what does “Speed” change?",
+      "choices": [
+        "Lower work function → easier emission at the same temperature.",
+        "Rollers must sit roughly in 180-220 °C to permanently bond toner to paper.",
+        "Gaussian width in ångströms $(\\approx \\Delta x)$.",
+        "Higher speed → larger p → shorter de Broglie wavelength."
+      ],
+      "answer": 3,
+      "explain": "Higher speed → larger p → shorter de Broglie wavelength.",
+      "reason": "In de Broglie Matter Waves, what does “Speed” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one de Broglie Matter Waves requires.",
+      "solution": "The required statement is: Higher speed → larger p → shorter de Broglie wavelength."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does de Broglie Matter Waves actually require?",
+      "choices": [
+        "Because $W/(k_BT)$ is in the exponent, J is extremely sensitive to T; raising W instead strongly suppresses emission.",
+        "$\\lambda =$ h/p = h/(mv) non-relativistically.",
+        "One-to-one in the ideal Einstein picture.",
+        "$r_s = 10 \\cdot 10^0.65 \\approx 10 \\cdot 4.47 \\approx 44.7$ m."
+      ],
+      "answer": 1,
+      "explain": "λ = h/p = h/(mv) non-relativistically.",
+      "reason": "Which statement does de Broglie Matter Waves actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one de Broglie Matter Waves requires.",
+      "solution": "The required statement is: $\\lambda =$ h/p = h/(mv) non-relativistically."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches de Broglie Matter Waves?",
+      "choices": [
+        "Intensity raises the rate, not $KE_max$.",
+        "Every moving particle has wavelength $\\lambda =$ h/p.",
+        "Euler vs leapfrog vs RK4 on harmonic oscillator — energy drift.",
+        "Photomultiplier tubes amplify single photons through dynode cascades; solar cells convert light directly to electricity."
+      ],
+      "answer": 1,
+      "explain": "Every moving particle has wavelength λ = h/p.",
+      "reason": "Which description matches de Broglie Matter Waves? The other choices contradict this law or belong to a different experiment. Only one statement is the one de Broglie Matter Waves requires.",
+      "solution": "The required statement is: Every moving particle has wavelength $\\lambda =$ h/p."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "How does de Broglie Matter Waves use the measured law?",
+      "choices": [
+        "Rutherford's law says the count at each angle follows N $\\propto Z^{2}/sin^{4}(\\theta/2)$ — the only unknown is the nuclear charge Z.",
+        "de Broglie says $\\lambda$ and p are linked by one constant: h.",
+        "Each density gives a measured transmission fraction.",
+        "The AI receives noisy (frequency, KE) points from above-threshold measurements."
+      ],
+      "answer": 1,
+      "explain": "de Broglie says λ and p are linked by one constant: h.",
+      "reason": "How does de Broglie Matter Waves use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one de Broglie Matter Waves requires.",
+      "solution": "The required statement is: de Broglie says $\\lambda$ and p are linked by one constant: h."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which detail is true in de Broglie Matter Waves?",
+      "choices": [
+        "Each dot is a sampled point where the electron is likely to be found. Blue = $\\psi$ > 0, red = $\\psi$ < 0.",
+        "Localized mass m moving with momentum p. The glowing ribbon is its de Broglie matter wave $\\lambda =$ h/p.",
+        "Current in the coils creates B perpendicular to the beam, pushing electrons downward.",
+        "Negative plate completes the capacitor gap that deflects the beam."
+      ],
+      "answer": 1,
+      "explain": "Localized mass m moving with momentum p. The glowing ribbon is its de Broglie matter wave λ = h/p.",
+      "reason": "Which detail is true in de Broglie Matter Waves? The other choices contradict this law or belong to a different experiment. Only one statement is the one de Broglie Matter Waves requires.",
+      "solution": "The required statement is: Localized mass m moving with momentum p. The glowing ribbon is its de Broglie matter wave $\\lambda =$ h/p."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which claim does the principle of de Broglie Matter Waves make?",
+      "choices": [
+        "Because both electrodes are copper, bath concentration stays roughly steady — the idea behind electrorefining.",
+        "In electrostatic equilibrium, free charges on a hollow conductor rearrange until their field cancels any external field inside the cavity — $E_inside = 0$ for an ideal closed…",
+        "Electrons at eV energies have atomic-sized $\\lambda$ — the basis of diffraction and electron microscopy.",
+        "When an X-ray photon collides with a nearly free electron, the scattered photon emerges at angle $\\theta$ with a longer wavelength."
+      ],
+      "answer": 2,
+      "explain": "Electrons at eV energies have atomic-sized λ — the basis of diffraction and electron microscopy.",
+      "reason": "The principle of de Broglie Matter Waves is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Electrons at eV energies have atomic-sized $\\lambda$ — the basis of diffraction and electron microscopy."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab de Broglie Matter Waves?",
+      "choices": [
+        "The bottom strip is the same line opened up.",
+        "Reset to see a new noisy path.",
+        "Bottom plot is Einstein KE vs f.",
+        "3D: particle rides a glowing wave ribbon; yellow ticks mark one $\\lambda$."
+      ],
+      "answer": 3,
+      "explain": "3D: particle rides a glowing wave ribbon; yellow ticks mark one λ.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: 3D: particle rides a glowing wave ribbon; yellow ticks mark one $\\lambda$."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In de Broglie Matter Waves, what does “Kinetic energy” change?",
+      "choices": [
+        "Gas pressure between the electrodes — changes $p\\cdot d$ and thus $V_b$.",
+        "Sets v = $\\sqrt{2E/m}$. Higher E → shorter $\\lambda$.",
+        "Oscillation rate of the source.",
+        "Classical theory ties KE to brightness; experiment does not."
+      ],
+      "answer": 1,
+      "explain": "Sets v = √(2E/m). Higher E → shorter λ.",
+      "reason": "In de Broglie Matter Waves, what does “Kinetic energy” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one de Broglie Matter Waves requires.",
+      "solution": "The required statement is: Sets v = $\\sqrt{2E/m}$. Higher E → shorter $\\lambda$."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

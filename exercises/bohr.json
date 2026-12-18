@@ -1,0 +1,213 @@
+{
+  "moduleId": "bohr",
+  "title": "Bohr's Atomic Model — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Bohr postulated angular momentum quantization L =",
+      "choices": [
+        "n h",
+        "$n\\hbar$",
+        "only mvr = 0",
+        "$\\infty$"
+      ],
+      "answer": 1,
+      "explain": "L = nħ = nh/(2π).",
+      "reason": "Bohr postulated angular momentum quantization L =. The other choices contradict this law or belong to a different experiment. Only one statement is the one Bohr's Atomic Model requires.",
+      "solution": "The required statement is: $n\\hbar$. L = $n\\hbar = nh/(2\\pi)$."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Hydrogen level energies scale as $E_{n} \\propto -1/n$____.",
+      "answer": "2",
+      "accept": [
+        "2",
+        "^2"
+      ],
+      "explain": "Eₙ = −13.6/n² eV.",
+      "reason": "Hydrogen level energies scale as $E_{n} \\propto -1/n$____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is 2. $E_{n} = -13.6/n^{2}$ eV."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "Ground-state energy of H is -13.6 eV. For n=2, E in eV is?",
+      "answer": -3.4,
+      "tolerance": 0.05,
+      "unit": "eV",
+      "explain": "−13.6/4 = −3.4 eV.",
+      "reason": "Ground-state energy of H is -13.6 eV. For n=2, E in eV is. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. −13.6/4 = −3.4 eV. The value is -3.4 eV."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Bohr postulated angular momentum quantization L. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: $\\infty$",
+        "The law requires: L = $n\\hbar = nh/(2\\pi)$.",
+        "The law requires: only mvr = 0",
+        "The law requires: n h"
+      ],
+      "answer": 1,
+      "explain": "L = nħ = nh/(2π).",
+      "reason": "Harder follow-up. Bohr postulated angular momentum quantization L. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Bohr's Atomic Model requires.",
+      "solution": "The law requires: L = $n\\hbar = nh/(2\\pi)$. L = $n\\hbar = nh/(2\\pi)$."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Bohr's Atomic Model?",
+      "choices": [
+        "Solving the Schrödinger equation for hydrogen gives these clouds, the orbitals $\\psi_{nlm}$.",
+        "The Paschen curve is U-shaped: both very small and very large $p\\cdot d$ need higher voltage to strike.",
+        "Narrow pulses have broad spectra (uncertainty principle).",
+        "Bohr kept Rutherford's nucleus but added quantization: only certain orbits are allowed (principal quantum number n)."
+      ],
+      "answer": 3,
+      "explain": "Bohr kept Rutherford's nucleus but added quantization: only certain orbits are allowed (principal quantum number n).",
+      "reason": "The principle of Bohr's Atomic Model is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Bohr kept Rutherford's nucleus but added quantization: only certain orbits are allowed (principal quantum number n)."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Bohr's Atomic Model?",
+      "choices": [
+        "v = $\\sqrt{2\\cdot(e/m)\\cdot V_acc} \\cdot$ balance: v = E/B",
+        "E = $hc/\\lambda =$ W + $KE_photoelectron$",
+        "$r_n = n^{2} a_{0} \\cdot E_n = -13.6/n^{2}$ eV $\\cdot 1/\\lambda = R_H(1/n_{1}^{2} - 1/n_{2}^{2})$",
+        "P(x) = |$\\psi(x)$|$^{2} \\cdot \\Delta x \\Delta p \\ge \\hbar/2$"
+      ],
+      "answer": 2,
+      "explain": "r_n = n² a₀ · E_n = −13.6/n² eV · 1/λ = R_H(1/n₁² − 1/n₂²)",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Bohr's Atomic Model uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $r_n = n^{2} a_{0} \\cdot E_n = -13.6/n^{2}$ eV $\\cdot 1/\\lambda = R_H(1/n_{1}^{2} - 1/n_{2}^{2})$. $r_n = n^{2} a_{0} \\cdot E_n = -13.6/n^{2}$ eV · $1/\\lambda = R_H(1/n_{1}^{2} - 1/n_{2}^{2})$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Bohr's Atomic Model?",
+      "choices": [
+        "Reset to see a new noisy path.",
+        "Click a spectral line or change n — the electron jumps orbits and a photon flies out.",
+        "Co-60: HPGe shows two clean peaks; NaI may blend them.",
+        "At V $\\approx 54$ V the first peak is near $\\theta \\approx 50$° (Ni D $\\approx 218$ pm)."
+      ],
+      "answer": 1,
+      "explain": "Click a spectral line or change n — the electron jumps orbits and a photon flies out.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Click a spectral line or change n — the electron jumps orbits and a photon flies out."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Bohr's Atomic Model, what does “Principal quantum number n” change?",
+      "choices": [
+        "Height of the rod tip above the structure's peak.",
+        "Higher n → wider orbit, electron less tightly bound (less negative energy).",
+        "More photons per second → more ejected electrons, same max KE (quantum signature).",
+        "Harmonic oscillator angular frequency."
+      ],
+      "answer": 1,
+      "explain": "Higher n → wider orbit, electron less tightly bound (less negative energy).",
+      "reason": "In Bohr's Atomic Model, what does “Principal quantum number n” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Bohr's Atomic Model requires.",
+      "solution": "The required statement is: Higher n → wider orbit, electron less tightly bound (less negative energy)."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Bohr's Atomic Model actually require?",
+      "choices": [
+        "The law requires: Balance requires the two voltage-divider ratios to match: R3/(R1+R3) = Rx/(R2+Rx), which simplifies to $R1\\cdot Rx = R2\\cdot R3.$",
+        "The law requires: A glow discharge relies on a cold cathode and a large cathode-fall voltage to liberate electrons; an arc's cathode spot is hot enough for thermionic emission, so…",
+        "Repel each other (Coulomb barrier)",
+        "The law requires: L = $n\\hbar = nh/(2\\pi)$."
+      ],
+      "answer": 3,
+      "explain": "The law requires: L = nħ = nh/(2π).",
+      "reason": "Which statement does Bohr's Atomic Model actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Bohr's Atomic Model requires.",
+      "solution": "The law requires: L = $n\\hbar = nh/(2\\pi)$."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Bohr's Atomic Model?",
+      "choices": [
+        "Trial $\\psi(\\alpha)=e^-\\alpha x^{2}$ for HO ground state — minimise $\\langle H\\rangle$.",
+        "A hot gas makes bright lines.",
+        "Electrons sit on fixed circular orbits (n = 1, 2, 3…).",
+        "Source → shield → detector: $\\alpha/\\beta/\\gamma/n$ attenuation by lead, concrete, water, borated poly; live $I/I_{0}$ curve."
+      ],
+      "answer": 2,
+      "explain": "Electrons sit on fixed circular orbits (n = 1, 2, 3…).",
+      "reason": "Which description matches Bohr's Atomic Model? The other choices contradict this law or belong to a different experiment. Only one statement is the one Bohr's Atomic Model requires.",
+      "solution": "The required statement is: Electrons sit on fixed circular orbits (n = 1, 2, 3…)."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Bohr's Atomic Model use the measured law?",
+      "choices": [
+        "The AI scores a candidate $E_{0}$ by how well the theoretical dip pattern matches noisy (V, I) measurements.",
+        "Each spectral line corresponds to a transition between Bohr levels.",
+        "Orbital period depends on radius through $\\omega \\propto r^-1.5.$",
+        "Fringe spacing $\\Delta y = \\lambda L/d$ links wavelength, distance, and slit separation."
+      ],
+      "answer": 1,
+      "explain": "Each spectral line corresponds to a transition between Bohr levels.",
+      "reason": "How does Bohr's Atomic Model use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Bohr's Atomic Model requires.",
+      "solution": "The required statement is: Each spectral line corresponds to a transition between Bohr levels."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Bohr's Atomic Model?",
+      "choices": [
+        "Counts where ions land. The bar heights build the mass spectrum fingerprint.",
+        "Photons carry energy to the solar cell; intensity sets carrier rate.",
+        "Proton at the centre (hydrogen Z = 1).",
+        "Negative plate completes the capacitor gap that deflects the beam."
+      ],
+      "answer": 2,
+      "explain": "Proton at the centre (hydrogen Z = 1).",
+      "reason": "Which detail is true in Bohr's Atomic Model? The other choices contradict this law or belong to a different experiment. Only one statement is the one Bohr's Atomic Model requires.",
+      "solution": "The required statement is: Proton at the centre (hydrogen Z = 1)."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Bohr's Atomic Model make?",
+      "choices": [
+        "Classical wave theory says electron energy should grow with light intensity, any frequency should work if bright enough, and dim light needs time to accumulate energy.",
+        "The electron does not radiate while on one orbit.",
+        "After one half-life, about half remain; after two, about a quarter — with random statistical variation around that average.",
+        "The inner electron feels a charge of about Z-1, because the other K electron screens the nucleus."
+      ],
+      "answer": 1,
+      "explain": "The electron does not radiate while on one orbit.",
+      "reason": "The principle of Bohr's Atomic Model is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The electron does not radiate while on one orbit."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which picture fits Bohr's Atomic Model?",
+      "choices": [
+        "Build your own experiment: drag sources, nuclei, fields, shields, and detectors — connect them, run locally, and let the AI explain what is happening.",
+        "Classical wave predictions for the photoelectric effect are wrong on all three counts — compare them side by side with experiment and let an AI discover h.",
+        "Click a hydrogen spectral line to watch the electron jump down and emit a photon.",
+        "$\\partial u/\\partial t=D\\nabla^{2}u$ — hot pulse spreading in 1D or 2D."
+      ],
+      "answer": 2,
+      "explain": "Click a hydrogen spectral line to watch the electron jump down and emit a photon.",
+      "reason": "Which picture fits Bohr's Atomic Model? The other choices contradict this law or belong to a different experiment. Only one statement is the one Bohr's Atomic Model requires.",
+      "solution": "The required statement is: Click a hydrogen spectral line to watch the electron jump down and emit a photon."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

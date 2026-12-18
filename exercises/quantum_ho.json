@@ -1,0 +1,218 @@
+{
+  "moduleId": "quantum_ho",
+  "title": "Quantum Harmonic Oscillator — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "HO energy spacing is:",
+      "choices": [
+        "continuous",
+        "zero always",
+        "equally spaced $\\hbar\\omega$",
+        "like $1/n^{2}$"
+      ],
+      "answer": 2,
+      "explain": "Eₙ=(n+½)ℏω.",
+      "reason": "HO energy spacing is:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Quantum Harmonic Oscillator requires.",
+      "solution": "The required statement is: equally spaced $\\hbar\\omega$. $E_{n}=(n+\\frac{1}{2})\\hbar\\omega$."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Ground state HO energy is $E_{0} =$ ____ $\\hbar\\omega$.",
+      "answer": "1/2",
+      "accept": [
+        "1/2",
+        "0.5",
+        "½"
+      ],
+      "explain": "Zero-point energy ½ℏω.",
+      "reason": "Ground state HO energy is $E_{0} =$ ____ $\\hbar\\omega$. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is 1/2. Zero-point energy $\\frac{1}{2}\\hbar\\omega$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If $E_{0}=0.5$ and spacing is 1 (units $\\hbar\\omega)$, what is $E_{2}$?",
+      "answer": 2.5,
+      "tolerance": 0.01,
+      "unit": "ℏω",
+      "explain": "E₂=(2+½)=2.5.",
+      "reason": "If $E_{0}=0.5$ and spacing is 1 (units $\\hbar\\omega)$, what is $E_{2}$. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $E_{2}=(2+\\frac{1}{2})=2.5.$"
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. HO energy spacing is. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: zero always",
+        "The law requires: continuous",
+        "The law requires: $E_{n}=(n+\\frac{1}{2})\\hbar\\omega$.",
+        "The law requires: like $1/n^{2}$"
+      ],
+      "answer": 2,
+      "explain": "Eₙ=(n+½)ℏω.",
+      "reason": "Harder follow-up. HO energy spacing is. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Quantum Harmonic Oscillator requires.",
+      "solution": "The law requires: $E_{n}=(n+\\frac{1}{2})\\hbar\\omega$. $E_{n}=(n+\\frac{1}{2})\\hbar\\omega$."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Quantum Harmonic Oscillator?",
+      "choices": [
+        "This plotter mirrors MatterWaveX: choose particle, velocity or kinetic energy, non-relativistic or relativistic.",
+        "A prism bends each wavelength by a different amount, spreading the beam on a screen.",
+        "Wavefunctions are Hermite polynomials $\\times$ Gaussian.",
+        "Fourier modes decay exponentially — high k modes die fastest."
+      ],
+      "answer": 2,
+      "explain": "Wavefunctions are Hermite polynomials × Gaussian.",
+      "reason": "The principle of Quantum Harmonic Oscillator is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Wavefunctions are Hermite polynomials $\\times$ Gaussian."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Quantum Harmonic Oscillator?",
+      "choices": [
+        "KE = $e\\cdot V \\cdot$ dips at V = $n\\cdot E_{0}/e$",
+        "$N(\\theta) \\propto Z^{2} / sin^{4}(\\theta/2) \\cdot$ b = $(D/2)\\cdot cot(\\theta/2)$",
+        "r = $\\sqrt{2\\cdot m\\cdot V }$ q) / B → r $\\propto \\sqrt{m}$",
+        "$E_{n}=(n+\\frac{1}{2})\\hbar\\omega \\cdot \\psi_{n} \\propto H_{n}(x)e^-x^{2}/2$"
+      ],
+      "answer": 3,
+      "explain": "Eₙ=(n+½)ℏω · ψₙ ∝ Hₙ(x)e^-x²/2",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Quantum Harmonic Oscillator uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $E_{n}=(n+\\frac{1}{2})\\hbar\\omega \\cdot \\psi_{n} \\propto H_{n}(x)e^-x^{2}/2$. $E_{n}=(n+\\frac{1}{2})\\hbar\\omega \\cdot \\psi_{n} \\propto H_{n}(x)e^-x^{2}/2.$"
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Quantum Harmonic Oscillator, what does “Level n” change?",
+      "choices": [
+        "Aluminium is 13. Copper is 29. Zinc is 30.",
+        "Higher D spreads heat faster (watch stability).",
+        "Energy eigenstate $\\psi_{n}$ of the harmonic oscillator.",
+        "h → 0 recovers classical Rayleigh-Jeans (UV catastrophe)."
+      ],
+      "answer": 2,
+      "explain": "Energy eigenstate ψₙ of the harmonic oscillator.",
+      "reason": "In Quantum Harmonic Oscillator, what does “Level n” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Quantum Harmonic Oscillator requires.",
+      "solution": "The required statement is: Energy eigenstate $\\psi_{n}$ of the harmonic oscillator. Energy eigenstate $\\psi_{n}$ of the harmonic oscillator."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Quantum Harmonic Oscillator actually require?",
+      "choices": [
+        "The law requires: Neutrons on fissile U-235 can induce fission; detectors count outgoing particles/energy.",
+        "Semiconductor HPGe peaks are far sharper than scintillator NaI peaks.",
+        "The law requires: $E_{n}=(n+\\frac{1}{2})\\hbar\\omega$.",
+        "dE/dx loss + straggling → lower centroid and larger FWHM."
+      ],
+      "answer": 2,
+      "explain": "The law requires: Eₙ=(n+½)ℏω.",
+      "reason": "Which statement does Quantum Harmonic Oscillator actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Quantum Harmonic Oscillator requires.",
+      "solution": "The law requires: $E_{n}=(n+\\frac{1}{2})\\hbar\\omega$."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Quantum Harmonic Oscillator?",
+      "choices": [
+        "An AI discovers $\\hbar$ from the product.",
+        "$\\psi_{n}(x)$ and |$\\psi$|$^{2}$ for n=0…6; $E_{n}=(n+\\frac{1}{2})\\hbar\\omega$.",
+        "Most go straight; rare kinks reveal a nucleus.",
+        "AllVisualizer-style lab: coloured photons hit a metal."
+      ],
+      "answer": 1,
+      "explain": "ψₙ(x) and |ψ|² for n=0…6; Eₙ=(n+½)ℏω.",
+      "reason": "Which description matches Quantum Harmonic Oscillator? The other choices contradict this law or belong to a different experiment. Only one statement is the one Quantum Harmonic Oscillator requires.",
+      "solution": "The required statement is: $\\psi_{n}(x)$ and |$\\psi$|$^{2}$ for n=0…6; $E_{n}=(n+\\frac{1}{2})\\hbar\\omega$. $\\psi_{n}(x)$ and |$\\psi$|$^{2}$ for n=0…6; $E_{n}=(n+\\frac{1}{2})\\hbar\\omega$."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Quantum Harmonic Oscillator make?",
+      "choices": [
+        "The tip concentrates the field (mild corona can bleed some charge), but the critical job is preferential attachment: a nearby strike prefers the rod’s low-impedance path to earth…",
+        "Born rule: you never see $\\psi$ itself — detections sample |$\\psi$|$^{2}$ one hit at a time.",
+        "Energies are equally spaced.",
+        "Major natural series (U-238, U-235, Th-232) are stored offline for classroom use."
+      ],
+      "answer": 2,
+      "explain": "Energies are equally spaced.",
+      "reason": "The principle of Quantum Harmonic Oscillator is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Energies are equally spaced."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to Quantum Harmonic Oscillator?",
+      "choices": [
+        "$E_{n}=(n+\\frac{1}{2})\\hbar\\omega \\cdot \\psi_{n} \\propto H_{n}(x)e^-x^{2}/2$",
+        "Given noisy $E_n$ measurements the AI scores candidate widths by how well they reproduce every level.",
+        "Wavefunctions are Hermite polynomials $\\times$ Gaussian.",
+        "Energy eigenstate $\\psi_{n}$ of the harmonic oscillator."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Quantum Harmonic Oscillator.",
+      "reason": "Three of these statements are facts of Quantum Harmonic Oscillator. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Given noisy $E_n$ measurements the AI scores candidate widths by how well they reproduce every level. That statement is not the law of Quantum Harmonic Oscillator."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which of these is about a different experiment, not Quantum Harmonic Oscillator?",
+      "choices": [
+        "$E_{n}=(n+\\frac{1}{2})\\hbar\\omega \\cdot \\psi_{n} \\propto H_{n}(x)e^-x^{2}/2$",
+        "$\\psi_{n}(x)$ and |$\\psi$|$^{2}$ for n=0…6; $E_{n}=(n+\\frac{1}{2})\\hbar\\omega$.",
+        "The newest electron is highlighted.",
+        "Energies are equally spaced."
+      ],
+      "answer": 2,
+      "explain": "That statement is not the law of Quantum Harmonic Oscillator.",
+      "reason": "Three of these statements are facts of Quantum Harmonic Oscillator. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: The newest electron is highlighted. That statement is not the law of Quantum Harmonic Oscillator."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which line is out of place for Quantum Harmonic Oscillator?",
+      "choices": [
+        "$E_{n}=(n+\\frac{1}{2})\\hbar\\omega \\cdot \\psi_{n} \\propto H_{n}(x)e^-x^{2}/2$",
+        "Energy eigenstate $\\psi_{n}$ of the harmonic oscillator.",
+        "Energies are equally spaced.",
+        "When that feedback sustains the avalanche, the gas breaks down — a self-maintained glow."
+      ],
+      "answer": 3,
+      "explain": "That statement is not the law of Quantum Harmonic Oscillator.",
+      "reason": "Three of these statements are facts of Quantum Harmonic Oscillator. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: When that feedback sustains the avalanche, the gas breaks down — a self-maintained glow. That statement is not the law of Quantum Harmonic Oscillator."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which claim is not part of Quantum Harmonic Oscillator?",
+      "choices": [
+        "$\\psi_{n}(x)$ and |$\\psi$|$^{2}$ for n=0…6; $E_{n}=(n+\\frac{1}{2})\\hbar\\omega$.",
+        "v = E/B = $2\\times10^{4} / 10^{-3} = 2\\times10^{7}$ m/s.",
+        "$E_{n}=(n+\\frac{1}{2})\\hbar\\omega \\cdot \\psi_{n} \\propto H_{n}(x)e^-x^{2}/2$",
+        "Wavefunctions are Hermite polynomials $\\times$ Gaussian."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Quantum Harmonic Oscillator.",
+      "reason": "Three of these statements are facts of Quantum Harmonic Oscillator. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: v = E/B = $2\\times10^{4} / 10^{-3} = 2\\times10^{7}$ m/s. That statement is not the law of Quantum Harmonic Oscillator."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

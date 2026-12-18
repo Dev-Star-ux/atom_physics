@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Ledger</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e6a322'/%3E%3Cpath d='M8 11h16M8 16h16M8 21h10' stroke='%231a1408' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="ledger.css?v=31">
+</head>
+<body data-page="dashboard">
+<div class="app">
+  <header id="nav"></header>
+  <main id="page" class="stack"></main>
+  <p class="foot">Saved in this browser.</p>
+</div>
+<dialog id="edit-dialog" aria-labelledby="edit-title">
+  <form id="edit-form">
+    <h3 id="edit-title">Edit item</h3>
+    <div class="photo-stage">
+      <img id="edit-thumb" alt="">
+      <p class="photo-empty" id="edit-empty">No picture</p>
+    </div>
+    <div class="photo-actions">
+      <label class="btn-quiet file-btn">Upload image<input name="image" type="file" accept="image/*"></label>
+      <button type="button" class="btn-danger" id="edit-clear" disabled>Remove image</button>
+    </div>
+    <input type="checkbox" name="clearImage" hidden>
+    <div class="edit-grid">
+      <label class="field name-field">Item<input name="name" maxlength="80" required autocomplete="off"></label>
+      <label class="field">Buy price<input name="cost" inputmode="decimal" required autocomplete="off"></label>
+      <label class="field">Sell price<input name="sell" inputmode="decimal" required autocomplete="off"></label>
+      <label class="field count-field">On hand<input name="count" inputmode="numeric" required autocomplete="off"></label>
+      <label class="field money-field">Money<select name="money"></select></label>
+      <label class="field category-field">Category<input name="category" maxlength="40" placeholder="Optional" autocomplete="off"></label>
+    </div>
+    <p class="form-error" id="edit-error" role="alert"></p>
+    <div class="dialog-actions">
+      <button type="button" class="btn-quiet" id="edit-cancel">Cancel</button>
+      <button type="submit" class="btn-gold">Save</button>
+    </div>
+  </form>
+</dialog>
+<div id="toast" class="toast" hidden role="status"></div>
+<noscript><p class="noscript">Turn on JavaScript. Ledger still runs from these files, with no server.</p></noscript>
+<script src="ledger.js?v=31"></script>
+</body>
+</html>

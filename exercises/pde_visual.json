@@ -1,0 +1,213 @@
+{
+  "moduleId": "pde_visual",
+  "title": "Reaction–Diffusion Patterns — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Gray-Scott is a ____ system.",
+      "choices": [
+        "algebraic",
+        "only Laplace",
+        "reaction-diffusion",
+        "only wave"
+      ],
+      "answer": 2,
+      "explain": "Coupled u,v with diffusion and reaction.",
+      "reason": "Gray-Scott is a ____ system. The other choices contradict this law or belong to a different experiment. Only one statement is the one Reaction–Diffusion Patterns requires.",
+      "solution": "The required statement is: reaction-diffusion. Coupled u,v with diffusion and reaction."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Turing patterns arise from diffusion-driven ____ instability.",
+      "answer": "spatial",
+      "accept": [
+        "spatial",
+        "pattern"
+      ],
+      "explain": "Uniform state becomes unstable to spatial modes.",
+      "reason": "Turing patterns arise from diffusion-driven ____ instability. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is spatial. Uniform state becomes unstable to spatial modes."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If F parameter increases feed rate (teaching), pattern activity generally?",
+      "answer": 0,
+      "tolerance": 0,
+      "unit": "",
+      "explain": "Selection: often more activity — teaching qualitative.",
+      "reason": "If F parameter increases feed rate (teaching), pattern activity generally. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. Selection: often more activity — teaching qualitative. The value is 0."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Gray-Scott is a ____ system. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: only Laplace",
+        "The law requires: only wave",
+        "The law requires: algebraic",
+        "The law requires: Coupled u,v with diffusion and reaction."
+      ],
+      "answer": 3,
+      "explain": "Coupled u,v with diffusion and reaction.",
+      "reason": "Harder follow-up. Gray-Scott is a ____ system. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Reaction–Diffusion Patterns requires.",
+      "solution": "The law requires: Coupled u,v with diffusion and reaction."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Reaction-Diffusion Patterns?",
+      "choices": [
+        "(1) Charge: a thin HV wire runs corona and ions attach to dust.",
+        "Coupled diffusion-reaction PDEs produce Turing patterns — spatial structure from instability of uniform state.",
+        "Laser printers use xerography on a photoconductive drum.",
+        "The series ends at stable lead-206."
+      ],
+      "answer": 1,
+      "explain": "Coupled diffusion-reaction PDEs produce Turing patterns — spatial structure from instability of uniform state.",
+      "reason": "The principle of Reaction–Diffusion Patterns is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Coupled diffusion-reaction PDEs produce Turing patterns — spatial structure from instability of uniform state."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Reaction-Diffusion Patterns?",
+      "choices": [
+        "B/A(A) peak $\\approx 8.8$ MeV at Fe $\\cdot \\Delta E$ from moving up the curve",
+        "$\\partial u/\\partial t = D_{u}\\nabla^{2}u - uv^{2} + F(1-u)$",
+        "PMT gain $\\approx \\delta^N \\cdot$ Solar: I $\\propto$ light intensity",
+        "$q\\cdot(V/d) = m\\cdot g$ → q = $m\\cdot g\\cdot d /$ V $\\cdot$ q = $n\\cdot e$"
+      ],
+      "answer": 1,
+      "explain": "∂u/∂t = Dᵤ∇²u − uv² + F(1−u)",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Reaction–Diffusion Patterns uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $\\partial u/\\partial t = D_{u}\\nabla^{2}u - uv^{2} + F(1-u)$. $\\partial u/\\partial t = D_{u}\\nabla^{2}u - uv^{2} +$ F(1−u)."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Reaction-Diffusion Patterns?",
+      "choices": [
+        "Radiation ON: electrons spiral inward, emitting light — atom collapses in ~$10^{-11}$ s classically.",
+        "Left: proton (red) / neutron (gray) before & after.",
+        "The picture exaggerates a shift that is a tiny fraction of a nanometre.",
+        "v-field heatmap evolves in time."
+      ],
+      "answer": 3,
+      "explain": "v-field heatmap evolves in time.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: v-field heatmap evolves in time."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Reaction-Diffusion Patterns, what does “Feed F” change?",
+      "choices": [
+        "Sets the ion energy. Higher V → wider arcs.",
+        "Gray-Scott feed rate. Higher F tends toward spots.",
+        "Higher voltage accelerates electrons harder, raising the secondary emission yield $\\delta$.",
+        "Faster gas flow means less time in the duct to drift onto a plate."
+      ],
+      "answer": 1,
+      "explain": "Gray–Scott feed rate. Higher F tends toward spots.",
+      "reason": "In Reaction-Diffusion Patterns, what does “Feed F” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Reaction–Diffusion Patterns requires.",
+      "solution": "The required statement is: Gray-Scott feed rate. Higher F tends toward spots."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Reaction-Diffusion Patterns actually require?",
+      "choices": [
+        "The law requires: Classical RJ $\\propto T/\\lambda^{4}$ diverges as $\\lambda$→0.",
+        "Coupled u,v with diffusion and reaction.",
+        "The law requires: Balancing gravity and electric force on charged drops yields e.",
+        "Supersaturated vapor condenses along ion trails."
+      ],
+      "answer": 1,
+      "explain": "Coupled u,v with diffusion and reaction.",
+      "reason": "Which statement does Reaction-Diffusion Patterns actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Reaction–Diffusion Patterns requires.",
+      "solution": "The required statement is: Coupled u,v with diffusion and reaction."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Reaction-Diffusion Patterns?",
+      "choices": [
+        "Each element emits a characteristic $K\\alpha$ X-ray.",
+        "Gray-Scott model — spots, stripes, coral presets.",
+        "Transient gas-gap breakdown at the Paschen voltage $V_b(p\\cdot d)$; RC relaxation oscillator charges a capacitor toward $V_supply$ and sparks over each time it reaches $V_b$, producing a…",
+        "Quantum mechanics puts them on exactly two spots: spin up and spin down."
+      ],
+      "answer": 1,
+      "explain": "Gray–Scott model — spots, stripes, coral presets.",
+      "reason": "Which description matches Reaction-Diffusion Patterns? The other choices contradict this law or belong to a different experiment. Only one statement is the one Reaction–Diffusion Patterns requires.",
+      "solution": "The required statement is: Gray-Scott model — spots, stripes, coral presets."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "In Reaction-Diffusion Patterns, what does “Kill k” change?",
+      "choices": [
+        "The uniform field approaching the cage from outside.",
+        "Sets the ion energy. Higher V → wider arcs.",
+        "Gray-Scott kill rate. Together with F it selects the pattern.",
+        "Angle between incident and scattered photon."
+      ],
+      "answer": 2,
+      "explain": "Gray–Scott kill rate. Together with F it selects the pattern.",
+      "reason": "In Reaction-Diffusion Patterns, what does “Kill k” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Reaction–Diffusion Patterns requires.",
+      "solution": "The required statement is: Gray-Scott kill rate. Together with F it selects the pattern."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Reaction-Diffusion Patterns?",
+      "choices": [
+        "Steam generator: heat exchanger; fluids do not mix.",
+        "Uniform state becomes unstable to spatial modes.",
+        "High-energy EM waves/photons.",
+        "Principal, angular, magnetic."
+      ],
+      "answer": 1,
+      "explain": "Uniform state becomes unstable to spatial modes.",
+      "reason": "Which full statement fits Reaction-Diffusion Patterns? The other choices contradict this law or belong to a different experiment. Only one statement is the one Reaction–Diffusion Patterns requires.",
+      "solution": "The required statement is: Uniform state becomes unstable to spatial modes."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "In Reaction-Diffusion Patterns, what does “Animation speed” change?",
+      "choices": [
+        "Width of the classically forbidden region.",
+        "Spin-lattice recovery — $M_z$ returns to $M_{0}$.",
+        "Hotter filament → bluer peak in the rainbow.",
+        "How many PDE steps run per frame."
+      ],
+      "answer": 3,
+      "explain": "How many PDE steps run per frame.",
+      "reason": "In Reaction-Diffusion Patterns, what does “Animation speed” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Reaction–Diffusion Patterns requires.",
+      "solution": "The required statement is: How many PDE steps run per frame."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Reaction-Diffusion Patterns?",
+      "choices": [
+        "Raising T (since $W/k_BT$ sits in the exponent)",
+        "Rx = $R2\\cdot R3 /$ R1 = (200 $\\times 150) / 100 = 300 \\Omega$.",
+        "stays at the original wavelength",
+        "Selection: often more activity — teaching qualitative."
+      ],
+      "answer": 3,
+      "explain": "Selection: often more activity — teaching qualitative.",
+      "reason": "Which of these is the law used in Reaction-Diffusion Patterns? The other choices contradict this law or belong to a different experiment. Only one statement is the one Reaction–Diffusion Patterns requires.",
+      "solution": "The required statement is: Selection: often more activity — teaching qualitative."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

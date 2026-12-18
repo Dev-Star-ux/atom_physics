@@ -1,0 +1,214 @@
+{
+  "moduleId": "cathode_ray",
+  "title": "Cathode Ray Tube — Thomson — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "In Thomson’s CRT, when the electric and magnetic forces on the beam cancel, the beam speed equals:",
+      "choices": [
+        "e/m",
+        "$\\sqrt{2eV/m}$ only, never E/B",
+        "B/E",
+        "E/B"
+      ],
+      "answer": 3,
+      "explain": "Force balance: eE = evB ⇒ v = E/B.",
+      "reason": "In Thomson’s CRT, when the electric and magnetic forces on the beam cancel, the beam speed equals:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Cathode Ray Tube — Thomson requires.",
+      "solution": "The required statement is: E/B. Force balance: eE = evB ⇒ v = E/B."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "The charge-to-mass ratio of the electron is written ____.",
+      "answer": "e/m",
+      "accept": [
+        "e/m",
+        "e / m",
+        "q/m"
+      ],
+      "explain": "Thomson measured e/m ≈ 1.76×10¹¹ C/kg.",
+      "reason": "The charge-to-mass ratio of the electron is written ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is e/m. Thomson measured e/m $\\approx 1.76\\times10^{11}$ C/kg."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If E = $2.0\\times10^{4}$ N/C and B = $1.0\\times10^{-3}$ T at balance, what is v in m/s?",
+      "answer": 20000000,
+      "tolerance": 100000,
+      "unit": "m/s",
+      "explain": "v = E/B = 2×10⁴ / 10⁻³ = 2×10⁷ m/s.",
+      "reason": "If E = $2.0\\times10^{4}$ N/C and B = $1.0\\times10^{-3}$ T at balance, what is v in m/s. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. v = E/B = $2\\times10^{4} / 10^{-3} = 2\\times10^{7}$ m/s. The value is 20000000 m/s."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. In Thomson’s CRT, when the electric and magnetic forces on the beam cancel, the beam speed equals. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: $\\sqrt{2eV/m}$ only, never E/B",
+        "The law requires: e/m",
+        "The law requires: Force balance: eE = evB ⇒ v = E/B.",
+        "The law requires: B/E"
+      ],
+      "answer": 2,
+      "explain": "Force balance: eE = evB ⇒ v = E/B.",
+      "reason": "Harder follow-up. In Thomson’s CRT, when the electric and magnetic forces on the beam cancel, the beam speed equals. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Cathode Ray Tube — Thomson requires.",
+      "solution": "The law requires: Force balance: eE = evB ⇒ v = E/B."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Cathode Ray Tube — Thomson?",
+      "choices": [
+        "The Fourier transform maps time ↔ frequency.",
+        "Light is neither purely wave nor purely particle.",
+        "Electrons boiled off the cathode are accelerated, then pass between charged plates (electric field, pushes up) and through magnetic coils (pushes down).",
+        "Heavier ions are harder to bend, so they travel a wider arc and land farther along the detector."
+      ],
+      "answer": 2,
+      "explain": "Electrons boiled off the cathode are accelerated, then pass between charged plates (electric field, pushes up) and through magnetic coils (pushes down).",
+      "reason": "The principle of Cathode Ray Tube — Thomson is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Electrons boiled off the cathode are accelerated, then pass between charged plates (electric field, pushes up) and through magnetic coils (pushes down)."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Cathode Ray Tube — Thomson?",
+      "choices": [
+        "$n\\lambda = 2d$ sin $\\theta \\cdot \\delta = 2d$ sin $\\theta$",
+        "v = $\\sqrt{2\\cdot(e/m)\\cdot V_acc} \\cdot$ balance: v = E/B",
+        "|$\\psi\\rangle = \\alpha$|$0\\rangle + \\beta$|$1\\rangle \\cdot$ P(0)=|$\\alpha$|$^{2} \\cdot$ H|$0\\rangle =$ |$+\\rangle$",
+        "V = a + (b)/(I) + (c + (d)/(I) )L (dV)/(dI) < 0"
+      ],
+      "answer": 1,
+      "explain": "v = √(2·(e/m)·V_acc) · balance: v = E/B",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Cathode Ray Tube — Thomson uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: v = $\\sqrt{2\\cdot(e/m)\\cdot V_acc} \\cdot$ balance: v = E/B."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Cathode Ray Tube — Thomson?",
+      "choices": [
+        "Gold dot = operating point on the I-V curve.",
+        "Read the three rows top to bottom.",
+        "The top one is the experiment.",
+        "Raise B until the beam is straight (forces balanced), then read e/m."
+      ],
+      "answer": 3,
+      "explain": "Raise B until the beam is straight (forces balanced), then read e/m.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Raise B until the beam is straight (forces balanced), then read e/m."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Cathode Ray Tube — Thomson, what does “Accelerating voltage” change?",
+      "choices": [
+        "Number of orbiting electrons.",
+        "Height of the rod tip above the structure's peak.",
+        "Target duration for the mass-time curve (not a wall-clock stopwatch).",
+        "Speeds up the electrons (higher = faster beam)."
+      ],
+      "answer": 3,
+      "explain": "Speeds up the electrons (higher = faster beam).",
+      "reason": "In Cathode Ray Tube — Thomson, what does “Accelerating voltage” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Cathode Ray Tube — Thomson requires.",
+      "solution": "The required statement is: Speeds up the electrons (higher = faster beam)."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Cathode Ray Tube — Thomson actually require?",
+      "choices": [
+        "energy is shared with a neutrino",
+        "The law requires: Photocells and detectors rely on photoemission / photoconduction.",
+        "The sharp point's field concentration can bleed off charge (mild corona) and reduce the chance a strike starts right at the structure; more importantly, the grounded rod offers…",
+        "Force balance: eE = evB ⇒ v = E/B."
+      ],
+      "answer": 3,
+      "explain": "Force balance: eE = evB ⇒ v = E/B.",
+      "reason": "Which statement does Cathode Ray Tube — Thomson actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Cathode Ray Tube — Thomson requires.",
+      "solution": "The required statement is: Force balance: eE = evB ⇒ v = E/B."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Cathode Ray Tube — Thomson?",
+      "choices": [
+        "Moseley used it to put the elements in order of Z, not weight.",
+        "Deflect an electron beam with electric and magnetic fields, and let an AI measure the electron's charge-to-mass ratio e/m.",
+        "Electrorefining cell: $Cu^{2+}$ deposits at the cathode, copper anode dissolves — Faraday's laws relate mass deposited to current and time.",
+        "Scintillation MCA spectrum: photopeak, Compton continuum & edge, backscatter, and energy resolution (FWHM)."
+      ],
+      "answer": 1,
+      "explain": "Deflect an electron beam with electric and magnetic fields, and let an AI measure the electron's charge-to-mass ratio e/m.",
+      "reason": "Which description matches Cathode Ray Tube — Thomson? The other choices contradict this law or belong to a different experiment. Only one statement is the one Cathode Ray Tube — Thomson requires.",
+      "solution": "The required statement is: Deflect an electron beam with electric and magnetic fields, and let an AI measure the electron's charge-to-mass ratio e/m."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Cathode Ray Tube — Thomson use the measured law?",
+      "choices": [
+        "The AI receives noisy (frequency, KE) points from above-threshold measurements.",
+        "Each diffraction peak links electron wavelength (from V) to scattering angle via Bragg's law.",
+        "The AI is given noisy (frequency, stopping-voltage) points.",
+        "The unknown here is one number: the electron's charge-to-mass ratio e/m."
+      ],
+      "answer": 3,
+      "explain": "The unknown here is one number: the electron's charge-to-mass ratio e/m.",
+      "reason": "How does Cathode Ray Tube — Thomson use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Cathode Ray Tube — Thomson requires.",
+      "solution": "The required statement is: The unknown here is one number: the electron's charge-to-mass ratio e/m."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Cathode Ray Tube — Thomson?",
+      "choices": [
+        "Collects electrons that survived inelastic collisions. Current drops at excitation thresholds.",
+        "Cold cathode emits electrons when struck — start of the discharge.",
+        "Heated cathode boils off electrons. They are accelerated toward the anode into a narrow beam.",
+        "Nearly free electron at rest before collision."
+      ],
+      "answer": 2,
+      "explain": "Heated cathode boils off electrons. They are accelerated toward the anode into a narrow beam.",
+      "reason": "Which detail is true in Cathode Ray Tube — Thomson? The other choices contradict this law or belong to a different experiment. Only one statement is the one Cathode Ray Tube — Thomson requires.",
+      "solution": "The required statement is: Heated cathode boils off electrons. They are accelerated toward the anode into a narrow beam."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Cathode Ray Tube — Thomson make?",
+      "choices": [
+        "A solar cell: photons at a p-n junction create e-h pairs swept to contacts, driving current through a load.",
+        "Röntgen (1895) found that cathode-ray tubes made nearby screens glow through opaque wrapping.",
+        "Thomson tuned the two forces to cancel — a straight beam means the electric and magnetic pushes are equal, which fixes the speed.",
+        "The Paschen curve is U-shaped: both very small and very large $p\\cdot d$ need higher voltage to strike."
+      ],
+      "answer": 2,
+      "explain": "Thomson tuned the two forces to cancel — a straight beam means the electric and magnetic pushes are equal, which fixes the speed.",
+      "reason": "The principle of Cathode Ray Tube — Thomson is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Thomson tuned the two forces to cancel — a straight beam means the electric and magnetic pushes are equal, which fixes the speed."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In Cathode Ray Tube — Thomson, what does “Deflection voltage (E)” change?",
+      "choices": [
+        "Electron beam current — more electrons → more X-rays.",
+        "Electrode separation — changes $p\\cdot d$ and thus $V_b$.",
+        "Electric field between the plates — deflects the beam up.",
+        "Sets v = $\\sqrt{2E/m}$. Higher E → shorter $\\lambda$."
+      ],
+      "answer": 2,
+      "explain": "Electric field between the plates — deflects the beam up.",
+      "reason": "In Cathode Ray Tube — Thomson, what does “Deflection voltage (E)” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Cathode Ray Tube — Thomson requires.",
+      "solution": "The required statement is: Electric field between the plates — deflects the beam up."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

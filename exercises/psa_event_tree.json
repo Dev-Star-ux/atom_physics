@@ -1,0 +1,82 @@
+{
+  "moduleId": "psa_event_tree",
+  "title": "Event trees — Exercises",
+  "choiceOrder": "shuffled-v1",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "From initiator to end state: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "Each path is an accident sequence. The paths that end in core damage are multiplied by the initiator frequency.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "Each path is an accident sequence. The paths that end in core damage are multiplied by the initiator frequency.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Each path is an accident sequence. The paths that end in core damage are multiplied by the initiator frequency."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "From initiator to end state: which statement belongs to this experiment?",
+      "choices": [
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function.",
+        "Each path is an accident sequence. The paths that end in core damage are multiplied by the initiator frequency.",
+        "The plant is safe whenever the reactor is shut down."
+      ],
+      "answer": 2,
+      "explain": "Each path is an accident sequence. The paths that end in core damage are multiplied by the initiator frequency.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Each path is an accident sequence. The paths that end in core damage are multiplied by the initiator frequency."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "From initiator to end state: which statement belongs to this experiment?",
+      "choices": [
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters.",
+        "The plant is safe whenever the reactor is shut down.",
+        "Each path is an accident sequence. The paths that end in core damage are multiplied by the initiator frequency."
+      ],
+      "answer": 3,
+      "explain": "Each path is an accident sequence. The paths that end in core damage are multiplied by the initiator frequency.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Each path is an accident sequence. The paths that end in core damage are multiplied by the initiator frequency."
+    },
+    {
+      "id": "q4",
+      "type": "selection",
+      "prompt": "From initiator to end state: which statement belongs to this experiment?",
+      "choices": [
+        "Each path is an accident sequence. The paths that end in core damage are multiplied by the initiator frequency.",
+        "The plant is safe whenever the reactor is shut down.",
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function."
+      ],
+      "answer": 0,
+      "explain": "Each path is an accident sequence. The paths that end in core damage are multiplied by the initiator frequency.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Each path is an accident sequence. The paths that end in core damage are multiplied by the initiator frequency."
+    },
+    {
+      "id": "q5",
+      "type": "selection",
+      "prompt": "From initiator to end state: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "Each path is an accident sequence. The paths that end in core damage are multiplied by the initiator frequency.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "Each path is an accident sequence. The paths that end in core damage are multiplied by the initiator frequency.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Each path is an accident sequence. The paths that end in core damage are multiplied by the initiator frequency."
+    }
+  ]
+}

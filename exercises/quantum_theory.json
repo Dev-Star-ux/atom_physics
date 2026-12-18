@@ -1,0 +1,215 @@
+{
+  "moduleId": "quantum_theory",
+  "title": "Quantum Theory — Photons & the Photoelectric Effect — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Quantum theory of light treats light as:",
+      "choices": [
+        "sound phonons",
+        "only continuous fields",
+        "massive electrons",
+        "photons of energy hf"
+      ],
+      "answer": 3,
+      "explain": "Einstein/Planck picture: discrete quanta.",
+      "reason": "Quantum theory of light treats light as:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Quantum Theory — Photons & the Photoelectric Effect requires.",
+      "solution": "The required statement is: photons of energy hf. Einstein/Planck picture: discrete quanta."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Photon energy is proportional to ____.",
+      "answer": "frequency",
+      "accept": [
+        "frequency",
+        "f",
+        "ν",
+        "nu"
+      ],
+      "explain": "E = hf.",
+      "reason": "Photon energy is proportional to ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is frequency. E = hf."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "How many photons of 2 eV equal 10 eV total energy?",
+      "answer": 5,
+      "tolerance": 0.01,
+      "unit": "",
+      "explain": "10/2 = 5.",
+      "reason": "How many photons of 2 eV equal 10 eV total energy. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. 10/2 = 5."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Quantum theory of light treats light as. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: only continuous fields",
+        "The law requires: Einstein/Planck picture: discrete quanta.",
+        "The law requires: massive electrons",
+        "The law requires: sound phonons"
+      ],
+      "answer": 1,
+      "explain": "Einstein/Planck picture: discrete quanta.",
+      "reason": "Harder follow-up. Quantum theory of light treats light as. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Quantum Theory — Photons & the Photoelectric Effect requires.",
+      "solution": "The law requires: Einstein/Planck picture: discrete quanta."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Quantum Theory — Photons & the Photoelectric Effect?",
+      "choices": [
+        "Electrons boiled off the cathode are accelerated, then pass between charged plates (electric field, pushes up) and through magnetic coils (pushes down).",
+        "$Av=\\lambda v$ defines special directions unchanged by A.",
+        "The chart of nuclides maps every nucleus by neutron number N (horizontal) and proton number Z (vertical).",
+        "Einstein's photon model: each photon carries energy $h\\nu$ and can free at most one electron."
+      ],
+      "answer": 3,
+      "explain": "Einstein's photon model: each photon carries energy hν and can free at most one electron.",
+      "reason": "The principle of Quantum Theory — Photons & the Photoelectric Effect is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Einstein's photon model: each photon carries energy $h\\nu$ and can free at most one electron."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Quantum Theory — Photons & the Photoelectric Effect?",
+      "choices": [
+        "Gold dot = operating point on the falling V-I curve.",
+        "Below threshold: photons arrive but no electrons.",
+        "Blue marker = elapsed time on the m-t line.",
+        "2D: Bloch sphere side view + FID plot."
+      ],
+      "answer": 1,
+      "explain": "Below threshold: photons arrive but no electrons.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Below threshold: photons arrive but no electrons."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "Which statement does Quantum Theory — Photons & the Photoelectric Effect actually require?",
+      "choices": [
+        "wA/Q = $0.08\\times4/0.5 = 0.64$; $\\eta = 1 -$ e^$(-0.64) \\approx 1 - 0.527 \\approx 0.473.$",
+        "Einstein/Planck picture: discrete quanta.",
+        "the same line with the magnet off",
+        "The law requires: P(x) = |$\\psi(x)$|$^{2}$."
+      ],
+      "answer": 1,
+      "explain": "Einstein/Planck picture: discrete quanta.",
+      "reason": "Which statement does Quantum Theory — Photons & the Photoelectric Effect actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Quantum Theory — Photons & the Photoelectric Effect requires.",
+      "solution": "The required statement is: Einstein/Planck picture: discrete quanta."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which description matches Quantum Theory — Photons & the Photoelectric Effect?",
+      "choices": [
+        "Build your own experiment: drag sources, nuclei, fields, shields, and detectors — connect them, run locally, and let the AI explain what is happening.",
+        "Light arrives as photons E = $h\\nu$.",
+        "Count rate vs distance (inverse square) and lead shielding — Poisson ticks on a teaching GM tube model.",
+        "QEntangle-style 2D lab: classical bits beside qubits — Bloch sphere, circuit, amplitudes, shot histogram, and hardware stack."
+      ],
+      "answer": 1,
+      "explain": "Light arrives as photons E = hν.",
+      "reason": "Which description matches Quantum Theory — Photons & the Photoelectric Effect? The other choices contradict this law or belong to a different experiment. Only one statement is the one Quantum Theory — Photons & the Photoelectric Effect requires.",
+      "solution": "The required statement is: Light arrives as photons E = $h\\nu$."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "How does Quantum Theory — Photons & the Photoelectric Effect use the measured law?",
+      "choices": [
+        "In the particle picture, photon energy is E = $h\\nu$ — one constant links every frequency.",
+        "Einstein's relation makes $KE_max$ a linear function of frequency with slope h/e.",
+        "For a Gaussian packet the product $\\Delta x\\cdot\\Delta p$ equals $\\hbar/2$ exactly.",
+        "The AI fits noisy $u(\\lambda)$ data by searching temperature — the inverse blackbody problem."
+      ],
+      "answer": 1,
+      "explain": "Einstein's relation makes KE_max a linear function of frequency with slope h/e.",
+      "reason": "How does Quantum Theory — Photons & the Photoelectric Effect use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Quantum Theory — Photons & the Photoelectric Effect requires.",
+      "solution": "The required statement is: Einstein's relation makes $KE_max$ a linear function of frequency with slope h/e."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which detail is true in Quantum Theory — Photons & the Photoelectric Effect?",
+      "choices": [
+        "Continuous: full rainbow. Gas lamp: sharp emission lines at fixed positions.",
+        "Single wavelength — needed for stable interference.",
+        "Lights up when $n\\lambda = 2d$ sin $\\theta$ — constructive interference.",
+        "Electrons bound by work function phi — need hf > phi to escape."
+      ],
+      "answer": 3,
+      "explain": "Electrons bound by work function phi — need hf > phi to escape.",
+      "reason": "Which detail is true in Quantum Theory — Photons & the Photoelectric Effect? The other choices contradict this law or belong to a different experiment. Only one statement is the one Quantum Theory — Photons & the Photoelectric Effect requires.",
+      "solution": "The required statement is: Electrons bound by work function phi — need hf > phi to escape."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Quantum Theory — Photons & the Photoelectric Effect make?",
+      "choices": [
+        "Thermal neutrons are detected far more efficiently than fast ones; a moderator helps thermalize a fast beam.",
+        "Above threshold, $KE_max =$ hf $- \\phi$, which a reverse stopping voltage can cancel.",
+        "Because you only look for zero current, battery drift and galvanometer scale errors cancel out — that is why bridges are precise.",
+        "Below the threshold frequency $\\nu_{0} =$ W/h, no electrons emerge regardless of intensity."
+      ],
+      "answer": 3,
+      "explain": "Below the threshold frequency ν₀ = W/h, no electrons emerge regardless of intensity.",
+      "reason": "The principle of Quantum Theory — Photons & the Photoelectric Effect is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Below the threshold frequency $\\nu_{0} =$ W/h, no electrons emerge regardless of intensity. Below the threshold frequency $\\nu_{0} =$ W/h, no electrons emerge regardless of intensity."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Quantum Theory — Photons & the Photoelectric Effect?",
+      "choices": [
+        "DEP arises from the gradient of $E^{2}$, so the two poles of the induced dipole feel unequal forces. In a perfectly uniform field the forces on the dipole cancel and there is no net…",
+        "Need E ≳ threshold (~1.88 MeV); 1.0 MeV is below — channel closed.",
+        "vector addition in complex plane",
+        "The law requires: Einstein/Planck picture: discrete quanta."
+      ],
+      "answer": 3,
+      "explain": "The law requires: Einstein/Planck picture: discrete quanta.",
+      "reason": "Which full statement fits Quantum Theory — Photons & the Photoelectric Effect? The other choices contradict this law or belong to a different experiment. Only one statement is the one Quantum Theory — Photons & the Photoelectric Effect requires.",
+      "solution": "The law requires: Einstein/Planck picture: discrete quanta."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which picture fits Quantum Theory — Photons & the Photoelectric Effect?",
+      "choices": [
+        "An AI discovers $\\hbar$ from the product.",
+        "An AI measures h from the spectrum.",
+        "High-current, low-voltage, thermally-sustained arc between two electrodes: negative differential resistance, live falling V-I characteristic.",
+        "One photon frees one electron: $KE_max = h\\nu -$ W."
+      ],
+      "answer": 3,
+      "explain": "One photon frees one electron: KE_max = hν − W.",
+      "reason": "Which picture fits Quantum Theory — Photons & the Photoelectric Effect? The other choices contradict this law or belong to a different experiment. Only one statement is the one Quantum Theory — Photons & the Photoelectric Effect requires.",
+      "solution": "The required statement is: One photon frees one electron: $KE_max = h\\nu -$ W."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "How does Quantum Theory — Photons & the Photoelectric Effect use the measured law?",
+      "choices": [
+        "On the experimental side, $KE_max = h\\nu -$ W is a straight line in frequency.",
+        "Each density gives a measured transmission fraction.",
+        "The AI receives noisy product measurements at different widths.",
+        "The AI tries different values of h and scores how well each predicts the noisy KE measurements."
+      ],
+      "answer": 3,
+      "explain": "The AI tries different values of h and scores how well each predicts the noisy KE measurements.",
+      "reason": "How does Quantum Theory — Photons & the Photoelectric Effect use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Quantum Theory — Photons & the Photoelectric Effect requires.",
+      "solution": "The required statement is: The AI tries different values of h and scores how well each predicts the noisy KE measurements."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

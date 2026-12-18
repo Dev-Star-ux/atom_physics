@@ -1,0 +1,82 @@
+{
+  "moduleId": "psa_reliability",
+  "title": "Component reliability — Exercises",
+  "choiceOrder": "shuffled-v1",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "From failure rate to unavailability: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "A standby component tested every tau hours has average unavailability near lambda times tau over 2, plus the chance it fails on demand.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "A standby component tested every tau hours has average unavailability near lambda times tau over 2, plus the chance it fails on demand.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "A standby component tested every tau hours has average unavailability near lambda times tau over 2, plus the chance it fails on demand."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "From failure rate to unavailability: which statement belongs to this experiment?",
+      "choices": [
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function.",
+        "A standby component tested every tau hours has average unavailability near lambda times tau over 2, plus the chance it fails on demand.",
+        "The plant is safe whenever the reactor is shut down."
+      ],
+      "answer": 2,
+      "explain": "A standby component tested every tau hours has average unavailability near lambda times tau over 2, plus the chance it fails on demand.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "A standby component tested every tau hours has average unavailability near lambda times tau over 2, plus the chance it fails on demand."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "From failure rate to unavailability: which statement belongs to this experiment?",
+      "choices": [
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters.",
+        "The plant is safe whenever the reactor is shut down.",
+        "A standby component tested every tau hours has average unavailability near lambda times tau over 2, plus the chance it fails on demand."
+      ],
+      "answer": 3,
+      "explain": "A standby component tested every tau hours has average unavailability near lambda times tau over 2, plus the chance it fails on demand.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "A standby component tested every tau hours has average unavailability near lambda times tau over 2, plus the chance it fails on demand."
+    },
+    {
+      "id": "q4",
+      "type": "selection",
+      "prompt": "From failure rate to unavailability: which statement belongs to this experiment?",
+      "choices": [
+        "A standby component tested every tau hours has average unavailability near lambda times tau over 2, plus the chance it fails on demand.",
+        "The plant is safe whenever the reactor is shut down.",
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function."
+      ],
+      "answer": 0,
+      "explain": "A standby component tested every tau hours has average unavailability near lambda times tau over 2, plus the chance it fails on demand.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "A standby component tested every tau hours has average unavailability near lambda times tau over 2, plus the chance it fails on demand."
+    },
+    {
+      "id": "q5",
+      "type": "selection",
+      "prompt": "From failure rate to unavailability: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "A standby component tested every tau hours has average unavailability near lambda times tau over 2, plus the chance it fails on demand.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "A standby component tested every tau hours has average unavailability near lambda times tau over 2, plus the chance it fails on demand.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "A standby component tested every tau hours has average unavailability near lambda times tau over 2, plus the chance it fails on demand."
+    }
+  ]
+}

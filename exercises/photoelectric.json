@@ -1,0 +1,215 @@
+{
+  "moduleId": "photoelectric",
+  "title": "Photoelectric Effect — the Quantum of Light — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Photoelectrons are emitted only if photon energy exceeds:",
+      "choices": [
+        "kT only",
+        "rest energy $mc^{2}$ always",
+        "work function $\\phi$",
+        "binding of the nucleus"
+      ],
+      "answer": 2,
+      "explain": "hf ≥ φ for emission.",
+      "reason": "Photoelectrons are emitted only if photon energy exceeds:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Photoelectric Effect — the Quantum of Light requires.",
+      "solution": "The required statement is: work function $\\phi$. hf $\\ge \\phi$ for emission."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Einstein’s photoelectric equation: $KE_max =$ hf - ____.",
+      "answer": "φ",
+      "accept": [
+        "φ",
+        "phi",
+        "work function",
+        "W"
+      ],
+      "explain": "KE_max = hf − φ.",
+      "reason": "Einstein’s photoelectric equation: $KE_max =$ hf - ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is $\\phi$. $KE_max =$ hf − $\\phi$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If hf = 3.0 eV and $\\phi = 2.0$ eV, $KE_max$ in eV is?",
+      "answer": 1,
+      "tolerance": 0.01,
+      "unit": "eV",
+      "explain": "KE = 3 − 2 = 1 eV.",
+      "reason": "If hf = 3.0 eV and $\\phi = 2.0$ eV, $KE_max$ in eV is. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. KE = 3 − 2 = 1 eV."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Photoelectrons are emitted only if photon energy exceeds. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: kT only",
+        "The law requires: binding of the nucleus",
+        "The law requires: hf $\\ge \\phi$ for emission.",
+        "The law requires: rest energy $mc^{2}$ always"
+      ],
+      "answer": 2,
+      "explain": "hf ≥ φ for emission.",
+      "reason": "Harder follow-up. Photoelectrons are emitted only if photon energy exceeds. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Photoelectric Effect — the Quantum of Light requires.",
+      "solution": "The law requires: hf $\\ge \\phi$ for emission."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Photoelectric Effect — the Quantum of Light?",
+      "choices": [
+        "An ESP cleans gas in three steps.",
+        "Light comes in packets (photons) of energy E = hf.",
+        "$\\beta^{+}$ annihilates with $e^{-}$ → two 511 keV $\\gamma$ in opposite directions — coincidence detection builds the scan.",
+        "A tiny oil drop carrying a few extra electrons hangs between two charged plates."
+      ],
+      "answer": 1,
+      "explain": "Light comes in packets (photons) of energy E = hf.",
+      "reason": "The principle of Photoelectric Effect — the Quantum of Light is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Light comes in packets (photons) of energy E = hf."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Photoelectric Effect — the Quantum of Light?",
+      "choices": [
+        "Reset to see a new noisy path.",
+        "Grey = U-238 (usually absorbs/scatters).",
+        "2D: photons strike the metal plate; green flash = ejection.",
+        "Raise the gradient and the two piles move apart."
+      ],
+      "answer": 2,
+      "explain": "2D: photons strike the metal plate; green flash = ejection.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: 2D: photons strike the metal plate; green flash = ejection."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Photoelectric Effect — the Quantum of Light, what does “Light frequency f” change?",
+      "choices": [
+        "Raise voltage above onset to form a Taylor cone and start jetting.",
+        "Photon energy = $h\\cdot f$. Below threshold → no electrons.",
+        "Rollers must sit roughly in 180-220 °C to permanently bond toner to paper.",
+        "Electron energy rises with V. Dips appear when KE crosses $n\\cdot E_{0}$."
+      ],
+      "answer": 1,
+      "explain": "Photon energy = h·f. Below threshold → no electrons.",
+      "reason": "In Photoelectric Effect — the Quantum of Light, what does “Light frequency f” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Photoelectric Effect — the Quantum of Light requires.",
+      "solution": "The required statement is: Photon energy = $h\\cdot f$. Below threshold → no electrons."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Photoelectric Effect — the Quantum of Light actually require?",
+      "choices": [
+        "DEP arises from the gradient of $E^{2}$, so the two poles of the induced dipole feel unequal forces. In a perfectly uniform field the forces on the dipole cancel and there is no net…",
+        "Secondary emission multiplies the cloud by $\\delta$ at every dynode, so the stages compound multiplicatively: G = $\\delta^n$.",
+        "The law requires: The sharp point's field concentration can bleed off charge (mild corona) and reduce the chance a strike starts right at the structure; more importantly, the…",
+        "The law requires: hf $\\ge \\phi$ for emission."
+      ],
+      "answer": 3,
+      "explain": "The law requires: hf ≥ φ for emission.",
+      "reason": "Which statement does Photoelectric Effect — the Quantum of Light actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Photoelectric Effect — the Quantum of Light requires.",
+      "solution": "The law requires: hf $\\ge \\phi$ for emission."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Photoelectric Effect — the Quantum of Light?",
+      "choices": [
+        "Electrons orbit a tiny nucleus.",
+        "AllVisualizer-style lab: coloured photons hit a metal.",
+        "Their charges are all multiples of one quantum — let an AI discover the elementary charge e.",
+        "Accelerate electrons through a gas-filled tube."
+      ],
+      "answer": 1,
+      "explain": "AllVisualizer-style lab: coloured photons hit a metal.",
+      "reason": "Which description matches Photoelectric Effect — the Quantum of Light? The other choices contradict this law or belong to a different experiment. Only one statement is the one Photoelectric Effect — the Quantum of Light requires.",
+      "solution": "The required statement is: AllVisualizer-style lab: coloured photons hit a metal."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "How does Photoelectric Effect — the Quantum of Light use the measured law?",
+      "choices": [
+        "We give the AI the measured count-vs-angle data (with noise).",
+        "Einstein's relation makes the stopping voltage a straight line in frequency: $V_s = (h/e)\\cdot f - \\phi/e$.",
+        "The AI knows the ideal fingerprint of each candidate element.",
+        "For a Gaussian packet the product $\\Delta x\\cdot\\Delta p$ equals $\\hbar/2$ exactly."
+      ],
+      "answer": 1,
+      "explain": "Einstein's relation makes the stopping voltage a straight line in frequency: V_s = (h/e)·f − φ/e.",
+      "reason": "How does Photoelectric Effect — the Quantum of Light use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Photoelectric Effect — the Quantum of Light requires.",
+      "solution": "The required statement is: Einstein's relation makes the stopping voltage a straight line in frequency: $V_s = (h/e)\\cdot f - \\phi/e$."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which detail is true in Photoelectric Effect — the Quantum of Light?",
+      "choices": [
+        "Bright bands = high probability. In Photons mode, hits accumulate into fringes.",
+        "Emits photons at the chosen frequency. Higher frequency = more energetic light quanta.",
+        "Each allowed transition appears as a sharp coloured line at its wavelength.",
+        "Schrödinger equation pushes $\\psi$ forward in time."
+      ],
+      "answer": 1,
+      "explain": "Emits photons at the chosen frequency. Higher frequency = more energetic light quanta.",
+      "reason": "Which detail is true in Photoelectric Effect — the Quantum of Light? The other choices contradict this law or belong to a different experiment. Only one statement is the one Photoelectric Effect — the Quantum of Light requires.",
+      "solution": "The required statement is: Emits photons at the chosen frequency. Higher frequency = more energetic light quanta."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Photoelectric Effect — the Quantum of Light make?",
+      "choices": [
+        "NaI(Tl) scintillators (~6-8% at 662 keV) are cheap and room-temperature.",
+        "One photon frees at most one electron, and only if it carries more than the metal's work function $\\phi$.",
+        "Height of the curve is |$\\psi$|; colour is the phase $arg(\\psi)$.",
+        "Thomson tuned the two forces to cancel — a straight beam means the electric and magnetic pushes are equal, which fixes the speed."
+      ],
+      "answer": 1,
+      "explain": "One photon frees at most one electron, and only if it carries more than the metal's work function φ.",
+      "reason": "The principle of Photoelectric Effect — the Quantum of Light is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: One photon frees at most one electron, and only if it carries more than the metal's work function $\\phi$."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Photoelectric Effect — the Quantum of Light?",
+      "choices": [
+        "3D: spin precession in microwave cavity.",
+        "Read the three rows top to bottom.",
+        "Widen d → fringes squeeze; raise $\\lambda$ → fringes spread.",
+        "Readout shows hf, $\\phi$, $f_{0}$, $KE_max$."
+      ],
+      "answer": 3,
+      "explain": "Readout shows hf, φ, f₀, KE_max.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Readout shows hf, $\\phi$, $f_{0}$, $KE_max$. Readout shows hf, $\\phi$, $f_{0}$, $KE_max$."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In Photoelectric Effect — the Quantum of Light, what does “Light intensity” change?",
+      "choices": [
+        "Higher energy → smaller scattering angles (faster alphas).",
+        "More photons per second → more ejected electrons, same max KE (quantum signature).",
+        "0° = |$0\\rangle, 90$° = equator (|$+\\rangle$ family), 180° = |$1\\rangle$.",
+        "Rotates the Bloch arrow around z — phase until you interfere."
+      ],
+      "answer": 1,
+      "explain": "More photons per second → more ejected electrons, same max KE (quantum signature).",
+      "reason": "In Photoelectric Effect — the Quantum of Light, what does “Light intensity” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Photoelectric Effect — the Quantum of Light requires.",
+      "solution": "The required statement is: More photons per second → more ejected electrons, same max KE (quantum signature)."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

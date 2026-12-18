@@ -1,0 +1,230 @@
+{
+  "moduleId": "micro_electrokinetics",
+  "title": "Micro-Electrokinetic Systems — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "What is the key physical difference between electrophoresis and electroosmosis?",
+      "choices": [
+        "Electroosmosis only works with neutral particles and no field",
+        "Electrophoresis moves the charged particle itself; electroosmosis moves the bulk fluid via the wall's double layer",
+        "Electrophoresis moves the fluid; electroosmosis moves the particle",
+        "They are identical phenomena with different names"
+      ],
+      "answer": 1,
+      "explain": "In electrophoresis, the field acts on the particle's own charge in a stationary fluid. In electroosmosis, the field acts on mobile ions in the electric double layer at a charged wall, dragging the bulk fluid — which then carries any suspended particles, even neutral ones.",
+      "reason": "What is the key physical difference between electrophoresis and electroosmosis? The other choices contradict this law or belong to a different experiment. Only one statement is the one Micro-Electrokinetic Systems requires.",
+      "solution": "The required statement is: Electrophoresis moves the charged particle itself; electroosmosis moves the bulk fluid via the wall's double layer. In electrophoresis, the field acts on the particle's own charge in a stationary fluid. In electroosmosis, the field acts on mobile ions in the electric double layer at a charged wall, dragging the bulk fluid — which then carries any suspended particles, even neutral ones."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "What determines whether a particle experiences positive or negative dielectrophoresis (DEP)?",
+      "choices": [
+        "The sign of the particle's net electric charge",
+        "The color of the particle",
+        "The sign of the Clausius-Mossotti factor (particle vs. medium polarizability)",
+        "The direction of the applied field only"
+      ],
+      "answer": 2,
+      "explain": "DEP does not require the particle to carry net charge. The Clausius–Mossotti factor compares the particle's polarizability to the surrounding medium's; a positive value pulls the particle toward high-field regions (positive DEP), a negative value pushes it away (negative DEP).",
+      "reason": "What determines whether a particle experiences positive or negative dielectrophoresis (DEP)? The other choices contradict this law or belong to a different experiment. Only one statement is the one Micro-Electrokinetic Systems requires.",
+      "solution": "The required statement is: The sign of the Clausius-Mossotti factor (particle vs. medium polarizability). DEP does not require the particle to carry net charge. The Clausius–Mossotti factor compares the particle's polarizability to the surrounding medium's; a positive value pulls the particle toward high-field regions (positive DEP), a negative value pushes it away (negative DEP)."
+    },
+    {
+      "id": "q3",
+      "type": "blank",
+      "prompt": "Dielectrophoresis requires a ____ electric field, whereas electrophoresis works even in a uniform field.",
+      "answer": "non-uniform",
+      "accept": [
+        "non-uniform",
+        "nonuniform",
+        "spatially varying",
+        "inhomogeneous"
+      ],
+      "explain": "DEP arises from the gradient of E², so the two poles of the induced dipole feel unequal forces. In a perfectly uniform field the forces on the dipole cancel and there is no net DEP force. Electrophoresis instead acts on a real net charge, so a uniform field alone produces a steady drift.",
+      "reason": "Dielectrophoresis requires a ____ electric field, whereas electrophoresis works even in a uniform field. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is non-uniform. DEP arises from the gradient of $E^{2}$, so the two poles of the induced dipole feel unequal forces. In a perfectly uniform field the forces on the dipole cancel and there is no net DEP force. Electrophoresis instead acts on a real net charge, so a uniform field alone produces a steady drift."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "Using the Smoluchowski equation v = $\\varepsilon_{0}\\varepsilon_r \\zeta$ E / $\\eta$ with $\\varepsilon_r = 78, \\zeta = -50$ mV (i.e. -0.05 V), E = $1\\times10^{5}$ V/m, and $\\eta = 1\\times10^{-3} Pa\\cdot s$, estimate |v| in m/s (order of magnitude, e.g. 3.5e-3).",
+      "answer": 0.00345,
+      "tolerance": 0.0005,
+      "unit": "m/s",
+      "explain": "v = 8.854e-12 × 78 × (−0.05) × 1e5 / 1e-3 ≈ −3.45e-3 m/s; magnitude ≈ 3.45×10⁻³ m/s.",
+      "reason": "Using the Smoluchowski equation v = $\\varepsilon_{0}\\varepsilon_r \\zeta$ E / $\\eta$ with $\\varepsilon_r = 78, \\zeta = -50$ mV (i.e. -0.05 V), E = $1\\times10^{5}$ V/m, and $\\eta = 1\\times10^{-3} Pa\\cdot s$, estimate |v| in m/s (order of magnitude, e.g. 3.5e-3).. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. v = 8.854e-12 $\\times 78 \\times (-0.05) \\times 1e5 / 1e-3 \\approx -3.45e-3$ m/s; magnitude $\\approx 3.45\\times10^{-3}$ m/s. The value is 0.00345 m/s."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. What is the key physical difference between electrophoresis and electroosmosis? Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: They are identical phenomena with different names",
+        "The law requires: Electroosmosis only works with neutral particles and no field",
+        "The law requires: In electrophoresis, the field acts on the particle's own charge in a stationary fluid. In electroosmosis, the field acts on mobile ions in the electric double layer at a charged wall, dragging the bulk fluid — which then",
+        "The law requires: Electrophoresis moves the fluid; electroosmosis moves the particle"
+      ],
+      "answer": 2,
+      "explain": "In electrophoresis, the field acts on the particle's own charge in a stationary fluid. In electroosmosis, the field acts on mobile ions in the electric double layer at a charged wall, dragging the bulk fluid — which then",
+      "reason": "Harder follow-up. What is the key physical difference between electrophoresis and electroosmosis? Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Micro-Electrokinetic Systems requires.",
+      "solution": "The law requires: In electrophoresis, the field acts on the particle's own charge in a stationary fluid. In electroosmosis, the field acts on mobile ions in the electric double layer at a charged wall, dragging the bulk fluid — which then."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Micro-Electrokinetic Systems?",
+      "choices": [
+        "Classical equipartition gives u = $8\\pi kT/\\lambda^{4}$, matching experiment only at long wavelengths.",
+        "Three related effects on chip scales.",
+        "The side colours move farther apart as the field gets stronger.",
+        "A tiny cathode spot is so hot it emits electrons thermionically, so the arc carries huge current at relatively low voltage — unlike a cold-cathode glow."
+      ],
+      "answer": 1,
+      "explain": "Three related effects on chip scales.",
+      "reason": "The principle of Micro-Electrokinetic Systems is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Three related effects on chip scales."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Micro-Electrokinetic Systems?",
+      "choices": [
+        "Below binding energy: photons arrive but no electrons.",
+        "Right = quantum (circuit, Bloch, amplitudes, cryostat, histogram).",
+        "Raise temperature → peak shifts to shorter $\\lambda$.",
+        "Gold marker = live point on the v or F curve."
+      ],
+      "answer": 3,
+      "explain": "Gold marker = live point on the v or F curve.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Gold marker = live point on the v or F curve."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Micro-Electrokinetic Systems, what does “Field strength E” change?",
+      "choices": [
+        "Phase velocity of each harmonic component.",
+        "0° = |$0\\rangle, 90$° = equator (|$+\\rangle$ family), 180° = |$1\\rangle$.",
+        "Applied electric field along the channel.",
+        "Charge grows as $r^{2}$, drag grows as r — drift velocity w scales with r."
+      ],
+      "answer": 2,
+      "explain": "Applied electric field along the channel.",
+      "reason": "In Micro-Electrokinetic Systems, what does “Field strength E” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Micro-Electrokinetic Systems requires.",
+      "solution": "The required statement is: Applied electric field along the channel."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Micro-Electrokinetic Systems actually require?",
+      "choices": [
+        "Charge → expose → develop → transfer → fuse",
+        "bright zones of ionization/excitation activity separated by darker zones where electrons are gaining energy without much excitation",
+        "stays at the original wavelength",
+        "Electrophoresis moves the charged particle itself; electroosmosis moves the bulk fluid via the wall's double layer"
+      ],
+      "answer": 3,
+      "explain": "Electrophoresis moves the charged particle itself; electroosmosis moves the bulk fluid via the wall's double layer",
+      "reason": "Which statement does Micro-Electrokinetic Systems actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Micro-Electrokinetic Systems requires.",
+      "solution": "The required statement is: Electrophoresis moves the charged particle itself; electroosmosis moves the bulk fluid via the wall's double layer."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Micro-Electrokinetic Systems?",
+      "choices": [
+        "An AI discovers the prism refractive index n from line positions.",
+        "Electrophoresis, electroosmosis, and dielectrophoresis in microfluidics — particle drift, plug flow, and field-gradient forces on lab-on-a-chip scales.",
+        "Euler vs leapfrog vs RK4 on harmonic oscillator — energy drift.",
+        "Short-lived excited states have broad spectral lines."
+      ],
+      "answer": 1,
+      "explain": "Electrophoresis, electroosmosis, and dielectrophoresis in microfluidics — particle drift, plug flow, and field-gradient forces on lab-on-a-chip scales.",
+      "reason": "Which description matches Micro-Electrokinetic Systems? The other choices contradict this law or belong to a different experiment. Only one statement is the one Micro-Electrokinetic Systems requires.",
+      "solution": "The required statement is: Electrophoresis, electroosmosis, and dielectrophoresis in microfluidics — particle drift, plug flow, and field-gradient forces on lab-on-a-chip scales."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Micro-Electrokinetic Systems make?",
+      "choices": [
+        "When $V_C$ hits $V_b$ the gap fires, dumps the capacitor, and charging starts again — a sawtooth on the scope and a flash each cycle.",
+        "The binding energy per nucleon B/A peaks near iron-56.",
+        "$Y_{l}$ᵐ are eigenfunctions of $L^{2}$ and $L_z$ on the sphere.",
+        "Electrophoresis (EP): a charged particle drifts through still fluid, v = $\\varepsilon\\zeta_p E/\\eta$."
+      ],
+      "answer": 3,
+      "explain": "Electrophoresis (EP): a charged particle drifts through still fluid, v = εζ_p E/η.",
+      "reason": "The principle of Micro-Electrokinetic Systems is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Electrophoresis (EP): a charged particle drifts through still fluid, v = $\\varepsilon\\zeta_p E/\\eta$."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "In Micro-Electrokinetic Systems, what does “this control” change?",
+      "choices": [
+        "How hard the pump pushes water through the core. Low pump + high power = overheating.",
+        "Sign sets drift/flow direction; magnitude sets speed.",
+        "Quick presets. Each nucleus is simulated with a random chance to decay each step.",
+        "Must exceed $V_b$ for the gap to ever spark."
+      ],
+      "answer": 1,
+      "explain": "Sign sets drift/flow direction; magnitude sets speed.",
+      "reason": "In Micro-Electrokinetic Systems, what does “this control” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Micro-Electrokinetic Systems requires.",
+      "solution": "The required statement is: Sign sets drift/flow direction; magnitude sets speed."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Micro-Electrokinetic Systems?",
+      "choices": [
+        "The law requires: Amplitudes are normalized complex numbers.",
+        "In electrophoresis, the field acts on the particle's own charge in a stationary fluid. In electroosmosis, the field acts on mobile ions in the electric double layer at a charged…",
+        "Absorbs neutrons and lowers fission power",
+        "Supersaturated vapor condenses along ion trails."
+      ],
+      "answer": 1,
+      "explain": "In electrophoresis, the field acts on the particle's own charge in a stationary fluid. In electroosmosis, the field acts on mobile ions in the electric double layer at a charged wall, dragging the bulk fluid — which then carries any suspended particles, even neutral ones.",
+      "reason": "Which full statement fits Micro-Electrokinetic Systems? The other choices contradict this law or belong to a different experiment. Only one statement is the one Micro-Electrokinetic Systems requires.",
+      "solution": "The required statement is: In electrophoresis, the field acts on the particle's own charge in a stationary fluid. In electroosmosis, the field acts on mobile ions in the electric double layer at a charged…."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Micro-Electrokinetic Systems require?",
+      "choices": [
+        "The natural linewidth $\\Gamma \\approx \\hbar/\\tau (or \\Delta E \\approx \\hbar/2\\tau)$ widens as $\\tau$ shortens — the energy-time uncertainty relation.",
+        "Rutherford's nuclear model places electrons in classical orbits, but electrodynamics predicts radiative collapse, continuous emission spectra, and no preferred orbit size — all…",
+        "Electroosmosis (EO): the field drags the wall’s electric double layer, so the fluid itself plugs along (same formula with wall $\\zeta)$ and carries particles with it.",
+        "Cool hydrogen, in front of a white lamp, removes those colours and leaves dark lines."
+      ],
+      "answer": 2,
+      "explain": "Electroosmosis (EO): the field drags the wall’s electric double layer, so the fluid itself plugs along (same formula with wall ζ) and carries particles with it.",
+      "reason": "The principle of Micro-Electrokinetic Systems is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Electroosmosis (EO): the field drags the wall’s electric double layer, so the fluid itself plugs along (same formula with wall $\\zeta)$ and carries particles with it."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In Micro-Electrokinetic Systems, what does “Clausius-Mossotti factor” change?",
+      "choices": [
+        "Scattering angle measured from the surface.",
+        "Positive → drawn to high field; negative → repelled.",
+        "Number of orbiting electrons.",
+        "Multiplies $\\sigma_{p}$ above the minimum $\\sigma_{p} = \\hbar/(2\\sigma_{x}). 1\\times =$ minimum-uncertainty packet."
+      ],
+      "answer": 1,
+      "explain": "Positive → drawn to high field; negative → repelled.",
+      "reason": "In Micro-Electrokinetic Systems, what does “Clausius-Mossotti factor” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Micro-Electrokinetic Systems requires.",
+      "solution": "The required statement is: Positive → drawn to high field; negative → repelled."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,230 @@
+{
+  "moduleId": "corona_discharge",
+  "title": "Corona Discharge — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Why does corona discharge stay localized to the sharp point instead of filling the whole gap like a spark?",
+      "choices": [
+        "The plane electrode absorbs all the field before it can spread",
+        "Field lines crowd near a small-radius conductor, so only there does the local field exceed the ionization threshold while the average gap field stays low",
+        "Corona always fills the entire gap just like an arc",
+        "The gas only ionizes near the cathode regardless of geometry"
+      ],
+      "answer": 1,
+      "explain": "Curvature concentrates the field near the sharp tip (Peek's law sets the local onset threshold), so ionization ignites only in a small volume around the point even though the average field across the full gap is far below spark breakdown.",
+      "reason": "Why does corona discharge stay localized to the sharp point instead of filling the whole gap like a spark? The other choices contradict this law or belong to a different experiment. Only one statement is the one Corona Discharge requires.",
+      "solution": "The required statement is: Field lines crowd near a small-radius conductor, so only there does the local field exceed the ionization threshold while the average gap field stays low. Curvature concentrates the field near the sharp tip (Peek's law sets the local onset threshold), so ionization ignites only in a small volume around the point even though the average field across the full gap is far below spark breakdown."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "If you shrink the electrode radius r while keeping voltage V and gap d fixed, what happens to the onset voltage needed for corona?",
+      "choices": [
+        "Corona becomes impossible for any r",
+        "It decreases — a sharper point reaches the local onset field at a lower applied voltage",
+        "It stays exactly the same",
+        "It increases — a sharper point needs more voltage"
+      ],
+      "answer": 1,
+      "explain": "E_tip ≈ V/[r·ln(2d/r)] grows rapidly as r shrinks, so a smaller radius reaches the Peek onset field E_onset at a lower voltage — sharper points corona more easily.",
+      "reason": "If you shrink the electrode radius r while keeping voltage V and gap d fixed, what happens to the onset voltage needed for corona? The other choices contradict this law or belong to a different experiment. Only one statement is the one Corona Discharge requires.",
+      "solution": "The required statement is: It decreases — a sharper point reaches the local onset field at a lower applied voltage. $E_tip \\approx$ V/[r·ln(2d/r)] grows rapidly as r shrinks, so a smaller radius reaches the Peek onset field E_onset at a lower voltage — sharper points corona more easily."
+    },
+    {
+      "id": "q3",
+      "type": "blank",
+      "prompt": "At higher altitude, air density factor $\\delta$ drops below 1. This makes the Peek onset field $E_onset$ ____ (increase/decrease), so corona begins at a ____ (lower/higher) voltage than at sea level.",
+      "answer": "decrease, lower",
+      "accept": [
+        "decrease, lower",
+        "decreases, lower",
+        "lower, lower",
+        "decrease / lower"
+      ],
+      "explain": "E_onset = 30δ(1+0.301/√(δr)) decreases as δ falls, so thinner air at altitude ionizes more easily and corona onset voltage is lower than at standard density.",
+      "reason": "At higher altitude, air density factor $\\delta$ drops below 1. This makes the Peek onset field $E_onset$ ____ (increase/decrease), so corona begins at a ____ (lower/higher) voltage than at sea level. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is decrease, lower. E_onset = $30\\delta(1+0.301/\\sqrt{\\delta r})$ decreases as $\\delta$ falls, so thinner air at altitude ionizes more easily and corona onset voltage is lower than at standard density."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "A needle of radius r = 0.05 cm faces a plane at gap d = 10 cm, with air density $\\delta = 1.0.$ Using $E_onset = 30\\delta(1+0.301/\\sqrt{\\delta r})$, estimate $E_onset$ in kV/cm (to 1 decimal place).",
+      "answer": 70.4,
+      "tolerance": 1,
+      "unit": "kV/cm",
+      "explain": "E_onset = 30(1)(1 + 0.301/√(1×0.05)) = 30(1 + 0.301/0.2236) = 30(1 + 1.346) ≈ 30(2.346) ≈ 70.4 kV/cm.",
+      "reason": "A needle of radius r = 0.05 cm faces a plane at gap d = 10 cm, with air density $\\delta = 1.0.$ Using $E_onset = 30\\delta(1+0.301/\\sqrt{\\delta r})$, estimate $E_onset$ in kV/cm (to 1 decimal place).. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. E_onset = 30(1)(1 + $0.301/\\sqrt{1\\times0.05}) = 30(1 + 0.301/0.2236) = 30(1 + 1.346) \\approx 30(2.346) \\approx 70.4$ kV/cm."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Why does corona discharge stay localized to the sharp point instead of filling the whole gap like a spark? Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: The plane electrode absorbs all the field before it can spread",
+        "The law requires: Corona always fills the entire gap just like an arc",
+        "The law requires: The gas only ionizes near the cathode regardless of geometry",
+        "The law requires: Curvature concentrates the field near the sharp tip (Peek's law sets the local onset threshold), so ionization ignites only in a small volume around the point even though the average field across the full gap is far belo"
+      ],
+      "answer": 3,
+      "explain": "Curvature concentrates the field near the sharp tip (Peek's law sets the local onset threshold), so ionization ignites only in a small volume around the point even though the average field across the full gap is far belo",
+      "reason": "Harder follow-up. Why does corona discharge stay localized to the sharp point instead of filling the whole gap like a spark? Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Corona Discharge requires.",
+      "solution": "The law requires: Curvature concentrates the field near the sharp tip (Peek's law sets the local onset threshold), so ionization ignites only in a small volume around the point even though the average field across the full gap is far belo."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Corona Discharge?",
+      "choices": [
+        "In a real circuit you need a ballast so current cannot run away.",
+        "Charge crowds onto a sharp conductor, so the local field at a needle tip can be huge even when the average gap field is modest.",
+        "After one half-life, about half remain; after two, about a quarter — with random statistical variation around that average.",
+        "Experiment shows KE depends only on frequency, there is a threshold, and emission is instantaneous."
+      ],
+      "answer": 1,
+      "explain": "Charge crowds onto a sharp conductor, so the local field at a needle tip can be huge even when the average gap field is modest.",
+      "reason": "The principle of Corona Discharge is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Charge crowds onto a sharp conductor, so the local field at a needle tip can be huge even when the average gap field is modest."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Corona Discharge?",
+      "choices": [
+        "Raise the gradient and the two piles move apart.",
+        "Violet-blue halo + short streamers at the needle tip only.",
+        "Open U-238 → Show decay chain.",
+        "2D: apparatus + $I(\\theta)$ curve — green marker is your detector."
+      ],
+      "answer": 1,
+      "explain": "Violet-blue halo + short streamers at the needle tip only.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Violet-blue halo + short streamers at the needle tip only."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Corona Discharge, what does “Voltage V” change?",
+      "choices": [
+        "Heavier nuclei scatter more often.",
+        "Raise voltage to increase the field everywhere, including at the tip.",
+        "Electric field strength. Balances gravity when tuned to a drop's charge.",
+        "Raise voltage above onset to form a Taylor cone and start jetting."
+      ],
+      "answer": 1,
+      "explain": "Raise voltage to increase the field everywhere, including at the tip.",
+      "reason": "In Corona Discharge, what does “Voltage V” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Corona Discharge requires.",
+      "solution": "The required statement is: Raise voltage to increase the field everywhere, including at the tip."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Corona Discharge actually require?",
+      "choices": [
+        "The law requires: Semiconductor HPGe peaks are far sharper than scintillator NaI peaks.",
+        "Field lines crowd near a small-radius conductor, so only there does the local field exceed the ionization threshold while the average gap field stays low",
+        "v = 8.854e-12 $\\times 78 \\times (-0.05) \\times 1e5 / 1e-3 \\approx -3.45e-3$ m/s; magnitude $\\approx 3.45\\times10^{-3}$ m/s.",
+        "511 keV gamma pairs from annihilation"
+      ],
+      "answer": 1,
+      "explain": "Field lines crowd near a small-radius conductor, so only there does the local field exceed the ionization threshold while the average gap field stays low",
+      "reason": "Which statement does Corona Discharge actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Corona Discharge requires.",
+      "solution": "The required statement is: Field lines crowd near a small-radius conductor, so only there does the local field exceed the ionization threshold while the average gap field stays low."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Corona Discharge?",
+      "choices": [
+        "Turn the field up and watch the side lines walk apart.",
+        "Electrons accelerated in a high-voltage tube produce penetrating X-rays.",
+        "High-current, low-voltage, thermally-sustained arc between two electrodes: negative differential resistance, live falling V-I characteristic.",
+        "Localized self-sustained ionization at a sharp point or thin wire once the local field exceeds Peek's-law threshold — even when the average gap field stays low."
+      ],
+      "answer": 3,
+      "explain": "Localized self-sustained ionization at a sharp point or thin wire once the local field exceeds Peek's-law threshold — even when the average gap field stays low.",
+      "reason": "Which description matches Corona Discharge? The other choices contradict this law or belong to a different experiment. Only one statement is the one Corona Discharge requires.",
+      "solution": "The required statement is: Localized self-sustained ionization at a sharp point or thin wire once the local field exceeds Peek's-law threshold — even when the average gap field stays low."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Corona Discharge make?",
+      "choices": [
+        "A cavity with a small hole is an ideal blackbody (Kirchhoff).",
+        "Peek’s law gives the onset field $E_onset$ for air corona.",
+        "Almost every track is straight — the atom is mostly empty.",
+        "Knock out a K-shell electron and an L electron falls in, emitting one X-ray."
+      ],
+      "answer": 1,
+      "explain": "Peek’s law gives the onset field E_onset for air corona.",
+      "reason": "The principle of Corona Discharge is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Peek’s law gives the onset field $E_onset$ for air corona."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Corona Discharge?",
+      "choices": [
+        "Purple lines = annihilation $\\gamma$ pair.",
+        "A Gaussian packet spreads, reflects, and can tunnel through a barrier.",
+        "Plot: $E_tip$ vs Peek $E_onset$.",
+        "2D: absorption vs B with peak markers."
+      ],
+      "answer": 2,
+      "explain": "Plot: E_tip vs Peek E_onset.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Plot: $E_tip$ vs Peek $E_onset$."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "In Corona Discharge, what does “Electrode radius r” change?",
+      "choices": [
+        "Known, adjustable resistor used to null the bridge.",
+        "Faster gas flow means less time in the duct to drift onto a plate.",
+        "Smaller r = sharper point = much higher local field for the same voltage.",
+        "Sets a single energy eigenstate (clears other amplitudes)."
+      ],
+      "answer": 2,
+      "explain": "Smaller r = sharper point = much higher local field for the same voltage.",
+      "reason": "In Corona Discharge, what does “Electrode radius r” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Corona Discharge requires.",
+      "solution": "The required statement is: Smaller r = sharper point = much higher local field for the same voltage."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which full statement fits Corona Discharge?",
+      "choices": [
+        "This is the Rayleigh limit, $q_R = 8\\pi\\sqrt{\\varepsilon_{0}\\gamma R^{3}}$.",
+        "$\\beta^{+}$ annihilates with $e^{-}$ → two 511 keV $\\gamma$ back-to-back.",
+        "borated polyethylene / water",
+        "Curvature concentrates the field near the sharp tip (Peek's law sets the local onset threshold), so ionization ignites only in a small volume around the point even though the…"
+      ],
+      "answer": 3,
+      "explain": "Curvature concentrates the field near the sharp tip (Peek's law sets the local onset threshold), so ionization ignites only in a small volume around the point even though the average field across the full gap is far below spark breakdown.",
+      "reason": "Which full statement fits Corona Discharge? The other choices contradict this law or belong to a different experiment. Only one statement is the one Corona Discharge requires.",
+      "solution": "The required statement is: Curvature concentrates the field near the sharp tip (Peek's law sets the local onset threshold), so ionization ignites only in a small volume around the point even though the…."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Corona Discharge require?",
+      "choices": [
+        "The fraction transmitted through thickness L falls as $exp(-L/\\lambda)$.",
+        "The atoms land in two piles: spin up and spin down, ms = $+\\frac{1}{2}$ and ms = $-\\frac{1}{2}$.",
+        "When $E_tip$ > $E_onset$ a thin, self-sustained glow appears at the tip only — not a full spark across the gap.",
+        "The time-dependent Schrödinger equation predicts how the complex wavefunction $\\psi(x,t)$ evolves."
+      ],
+      "answer": 2,
+      "explain": "When E_tip > E_onset a thin, self-sustained glow appears at the tip only — not a full spark across the gap.",
+      "reason": "The principle of Corona Discharge is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: When $E_tip$ > $E_onset$ a thin, self-sustained glow appears at the tip only — not a full spark across the gap."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

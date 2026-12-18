@@ -1,0 +1,216 @@
+{
+  "moduleId": "wave_equation_2d",
+  "title": "2D Wave Equation / Ripple Tank — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "The 2D wave equation is:",
+      "choices": [
+        "F=ma",
+        "$\\partial u/\\partial t=D\\nabla^{2}u$",
+        "$\\nabla\\cdot E=\\rho/\\varepsilon_{0}$",
+        "$\\partial^{2}u/\\partial t^{2}=c^{2}\\nabla^{2}u$"
+      ],
+      "answer": 3,
+      "explain": "Hyperbolic PDE for waves.",
+      "reason": "The 2D wave equation is:. The other choices contradict this law or belong to a different experiment. Only one statement is the one 2D Wave Equation / Ripple Tank requires.",
+      "solution": "The required statement is: $\\partial^{2}u/\\partial t^{2}=c^{2}\\nabla^{2}u$. Hyperbolic PDE for waves."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Two sources create an ____ pattern when superposed.",
+      "answer": "interference",
+      "accept": [
+        "interference",
+        "interference pattern"
+      ],
+      "explain": "Superposition of waves from two sources.",
+      "reason": "Two sources create an ____ pattern when superposed. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is interference. Superposition of waves from two sources."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If wavelength halves, frequency doubles (fixed c). Speed c unchanged — frequency ratio $f_{2}/f_{1}$ when $\\lambda_{2}=\\lambda_{1}/2$?",
+      "answer": 2,
+      "tolerance": 0.01,
+      "unit": "×",
+      "explain": "c=λf ⇒ f∝1/λ.",
+      "reason": "If wavelength halves, frequency doubles (fixed c). Speed c unchanged — frequency ratio $f_{2}/f_{1}$ when $\\lambda_{2}=\\lambda_{1}/2$. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $c=\\lambda f$ ⇒ $f\\propto1/\\lambda$. The value is 2 $\\times$."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. The 2D wave equation is. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: F=ma",
+        "The law requires: $\\nabla\\cdot E=\\rho/\\varepsilon_{0}$",
+        "The law requires: $\\partial u/\\partial t=D\\nabla^{2}u$",
+        "The law requires: Hyperbolic PDE for waves."
+      ],
+      "answer": 3,
+      "explain": "Hyperbolic PDE for waves.",
+      "reason": "Harder follow-up. The 2D wave equation is. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one 2D Wave Equation / Ripple Tank requires.",
+      "solution": "The law requires: Hyperbolic PDE for waves."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of 2D Wave Equation / Ripple Tank?",
+      "choices": [
+        "The chance of failing in the next 24 hours grows as a part gets older.",
+        "That heat boils water into steam, and steam turns a turbine that makes electricity — the same idea as many power stations, but the heat source is nuclear.",
+        "The wave equation governs ripples, sound, and EM waves.",
+        "Intensity spikes when $n\\lambda =$ D sin $\\theta (surface$ grating), matching de Broglie $\\lambda = h/\\sqrt{2meV}$."
+      ],
+      "answer": 2,
+      "explain": "The wave equation governs ripples, sound, and EM waves.",
+      "reason": "The principle of 2D Wave Equation / Ripple Tank is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The wave equation governs ripples, sound, and EM waves."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "In 2D Wave Equation / Ripple Tank, what does “Source amplitude” change?",
+      "choices": [
+        "Multiplies $\\sigma_{p}$ above the minimum $\\sigma_{p} = \\hbar/(2\\sigma_{x}). 1\\times =$ minimum-uncertainty packet.",
+        "DEP force scales with the cube of particle radius.",
+        "Increase the electrode gap to see the V-I curve shift to higher voltage.",
+        "Strength of the oscillating point source."
+      ],
+      "answer": 3,
+      "explain": "Strength of the oscillating point source.",
+      "reason": "In 2D Wave Equation / Ripple Tank, what does “Source amplitude” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one 2D Wave Equation / Ripple Tank requires.",
+      "solution": "The required statement is: Strength of the oscillating point source."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "Which statement does 2D Wave Equation / Ripple Tank actually require?",
+      "choices": [
+        "The law requires: Rutherford-Bohr era “solar system” picture of the atom.",
+        "Superposition of waves from two sources.",
+        "A spark is a brief, transient breakdown event that self-extinguishes once the capacitor/charge source discharges; glow and arc discharges are continuously sustained by the circuit.",
+        "$\\approx99.3$% of natural U is $^{238}U$."
+      ],
+      "answer": 1,
+      "explain": "Superposition of waves from two sources.",
+      "reason": "Which statement does 2D Wave Equation / Ripple Tank actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one 2D Wave Equation / Ripple Tank requires.",
+      "solution": "The required statement is: Superposition of waves from two sources."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which description matches 2D Wave Equation / Ripple Tank?",
+      "choices": [
+        "Full teaching chain from $^{238}U$ to stable $^{206}Pb$ — radon branch and secular equilibrium context.",
+        "FDTD simulation of $\\partial^{2}u/\\partial t^{2}=c^{2}\\nabla^{2}u$ — sources, barriers, slits.",
+        "A single spectral line splits into three when the atom sits in a magnetic field.",
+        "Photons eject photoelectrons at a photocathode; a dynode cascade multiplies the electron cloud stage by stage into a huge anode current — G = $\\delta^{n}$."
+      ],
+      "answer": 1,
+      "explain": "FDTD simulation of ∂²u/∂t²=c²∇²u — sources, barriers, slits.",
+      "reason": "Which description matches 2D Wave Equation / Ripple Tank? The other choices contradict this law or belong to a different experiment. Only one statement is the one 2D Wave Equation / Ripple Tank requires.",
+      "solution": "The required statement is: FDTD simulation of $\\partial^{2}u/\\partial t^{2}=c^{2}\\nabla^{2}u$ — sources, barriers, slits. FDTD simulation of $\\partial^{2}u/\\partial t^{2}=c^{2}\\nabla^{2}u$ — sources, barriers, slits."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which claim does the principle of 2D Wave Equation / Ripple Tank make?",
+      "choices": [
+        "Intensity spikes when $n\\lambda =$ D sin $\\theta (surface$ grating), matching de Broglie $\\lambda = h/\\sqrt{2meV}$.",
+        "A gas absorbs the same wavelengths it emits.",
+        "Finite-difference time domain (FDTD) updates each cell from neighbours (Laplacian).",
+        "Bright fringes: path difference $\\approx m\\lambda$."
+      ],
+      "answer": 2,
+      "explain": "Finite-difference time domain (FDTD) updates each cell from neighbours (Laplacian).",
+      "reason": "The principle of 2D Wave Equation / Ripple Tank is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Finite-difference time domain (FDTD) updates each cell from neighbours (Laplacian)."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "In 2D Wave Equation / Ripple Tank, what does “Drive frequency” change?",
+      "choices": [
+        "More incident photons means a larger photocathode current.",
+        "Oscillation rate of the source.",
+        "Bends the ions. Higher B → tighter arcs.",
+        "Centre of the highlighted wavelength band."
+      ],
+      "answer": 1,
+      "explain": "Oscillation rate of the source.",
+      "reason": "In 2D Wave Equation / Ripple Tank, what does “Drive frequency” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one 2D Wave Equation / Ripple Tank requires.",
+      "solution": "The required statement is: Oscillation rate of the source."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which full statement fits 2D Wave Equation / Ripple Tank?",
+      "choices": [
+        "The law requires: P(x) = |$\\psi(x)$|$^{2}$.",
+        "The law requires: Hyperbolic PDE for waves.",
+        "thermal efficiency is much higher",
+        "r = mv/(qB) ⇒ r $\\propto$ m/q for fixed v, B."
+      ],
+      "answer": 1,
+      "explain": "The law requires: Hyperbolic PDE for waves.",
+      "reason": "Which full statement fits 2D Wave Equation / Ripple Tank? The other choices contradict this law or belong to a different experiment. Only one statement is the one 2D Wave Equation / Ripple Tank requires.",
+      "solution": "The law requires: Hyperbolic PDE for waves."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to 2D Wave Equation / Ripple Tank?",
+      "choices": [
+        "Superposition of waves from two sources.",
+        "Hotter cathode → far more electrons cross the work function barrier (exponential dependence).",
+        "Finite-difference time domain (FDTD) updates each cell from neighbours (Laplacian).",
+        "The wave equation governs ripples, sound, and EM waves."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of 2D Wave Equation / Ripple Tank.",
+      "reason": "Three of these statements are facts of 2D Wave Equation / Ripple Tank. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Hotter cathode → far more electrons cross the work function barrier (exponential dependence). That statement is not the law of 2D Wave Equation / Ripple Tank."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which of these is about a different experiment, not 2D Wave Equation / Ripple Tank?",
+      "choices": [
+        "The law requires: Hyperbolic PDE for waves.",
+        "P(x) = |$\\psi(x)$|$^{2} \\cdot \\Delta x \\Delta p \\ge \\hbar/2$",
+        "The wave equation governs ripples, sound, and EM waves.",
+        "Oscillation rate of the source."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of 2D Wave Equation / Ripple Tank.",
+      "reason": "Three of these statements are facts of 2D Wave Equation / Ripple Tank. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: P(x) = |$\\psi(x)$|$^{2} \\cdot \\Delta x \\Delta p \\ge \\hbar/2$. That statement is not the law of 2D Wave Equation / Ripple Tank."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which line is out of place for 2D Wave Equation / Ripple Tank?",
+      "choices": [
+        "The wave equation governs ripples, sound, and EM waves.",
+        "The AI receives noisy peak-angle measurements at different voltages.",
+        "Strength of the oscillating point source.",
+        "Finite-difference time domain (FDTD) updates each cell from neighbours (Laplacian)."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of 2D Wave Equation / Ripple Tank.",
+      "reason": "Three of these statements are facts of 2D Wave Equation / Ripple Tank. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: The AI receives noisy peak-angle measurements at different voltages. That statement is not the law of 2D Wave Equation / Ripple Tank."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

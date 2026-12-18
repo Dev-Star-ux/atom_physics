@@ -1,0 +1,229 @@
+{
+  "moduleId": "arc_discharge",
+  "title": "Electric Arc Discharge — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "What most distinguishes an arc discharge from a glow discharge?",
+      "choices": [
+        "The arc carries less current than a glow discharge",
+        "The arc has no visible light output",
+        "The arc's hot cathode emits electrons thermionically, sustaining very high current at comparatively low voltage",
+        "The arc requires a much higher voltage than a glow discharge to strike"
+      ],
+      "answer": 2,
+      "explain": "A glow discharge relies on a cold cathode and a large cathode-fall voltage to liberate electrons; an arc's cathode spot is hot enough for thermionic emission, so it sustains high current at relatively low voltage.",
+      "reason": "What most distinguishes an arc discharge from a glow discharge? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electric Arc Discharge requires.",
+      "solution": "The required statement is: The arc's hot cathode emits electrons thermionically, sustaining very high current at comparatively low voltage. A glow discharge relies on a cold cathode and a large cathode-fall voltage to liberate electrons; an arc's cathode spot is hot enough for thermionic emission, so it sustains high current at relatively low voltage."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "As arc current I increases (over the normal operating range), the arc voltage V:",
+      "choices": [
+        "Increases proportionally, like an ordinary resistor",
+        "Decreases — the arc has a negative differential resistance, dV/dI < 0",
+        "Stays exactly constant regardless of I",
+        "Increases quadratically with I"
+      ],
+      "answer": 1,
+      "explain": "The Ayrton-style relation V = a + b/I + (c + d/I)L has terms that fall with increasing I, giving the arc's characteristic falling V–I curve.",
+      "reason": "As arc current I increases (over the normal operating range), the arc voltage V:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Electric Arc Discharge requires.",
+      "solution": "The required statement is: Decreases — the arc has a negative differential resistance, dV/dI < 0. The Ayrton-style relation V = a + b/I + (c + d/I)L has terms that fall with increasing I, giving the arc's characteristic falling V–I curve."
+    },
+    {
+      "id": "q3",
+      "type": "blank",
+      "prompt": "Because the arc's V-I curve has a ____ slope, an arc across a fixed-voltage supply with no series limiting element is unstable and current can run away.",
+      "answer": "negative",
+      "accept": [
+        "negative",
+        "falling",
+        "downward"
+      ],
+      "explain": "Negative differential resistance (dV/dI < 0) means a small rise in current lowers the arc's voltage requirement, leaving more source voltage to drive still more current — hence the need for a ballast (series resistor, reactor, or current-limited supply) to pin a stable operating point.",
+      "reason": "Because the arc's V-I curve has a ____ slope, an arc across a fixed-voltage supply with no series limiting element is unstable and current can run away. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is negative. Negative differential resistance (dV/dI < 0) means a small rise in current lowers the arc's voltage requirement, leaving more source voltage to drive still more current — hence the need for a ballast (series resistor, reactor, or current-limited supply) to pin a stable operating point."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "Using V = a + b/I + (c + d/I)L with a=15 V, b=15 $V\\cdot A$, c=1 V/cm, d=3 $V\\cdot A/cm$, find V (in volts) for I = 100 A and L = 1 cm.",
+      "answer": 16.18,
+      "tolerance": 0.1,
+      "unit": "V",
+      "explain": "V = 15 + 15/100 + (1 + 3/100)(1) = 15 + 0.15 + 1.03 = 16.18 V.",
+      "reason": "Using V = a + b/I + (c + d/I)L with a=15 V, b=15 $V\\cdot A$, c=1 V/cm, d=3 $V\\cdot A/cm$, find V (in volts) for I = 100 A and L = 1 cm.. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. V = 15 + 15/100 + (1 + 3/100)(1) = 15 + 0.15 + 1.03 = 16.18 V."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. What most distinguishes an arc discharge from a glow discharge? Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: The arc requires a much higher voltage than a glow discharge to strike",
+        "The law requires: The arc has no visible light output",
+        "The law requires: A glow discharge relies on a cold cathode and a large cathode-fall voltage to liberate electrons; an arc's cathode spot is hot enough for thermionic emission, so it sustains high current at relatively low voltage.",
+        "The law requires: The arc carries less current than a glow discharge"
+      ],
+      "answer": 2,
+      "explain": "A glow discharge relies on a cold cathode and a large cathode-fall voltage to liberate electrons; an arc's cathode spot is hot enough for thermionic emission, so it sustains high current at relatively low voltage.",
+      "reason": "Harder follow-up. What most distinguishes an arc discharge from a glow discharge? Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electric Arc Discharge requires.",
+      "solution": "The law requires: A glow discharge relies on a cold cathode and a large cathode-fall voltage to liberate electrons; an arc's cathode spot is hot enough for thermionic emission, so it sustains high current at relatively low voltage."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Electric Arc Discharge?",
+      "choices": [
+        "The inner electron feels a charge of about Z-1, because the other K electron screens the nucleus.",
+        "An electric arc is a hot, thermally sustained discharge.",
+        "Above an onset voltage the meniscus becomes a Taylor cone and a thin jet is drawn out.",
+        "A positron annihilates with an electron producing two 511 keV photons ~180° apart."
+      ],
+      "answer": 1,
+      "explain": "An electric arc is a hot, thermally sustained discharge.",
+      "reason": "The principle of Electric Arc Discharge is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: An electric arc is a hot, thermally sustained discharge."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Electric Arc Discharge?",
+      "choices": [
+        "$V_g$ V $((R_3)/(R_1+R_3) - (R_x)/(R_2+R_x) )$",
+        "V = a + (b)/(I) + (c + (d)/(I) )L (dV)/(dI) < 0",
+        "$\\psi_{nlm}(r,\\theta,\\phi) = R_{nl}(r)\\cdot Y_{lm}(\\theta,\\phi) \\cdot E_{n} = -13.6 / n^{2}$ eV",
+        "$\\lambda = 1 / (n\\cdot\\sigma) \\cdot$ T = $exp(-L / \\lambda)$"
+      ],
+      "answer": 1,
+      "explain": "V = a + (b)/(I) + (c + (d)/(I) )L (dV)/(dI) < 0",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Electric Arc Discharge uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: V = a + (b)/(I) + (c + (d)/(I) )L (dV)/(dI) < 0."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Electric Arc Discharge?",
+      "choices": [
+        "Reset to see a new noisy path.",
+        "Gold dot = operating point on the falling V-I curve.",
+        "Dashed arc = rolling sphere; shaded triangle = protected zone; gold marker = (I, $R_p)$.",
+        "2D: cyan $Re(\\psi)$ above purple |$\\psi$|$^{2}$."
+      ],
+      "answer": 1,
+      "explain": "Gold dot = operating point on the falling V–I curve.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Gold dot = operating point on the falling V-I curve."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Electric Arc Discharge, what does “Arc current I” change?",
+      "choices": [
+        "Teaching stand-in for solid-angle / ring coverage.",
+        "Infinite square well — walls at x=0 and x=L.",
+        "Higher frequency → shorter wavelength → tighter fringes.",
+        "Raise I and watch arc voltage V fall — negative differential resistance."
+      ],
+      "answer": 3,
+      "explain": "Raise I and watch arc voltage V fall — negative differential resistance.",
+      "reason": "In Electric Arc Discharge, what does “Arc current I” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electric Arc Discharge requires.",
+      "solution": "The required statement is: Raise I and watch arc voltage V fall — negative differential resistance."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Electric Arc Discharge actually require?",
+      "choices": [
+        "$E_onset = 30\\delta(1+0.301/\\sqrt{\\delta r})$ decreases as $\\delta$ falls, so thinner air at altitude ionizes more easily and corona onset voltage is lower than at standard density.",
+        "The arc's hot cathode emits electrons thermionically, sustaining very high current at comparatively low voltage",
+        "The law requires: Balance requires the two voltage-divider ratios to match: R3/(R1+R3) = Rx/(R2+Rx), which simplifies to $R1\\cdot Rx = R2\\cdot R3.$",
+        "Evanescent wave in classically forbidden region."
+      ],
+      "answer": 1,
+      "explain": "The arc's hot cathode emits electrons thermionically, sustaining very high current at comparatively low voltage",
+      "reason": "Which statement does Electric Arc Discharge actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electric Arc Discharge requires.",
+      "solution": "The required statement is: The arc's hot cathode emits electrons thermionically, sustaining very high current at comparatively low voltage."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Electric Arc Discharge?",
+      "choices": [
+        "Interactive $N\\times Z$ chart — click a nuclide for properties, then show its decay chain $(\\alpha / \\beta^{-}$ steps).",
+        "High-current, low-voltage, thermally-sustained arc between two electrodes: negative differential resistance, live falling V-I characteristic.",
+        "An AI discovers the Rydberg constant $R_H$ from line wavelengths.",
+        "Dual 2D|3D D-T fusion: tokamak plasma view, 4 collision lanes, Coulomb barrier plot, cumulative energy."
+      ],
+      "answer": 1,
+      "explain": "High-current, low-voltage, thermally-sustained arc between two electrodes: negative differential resistance, live falling V–I characteristic.",
+      "reason": "Which description matches Electric Arc Discharge? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electric Arc Discharge requires.",
+      "solution": "The required statement is: High-current, low-voltage, thermally-sustained arc between two electrodes: negative differential resistance, live falling V-I characteristic."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Electric Arc Discharge make?",
+      "choices": [
+        "Repeating dips at multiples of $E_{0}$ prove quantization.",
+        "Silver atoms fly between the poles of an uneven magnet.",
+        "A tiny cathode spot is so hot it emits electrons thermionically, so the arc carries huge current at relatively low voltage — unlike a cold-cathode glow.",
+        "An electron in an atom isn't a dot on an orbit — it's a cloud of probability."
+      ],
+      "answer": 2,
+      "explain": "A tiny cathode spot is so hot it emits electrons thermionically, so the arc carries huge current at relatively low voltage — unlike a cold-cathode glow.",
+      "reason": "The principle of Electric Arc Discharge is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A tiny cathode spot is so hot it emits electrons thermionically, so the arc carries huge current at relatively low voltage — unlike a cold-cathode glow."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Electric Arc Discharge?",
+      "choices": [
+        "The top strip is what a simple spectroscope shows.",
+        "Channel brightens/thickens as I rises.",
+        "Lower energy → more bending.",
+        "Green dashed = vacuum line energies."
+      ],
+      "answer": 1,
+      "explain": "Channel brightens/thickens as I rises.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Channel brightens/thickens as I rises."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "In Electric Arc Discharge, what does “Gap length L” change?",
+      "choices": [
+        "Oscillation rate of the source.",
+        "Increase the electrode gap to see the V-I curve shift to higher voltage.",
+        "Electron drops from $n_{2}$ to the series ground level $n_{1}$.",
+        "Gaussian trial $\\psi \\propto exp(-\\alpha x^{2})$. Minimize $\\langle H\\rangle$ vs $\\alpha$."
+      ],
+      "answer": 1,
+      "explain": "Increase the electrode gap to see the V–I curve shift to higher voltage.",
+      "reason": "In Electric Arc Discharge, what does “Gap length L” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electric Arc Discharge requires.",
+      "solution": "The required statement is: Increase the electrode gap to see the V-I curve shift to higher voltage."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which full statement fits Electric Arc Discharge?",
+      "choices": [
+        "reduce leakage current / noise for good resolution",
+        "A glow discharge relies on a cold cathode and a large cathode-fall voltage to liberate electrons; an arc's cathode spot is hot enough for thermionic emission, so it sustains high…",
+        "The superconductor actively expels an existing field, whereas a perfect conductor would only freeze in whatever field was present when it became resistance-free",
+        "The screening in the $K\\alpha$ formula is 1, so the charge is Z - 1."
+      ],
+      "answer": 1,
+      "explain": "A glow discharge relies on a cold cathode and a large cathode-fall voltage to liberate electrons; an arc's cathode spot is hot enough for thermionic emission, so it sustains high current at relatively low voltage.",
+      "reason": "Which full statement fits Electric Arc Discharge? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electric Arc Discharge requires.",
+      "solution": "The required statement is: A glow discharge relies on a cold cathode and a large cathode-fall voltage to liberate electrons; an arc's cathode spot is hot enough for thermionic emission, so it sustains high…."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

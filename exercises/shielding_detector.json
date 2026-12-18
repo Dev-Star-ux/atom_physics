@@ -1,0 +1,230 @@
+{
+  "moduleId": "shielding_detector",
+  "title": "Shielding and Detector Counts — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Narrow-beam attenuation follows:",
+      "choices": [
+        "I = $I_{0} / \\mu x$ always",
+        "I = $I_{0}$ e^$(-\\mu x)$",
+        "I = $I_{0} + \\mu x$",
+        "I independent of x"
+      ],
+      "answer": 1,
+      "explain": "Exponential law with linear attenuation coefficient μ.",
+      "reason": "Narrow-beam attenuation follows:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Shielding and Detector Counts requires.",
+      "solution": "The required statement is: I = $I_{0}$ e^$(-\\mu x)$. Exponential law with linear attenuation coefficient $\\mu$."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "The half-value layer (HVL) is the thickness that reduces I to ____ of $I_{0}$.",
+      "answer": "1/2",
+      "accept": [
+        "1/2",
+        "0.5",
+        "half",
+        "50%"
+      ],
+      "explain": "HVL = ln2 / μ.",
+      "reason": "The half-value layer (HVL) is the thickness that reduces I to ____ of $I_{0}$. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is 1/2. HVL = ln2 / $\\mu$."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "For fast neutrons, which shield is generally better in this teaching model?",
+      "choices": [
+        "thin lead only",
+        "glass",
+        "borated polyethylene / water",
+        "vacuum"
+      ],
+      "answer": 2,
+      "explain": "Hydrogenous + boron materials moderate and absorb neutrons better than lead.",
+      "reason": "For fast neutrons, which shield is generally better in this teaching model? The other choices contradict this law or belong to a different experiment. Only one statement is the one Shielding and Detector Counts requires.",
+      "solution": "The required statement is: borated polyethylene / water. Hydrogenous + boron materials moderate and absorb neutrons better than lead."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "If $\\mu = 0.5 cm^{-1}$ and x = 2 cm, $I/I_{0} =$ e^$(-1) \\approx$ ?",
+      "answer": 0.37,
+      "tolerance": 0.02,
+      "unit": "",
+      "explain": "e^(−1) ≈ 0.368.",
+      "reason": "If $\\mu = 0.5 cm^{-1}$ and x = 2 cm, $I/I_{0} =$ e^$(-1) \\approx$ . Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. e^(−1) $\\approx 0.368.$ The value is 0.37."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Narrow-beam attenuation follows. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: I independent of x",
+        "The law requires: I = $I_{0} + \\mu x$",
+        "The law requires: Exponential law with linear attenuation coefficient $\\mu$.",
+        "The law requires: I = $I_{0} / \\mu x$ always"
+      ],
+      "answer": 2,
+      "explain": "Exponential law with linear attenuation coefficient μ.",
+      "reason": "Harder follow-up. Narrow-beam attenuation follows. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Shielding and Detector Counts requires.",
+      "solution": "The law requires: Exponential law with linear attenuation coefficient $\\mu$."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Shielding and Detector Counts?",
+      "choices": [
+        "Detecting which slit each photon took (which-path) destroys the fringes (particle).",
+        "A detector behind a shield measures the transmitted intensity.",
+        "The pattern of landing positions — the mass spectrum — shows each isotope's mass and abundance, a fingerprint unique to the element.",
+        "A galvanometer connects the midpoints."
+      ],
+      "answer": 1,
+      "explain": "A detector behind a shield measures the transmitted intensity.",
+      "reason": "The principle of Shielding and Detector Counts is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A detector behind a shield measures the transmitted intensity."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Shielding and Detector Counts?",
+      "choices": [
+        "The solid curve updates the moment a pump changes.",
+        "Gold dot = current thickness on the transmission curve.",
+        "2D: Bloch sphere side view + FID plot.",
+        "Above $T_c$: magnet down, field through."
+      ],
+      "answer": 1,
+      "explain": "Gold dot = current thickness on the transmission curve.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Gold dot = current thickness on the transmission curve."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Shielding and Detector Counts, what does “Thickness” change?",
+      "choices": [
+        "Positive → drawn to high field; negative → repelled.",
+        "Larger orbit → slower period (Kepler-like).",
+        "Increase x to see exponential drop in count rate.",
+        "Quick presets. Each nucleus is simulated with a random chance to decay each step."
+      ],
+      "answer": 2,
+      "explain": "Increase x to see exponential drop in count rate.",
+      "reason": "In Shielding and Detector Counts, what does “Thickness” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Shielding and Detector Counts requires.",
+      "solution": "The required statement is: Increase x to see exponential drop in count rate."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Shielding and Detector Counts actually require?",
+      "choices": [
+        "Charge → expose → develop → transfer → fuse",
+        "Exponential law with linear attenuation coefficient $\\mu$.",
+        "energy is shared with a neutrino",
+        "The law requires: Principal, angular, magnetic."
+      ],
+      "answer": 1,
+      "explain": "Exponential law with linear attenuation coefficient μ.",
+      "reason": "Which statement does Shielding and Detector Counts actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Shielding and Detector Counts requires.",
+      "solution": "The required statement is: Exponential law with linear attenuation coefficient $\\mu$."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Shielding and Detector Counts?",
+      "choices": [
+        "Tune $\\lambda$ and slit separation; AI discovers h from E = $h\\nu$.",
+        "Localized self-sustained ionization at a sharp point or thin wire once the local field exceeds Peek's-law threshold — even when the average gap field stays low.",
+        "Source → shield → detector: $\\alpha/\\beta/\\gamma/n$ attenuation by lead, concrete, water, borated poly; live $I/I_{0}$ curve.",
+        "Sharp grounded rod: field concentration + preferred strike attachment + safe path to ground; rolling-sphere protection radius."
+      ],
+      "answer": 2,
+      "explain": "Source → shield → detector: α/β/γ/n attenuation by lead, concrete, water, borated poly; live I/I₀ curve.",
+      "reason": "Which description matches Shielding and Detector Counts? The other choices contradict this law or belong to a different experiment. Only one statement is the one Shielding and Detector Counts requires.",
+      "solution": "The required statement is: Source → shield → detector: $\\alpha/\\beta/\\gamma/n$ attenuation by lead, concrete, water, borated poly; live $I/I_{0}$ curve. Source → shield → detector: $\\alpha/\\beta/\\gamma/n$ attenuation by lead, concrete, water, borated poly; live $I/I_{0}$ curve."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Shielding and Detector Counts make?",
+      "choices": [
+        "Unobserved photons through a double slit build an interference pattern (wave).",
+        "For a narrow beam, I = $I_{0}$ e^$(-\\mu x)$.",
+        "Paschen’s law says the breakdown voltage $V_b$ depends only on the product $p\\cdot d (pressure \\times$ gap).",
+        "In electrostatic equilibrium, free charges on a hollow conductor rearrange until their field cancels any external field inside the cavity — $E_inside = 0$ for an ideal closed…"
+      ],
+      "answer": 1,
+      "explain": "For a narrow beam, I = I₀ e^(−μx).",
+      "reason": "The principle of Shielding and Detector Counts is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: For a narrow beam, I = $I_{0}$ e^$(-\\mu x)$. For a narrow beam, I = $I_{0}$ e^$(-\\mu x)$."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Shielding and Detector Counts?",
+      "choices": [
+        "2D: two rays + wavefronts; green $I(\\theta)$ peaks at Bragg angles.",
+        "A Gaussian packet spreads, reflects, and can tunnel through a barrier.",
+        "Lower energy → more bending.",
+        "Beam fades through the slab."
+      ],
+      "answer": 3,
+      "explain": "Beam fades through the slab.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Beam fades through the slab."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Shielding and Detector Counts?",
+      "choices": [
+        "Accelerating charges radiate classically.",
+        "borated polyethylene / water",
+        "R = FWHM/E; often given in % at 662 keV for NaI.",
+        "Cooling $(LN_{2}$ or cryocooler) keeps leakage noise low so peaks stay sharp."
+      ],
+      "answer": 1,
+      "explain": "borated polyethylene / water",
+      "reason": "Which full statement fits Shielding and Detector Counts? The other choices contradict this law or belong to a different experiment. Only one statement is the one Shielding and Detector Counts requires.",
+      "solution": "The required statement is: borated polyethylene / water."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Shielding and Detector Counts require?",
+      "choices": [
+        "Each dot here is a place the electron is likely to be; blue and red mark where the wavefunction is positive or negative.",
+        "High-viscosity polymer solutions resist breakup; the jet whips and stretches into a nanofiber (electrospinning).",
+        "The wave equation governs ripples, sound, and EM waves.",
+        "Different radiations and materials have very different $\\mu$: $\\alpha/\\beta$ stop easily; $\\gamma$ needs dense high-Z; neutrons favor hydrogenous / borated materials."
+      ],
+      "answer": 3,
+      "explain": "Different radiations and materials have very different μ: α/β stop easily; γ needs dense high-Z; neutrons favor hydrogenous / borated materials.",
+      "reason": "The principle of Shielding and Detector Counts is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Different radiations and materials have very different $\\mu$: $\\alpha/\\beta$ stop easily; $\\gamma$ needs dense high-Z; neutrons favor hydrogenous / borated materials."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Shielding and Detector Counts?",
+      "choices": [
+        "$\\lambda$ is the decay constant; $T\\frac{1}{2} = ln2/\\lambda$.",
+        "Hydrogenous + boron materials moderate and absorb neutrons better than lead.",
+        "$\\lambda = 2.9e-3/2900 = 1\\times10^{-6}$ m = 1 $\\mu m$.",
+        "Semiconductor HPGe peaks are far sharper than scintillator NaI peaks."
+      ],
+      "answer": 1,
+      "explain": "Hydrogenous + boron materials moderate and absorb neutrons better than lead.",
+      "reason": "Which of these is the law used in Shielding and Detector Counts? The other choices contradict this law or belong to a different experiment. Only one statement is the one Shielding and Detector Counts requires.",
+      "solution": "The required statement is: Hydrogenous + boron materials moderate and absorb neutrons better than lead."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

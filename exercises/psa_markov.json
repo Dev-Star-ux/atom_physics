@@ -1,0 +1,82 @@
+{
+  "moduleId": "psa_markov",
+  "title": "Markov models — Exercises",
+  "choiceOrder": "shuffled-v1",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Repair and the order of failures: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "Two pumps can be both running, one failed, or both failed. Repair moves the state back.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "Two pumps can be both running, one failed, or both failed. Repair moves the state back.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Two pumps can be both running, one failed, or both failed. Repair moves the state back."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "Repair and the order of failures: which statement belongs to this experiment?",
+      "choices": [
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function.",
+        "Two pumps can be both running, one failed, or both failed. Repair moves the state back.",
+        "The plant is safe whenever the reactor is shut down."
+      ],
+      "answer": 2,
+      "explain": "Two pumps can be both running, one failed, or both failed. Repair moves the state back.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Two pumps can be both running, one failed, or both failed. Repair moves the state back."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "Repair and the order of failures: which statement belongs to this experiment?",
+      "choices": [
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters.",
+        "The plant is safe whenever the reactor is shut down.",
+        "Two pumps can be both running, one failed, or both failed. Repair moves the state back."
+      ],
+      "answer": 3,
+      "explain": "Two pumps can be both running, one failed, or both failed. Repair moves the state back.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Two pumps can be both running, one failed, or both failed. Repair moves the state back."
+    },
+    {
+      "id": "q4",
+      "type": "selection",
+      "prompt": "Repair and the order of failures: which statement belongs to this experiment?",
+      "choices": [
+        "Two pumps can be both running, one failed, or both failed. Repair moves the state back.",
+        "The plant is safe whenever the reactor is shut down.",
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function."
+      ],
+      "answer": 0,
+      "explain": "Two pumps can be both running, one failed, or both failed. Repair moves the state back.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Two pumps can be both running, one failed, or both failed. Repair moves the state back."
+    },
+    {
+      "id": "q5",
+      "type": "selection",
+      "prompt": "Repair and the order of failures: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "Two pumps can be both running, one failed, or both failed. Repair moves the state back.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "Two pumps can be both running, one failed, or both failed. Repair moves the state back.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Two pumps can be both running, one failed, or both failed. Repair moves the state back."
+    }
+  ]
+}

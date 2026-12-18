@@ -1,0 +1,214 @@
+{
+  "moduleId": "pet_tracer",
+  "title": "PET / Medical Tracer — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "PET imaging uses coincidence detection of:",
+      "choices": [
+        "alpha particles only",
+        "radio waves",
+        "511 keV gamma pairs from annihilation",
+        "visible light"
+      ],
+      "answer": 2,
+      "explain": "β⁺ annihilates with e⁻ → two 511 keV γ back-to-back.",
+      "reason": "PET imaging uses coincidence detection of:. The other choices contradict this law or belong to a different experiment. Only one statement is the one PET / Medical Tracer requires.",
+      "solution": "The required statement is: 511 keV gamma pairs from annihilation. $\\beta^{+}$ annihilates with $e^{-}$ → two 511 keV $\\gamma$ back-to-back."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Tracer activity falls as A(t) = $A_{0}$ e^(-____ t).",
+      "answer": "λ",
+      "accept": [
+        "λ",
+        "lambda"
+      ],
+      "explain": "Same exponential law as other decays.",
+      "reason": "Tracer activity falls as A(t) = $A_{0}$ e^(-____ t). The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is $\\lambda$. Same exponential law as other decays."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "F-18 $T\\frac{1}{2} \\approx 110$ min. After 110 min, fraction remaining?",
+      "answer": 0.5,
+      "tolerance": 0.02,
+      "unit": "",
+      "explain": "One half-life → 50%.",
+      "reason": "F-18 $T\\frac{1}{2} \\approx 110$ min. After 110 min, fraction remaining. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. One half-life → 50%. The value is 0.5."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. PET imaging uses coincidence detection of. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: radio waves",
+        "The law requires: visible light",
+        "The law requires: alpha particles only",
+        "The law requires: $\\beta^{+}$ annihilates with $e^{-}$ → two 511 keV $\\gamma$ back-to-back."
+      ],
+      "answer": 3,
+      "explain": "β⁺ annihilates with e⁻ → two 511 keV γ back-to-back.",
+      "reason": "Harder follow-up. PET imaging uses coincidence detection of. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one PET / Medical Tracer requires.",
+      "solution": "The law requires: $\\beta^{+}$ annihilates with $e^{-}$ → two 511 keV $\\gamma$ back-to-back."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of PET / Medical Tracer?",
+      "choices": [
+        "Below the threshold frequency $\\nu_{0} =$ W/h, no electrons emerge regardless of intensity.",
+        "Positron emitters are produced in cyclotrons, injected, and imaged before they decay.",
+        "A Gaussian packet saturates $\\Delta x\\cdot\\Delta p = \\hbar/2.$",
+        "Power P = VI is still large because I is large."
+      ],
+      "answer": 1,
+      "explain": "Positron emitters are produced in cyclotrons, injected, and imaged before they decay.",
+      "reason": "The principle of PET / Medical Tracer is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Positron emitters are produced in cyclotrons, injected, and imaged before they decay."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in PET / Medical Tracer?",
+      "choices": [
+        "Above: discrete ejection events.",
+        "Pink uptake fades as tracer decays.",
+        "Below $T_c$: expelled field + hovering magnet.",
+        "v-field heatmap evolves in time."
+      ],
+      "answer": 1,
+      "explain": "Pink uptake fades as tracer decays.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Pink uptake fades as tracer decays."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "Which statement does PET / Medical Tracer actually require?",
+      "choices": [
+        "$V_b$ is a function of the single variable $p\\cdot d$, not p or d individually.",
+        "in different 2p orbitals, with parallel spins",
+        "Fewer collisions in water → faster moderation in this teaching model.",
+        "511 keV gamma pairs from annihilation"
+      ],
+      "answer": 3,
+      "explain": "511 keV gamma pairs from annihilation",
+      "reason": "Which statement does PET / Medical Tracer actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one PET / Medical Tracer requires.",
+      "solution": "The required statement is: 511 keV gamma pairs from annihilation."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which description matches PET / Medical Tracer?",
+      "choices": [
+        "One photon can eject one photoelectron — let an AI discover hc.",
+        "Short-lived $\\beta^{+}$ tracers (F-18 FDG) decay with known $T\\frac{1}{2}$; annihilation $\\gamma$ pairs detected in a PET ring.",
+        "An AI discovers h from the KE vs frequency line.",
+        "Count rate vs distance (inverse square) and lead shielding — Poisson ticks on a teaching GM tube model."
+      ],
+      "answer": 1,
+      "explain": "Short-lived β⁺ tracers (F-18 FDG) decay with known T½; annihilation γ pairs detected in a PET ring.",
+      "reason": "Which description matches PET / Medical Tracer? The other choices contradict this law or belong to a different experiment. Only one statement is the one PET / Medical Tracer requires.",
+      "solution": "The required statement is: Short-lived $\\beta^{+}$ tracers (F-18 FDG) decay with known $T\\frac{1}{2}$; annihilation $\\gamma$ pairs detected in a PET ring. Short-lived $\\beta^{+}$ tracers (F-18 FDG) decay with known $T\\frac{1}{2}$; annihilation $\\gamma$ pairs detected in a PET ring."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which claim does the principle of PET / Medical Tracer make?",
+      "choices": [
+        "The pattern of landing positions — the mass spectrum — shows each isotope's mass and abundance, a fingerprint unique to the element.",
+        "$\\beta^{+}$ annihilates with $e^{-}$ → two 511 keV $\\gamma$ in opposite directions — coincidence detection builds the scan.",
+        "Electrons striking a metal target produce bremsstrahlung X-rays whose shortest wavelength is set by the tube voltage.",
+        "(4) Transfer: another field pulls toner onto paper."
+      ],
+      "answer": 1,
+      "explain": "β⁺ annihilates with e⁻ → two 511 keV γ in opposite directions — coincidence detection builds the scan.",
+      "reason": "The principle of PET / Medical Tracer is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: $\\beta^{+}$ annihilates with $e^{-}$ → two 511 keV $\\gamma$ in opposite directions — coincidence detection builds the scan."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab PET / Medical Tracer?",
+      "choices": [
+        "Raise frequency past threshold — electrons appear instantly.",
+        "Radiation OFF: orbits look stable (unphysical).",
+        "In 3D follow the orange labels ①→⑤.",
+        "Purple lines = annihilation $\\gamma$ pair."
+      ],
+      "answer": 3,
+      "explain": "Purple lines = annihilation γ pair.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Purple lines = annihilation $\\gamma$ pair."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which full statement fits PET / Medical Tracer?",
+      "choices": [
+        "It absorbs incident photons and ejects photoelectrons via the photoelectric effect",
+        "The law requires: Photoelectric absorption in matter.",
+        "$\\beta^{+}$ annihilates with $e^{-}$ → two 511 keV $\\gamma$ back-to-back.",
+        "$^{235}U$ is fissile — thermal n capture can lead to fission with ~200 MeV released."
+      ],
+      "answer": 2,
+      "explain": "β⁺ annihilates with e⁻ → two 511 keV γ back-to-back.",
+      "reason": "Which full statement fits PET / Medical Tracer? The other choices contradict this law or belong to a different experiment. Only one statement is the one PET / Medical Tracer requires.",
+      "solution": "The required statement is: $\\beta^{+}$ annihilates with $e^{-}$ → two 511 keV $\\gamma$ back-to-back."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which of these is the law used in PET / Medical Tracer?",
+      "choices": [
+        "k > 1 → each generation grows.",
+        "The rolling sphere's radius is the striking distance $r_s$, which depends on the prospective stroke current; the sphere's motion traces the boundary of the protected zone.",
+        "Same exponential law as other decays.",
+        "U-235 is fissile with slow neutrons."
+      ],
+      "answer": 2,
+      "explain": "Same exponential law as other decays.",
+      "reason": "Which of these is the law used in PET / Medical Tracer? The other choices contradict this law or belong to a different experiment. Only one statement is the one PET / Medical Tracer requires.",
+      "solution": "The required statement is: Same exponential law as other decays."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which statement does PET / Medical Tracer actually require?",
+      "choices": [
+        "wavelength-dependent refraction",
+        "The law requires: $\\partial u/\\partial t=D\\nabla^{2}u$ is parabolic.",
+        "$r_s = 10 \\cdot 10^0.65 \\approx 10 \\cdot 4.47 \\approx 44.7$ m.",
+        "The law requires: $\\beta^{+}$ annihilates with $e^{-}$ → two 511 keV $\\gamma$ back-to-back."
+      ],
+      "answer": 3,
+      "explain": "The law requires: β⁺ annihilates with e⁻ → two 511 keV γ back-to-back.",
+      "reason": "Which statement does PET / Medical Tracer actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one PET / Medical Tracer requires.",
+      "solution": "The law requires: $\\beta^{+}$ annihilates with $e^{-}$ → two 511 keV $\\gamma$ back-to-back."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to PET / Medical Tracer?",
+      "choices": [
+        "Pink uptake fades as tracer decays.",
+        "Same exponential law as other decays.",
+        "$\\beta^{+}$ annihilates with $e^{-}$ → two 511 keV $\\gamma$ in opposite directions — coincidence detection builds the scan.",
+        "Just inside the surface, B decays as B(x) = $B_{0}$ e^$-x/\\lambda_L$ over the London depth $\\lambda_L$."
+      ],
+      "answer": 3,
+      "explain": "That statement is not the law of PET / Medical Tracer.",
+      "reason": "Three of these statements are facts of PET / Medical Tracer. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Just inside the surface, B decays as B(x) = $B_{0}$ e^$-x/\\lambda_L$ over the London depth $\\lambda_L$. That statement is not the law of PET / Medical Tracer."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

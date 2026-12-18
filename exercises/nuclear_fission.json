@@ -1,0 +1,214 @@
+{
+  "moduleId": "nuclear_fission",
+  "title": "Nuclear Fission — Chain Reaction — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "If k > 1, the chain reaction typically:",
+      "choices": [
+        "Stops producing neutrons",
+        "Requires zero enrichment",
+        "Grows (supercritical)",
+        "Dies out immediately"
+      ],
+      "answer": 2,
+      "explain": "k > 1 → each generation grows.",
+      "reason": "If k > 1, the chain reaction typically:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Fission — Chain Reaction requires.",
+      "solution": "The required statement is: Grows (supercritical). k > 1 → each generation grows."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "The fissile isotope that usually splits is U-____.",
+      "answer": "235",
+      "accept": [
+        "235",
+        "U-235",
+        "U235"
+      ],
+      "explain": "U-235 is fissile with slow neutrons.",
+      "reason": "The fissile isotope that usually splits is U-____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is 235. U-235 is fissile with slow neutrons."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If 1000 neutrons become 1200 next generation, k =?",
+      "answer": 1.2,
+      "tolerance": 0.01,
+      "unit": "",
+      "explain": "1200/1000 = 1.2.",
+      "reason": "If 1000 neutrons become 1200 next generation, k =. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. 1200/1000 = 1.2."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. If k > 1, the chain reaction typically. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: Dies out immediately",
+        "The law requires: Requires zero enrichment",
+        "The law requires: Stops producing neutrons",
+        "The law requires: k > 1 → each generation grows."
+      ],
+      "answer": 3,
+      "explain": "k > 1 → each generation grows.",
+      "reason": "Harder follow-up. If k > 1, the chain reaction typically. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Fission — Chain Reaction requires.",
+      "solution": "The law requires: k > 1 → each generation grows."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Nuclear Fission — Chain Reaction?",
+      "choices": [
+        "An RF pulse tips M into the transverse plane; it precesses at the Larmor frequency and decays by T2 while $M_z$ recovers with T1.",
+        "A slow neutron can split a uranium-235 nucleus into two lighter fragments, free 2-3 more neutrons, and release about 200 MeV.",
+        "Born rule: you never see $\\psi$ itself — detections sample |$\\psi$|$^{2}$ one hit at a time.",
+        "Because you only look for zero current, battery drift and galvanometer scale errors cancel out — that is why bridges are precise."
+      ],
+      "answer": 1,
+      "explain": "A slow neutron can split a uranium-235 nucleus into two lighter fragments, free 2–3 more neutrons, and release about 200 MeV.",
+      "reason": "The principle of Nuclear Fission — Chain Reaction is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A slow neutron can split a uranium-235 nucleus into two lighter fragments, free 2-3 more neutrons, and release about 200 MeV."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Nuclear Fission — Chain Reaction?",
+      "choices": [
+        "PMT gain $\\approx \\delta^N \\cdot$ Solar: I $\\propto$ light intensity",
+        "(1)/( $)=R_H ( 1n_1^2- 1n_2^2 )$",
+        "Q = It n = (Q)/(zF) m = (I t M)/(zF)",
+        "U-235 + n → fragments A + B + (2-3)n + ~200 MeV $\\cdot$ k = $N_next / N_now$"
+      ],
+      "answer": 3,
+      "explain": "U-235 + n → fragments A + B + (2–3)n + ~200 MeV · k = N_next / N_now",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Nuclear Fission — Chain Reaction uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: U-235 + n → fragments A + B + (2-3)n + ~200 MeV $\\cdot$ k = $N_next / N_now$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Nuclear Fission — Chain Reaction?",
+      "choices": [
+        "3D: Bohr orbits + ladder + spectrum panel.",
+        "3D: cavity aperture emits; the sphere shows the thermal colour.",
+        "Orange = U-235 (can fission).",
+        "Bottom plot: red barrier vs green KE from temperature."
+      ],
+      "answer": 2,
+      "explain": "Orange = U-235 (can fission).",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Orange = U-235 (can fission)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Nuclear Fission — Chain Reaction, what does “U-235 enrichment” change?",
+      "choices": [
+        "Total angular momentum quantum number (0…4).",
+        "Percent of nuclei that are fissile U-235 (rest mostly U-238).",
+        "Distance from needle tip to the grounded plane.",
+        "Blackbody temperature in kelvin (Sun $\\approx 5800$ K)."
+      ],
+      "answer": 1,
+      "explain": "Percent of nuclei that are fissile U-235 (rest mostly U-238).",
+      "reason": "In Nuclear Fission — Chain Reaction, what does “U-235 enrichment” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Fission — Chain Reaction requires.",
+      "solution": "The required statement is: Percent of nuclei that are fissile U-235 (rest mostly U-238)."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Nuclear Fission — Chain Reaction actually require?",
+      "choices": [
+        "Selection: often more activity — teaching qualitative.",
+        "k > 1 → each generation grows.",
+        "Waves dump continuous energy; quantum needs hf.",
+        "The law requires: Large-angle $\\alpha$ scatters require a compact massive nucleus."
+      ],
+      "answer": 1,
+      "explain": "k > 1 → each generation grows.",
+      "reason": "Which statement does Nuclear Fission — Chain Reaction actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Fission — Chain Reaction requires.",
+      "solution": "The required statement is: k > 1 → each generation grows."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Nuclear Fission — Chain Reaction?",
+      "choices": [
+        "Build complex waves from harmonics — square, saw, triangle; Gibbs ringing.",
+        "Dual 2D|3D chain-reaction lab: k gauge, generation bars, U-235 grid, fragments & neutrons.",
+        "Born rule in a 1-D box: 2D shows $\\psi /$ |$\\psi$|$^{2}$ charts; 3D is a measurement chamber where detections fall onto a detector.",
+        "2D map of |$Y_{l}$ᵐ$(\\theta,\\phi)$|$^{2}$ — quantum angular momentum shapes."
+      ],
+      "answer": 1,
+      "explain": "Dual 2D|3D chain-reaction lab: k gauge, generation bars, U-235 grid, fragments & neutrons.",
+      "reason": "Which description matches Nuclear Fission — Chain Reaction? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Fission — Chain Reaction requires.",
+      "solution": "The required statement is: Dual 2D|3D chain-reaction lab: k gauge, generation bars, U-235 grid, fragments & neutrons."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Nuclear Fission — Chain Reaction use the measured law?",
+      "choices": [
+        "The AI tries different values of h and scores how well each predicts the noisy KE measurements.",
+        "Given noisy $E_n$ measurements the AI scores candidate widths by how well they reproduce every level.",
+        "The AI sees noisy k at many enrichments and searches for the % that best gives k=1.",
+        "The shape of the decay curve encodes $T\\frac{1}{2}$."
+      ],
+      "answer": 2,
+      "explain": "The AI sees noisy k at many enrichments and searches for the % that best gives k=1.",
+      "reason": "How does Nuclear Fission — Chain Reaction use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Fission — Chain Reaction requires.",
+      "solution": "The required statement is: The AI sees noisy k at many enrichments and searches for the % that best gives k=1."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Nuclear Fission — Chain Reaction?",
+      "choices": [
+        "Invisible until a close hit — then a brief flash marks where the $\\alpha$ was deflected.",
+        "Orange U-235 can fission; grey U-238 usually does not.",
+        "Cold cathode emits electrons when struck — start of the discharge.",
+        "They absorb neutrons. In = quieter reactor. Out = louder. Move them slowly, like a real operator."
+      ],
+      "answer": 1,
+      "explain": "Orange U-235 can fission; grey U-238 usually does not.",
+      "reason": "Which detail is true in Nuclear Fission — Chain Reaction? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Fission — Chain Reaction requires.",
+      "solution": "The required statement is: Orange U-235 can fission; grey U-238 usually does not."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Nuclear Fission — Chain Reaction make?",
+      "choices": [
+        "A real nuclear lab is a graph of emitters, matter, fields, and sensors.",
+        "The chance of failing in the next 24 hours grows as a part gets older.",
+        "Coupled diffusion-reaction PDEs produce Turing patterns — spatial structure from instability of uniform state.",
+        "If those neutrons cause more fissions, you get a chain reaction."
+      ],
+      "answer": 3,
+      "explain": "If those neutrons cause more fissions, you get a chain reaction.",
+      "reason": "The principle of Nuclear Fission — Chain Reaction is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: If those neutrons cause more fissions, you get a chain reaction."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Nuclear Fission — Chain Reaction?",
+      "choices": [
+        "Shift is independent of initial wavelength.",
+        "Grey = U-238 (usually absorbs/scatters).",
+        "Solar: more sunlight → more carriers → higher µA.",
+        "2D: toggle $\\psi$ ↔ |$\\psi$|$^{2}$ and watch amber bars fill the cyan curve."
+      ],
+      "answer": 1,
+      "explain": "Grey = U-238 (usually absorbs/scatters).",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Grey = U-238 (usually absorbs/scatters)."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,230 @@
+{
+  "moduleId": "laser_printer",
+  "title": "Laser Printer Operating Principle — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "What is the correct order of the xerographic printing process?",
+      "choices": [
+        "Expose → charge → fuse → develop → transfer",
+        "Fuse → transfer → develop → expose → charge",
+        "Develop → charge → expose → fuse → transfer",
+        "Charge → expose → develop → transfer → fuse"
+      ],
+      "answer": 3,
+      "explain": "The drum is first charged, then selectively exposed by the laser, then toner develops the latent image, which is transferred to paper and finally fused.",
+      "reason": "What is the correct order of the xerographic printing process? The other choices contradict this law or belong to a different experiment. Only one statement is the one Laser Printer Operating Principle requires.",
+      "solution": "The required statement is: Charge → expose → develop → transfer → fuse. The drum is first charged, then selectively exposed by the laser, then toner develops the latent image, which is transferred to paper and finally fused."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "What does the scanning laser do to the photoconductive drum where it hits a pixel?",
+      "choices": [
+        "It has no electrical effect on the drum",
+        "It discharges that pixel, lowering its surface potential",
+        "It heats the pixel to fuse toner directly",
+        "It adds extra charge to that pixel"
+      ],
+      "answer": 1,
+      "explain": "The laser makes the photoconductive coating locally conductive so the charge there leaks away, dropping the pixel to a low residual potential.",
+      "reason": "What does the scanning laser do to the photoconductive drum where it hits a pixel? The other choices contradict this law or belong to a different experiment. Only one statement is the one Laser Printer Operating Principle requires.",
+      "solution": "The required statement is: It discharges that pixel, lowering its surface potential. The laser makes the photoconductive coating locally conductive so the charge there leaks away, dropping the pixel to a low residual potential."
+    },
+    {
+      "id": "q3",
+      "type": "blank",
+      "prompt": "In the develop station, charged toner particles are attracted onto the drum regions that the laser has just ____.",
+      "answer": "discharged",
+      "accept": [
+        "discharged",
+        "exposed",
+        "discharge",
+        "expose"
+      ],
+      "explain": "Toner is pulled toward the discharged (low-potential) pixels because of the resulting contrast voltage relative to the still-charged background.",
+      "reason": "In the develop station, charged toner particles are attracted onto the drum regions that the laser has just ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is discharged. Toner is pulled toward the discharged (low-potential) pixels because of the resulting contrast voltage relative to the still-charged background."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "If the drum is charged to 800 V and the laser leaves a residual potential of 120 V on exposed pixels, what is the contrast voltage $\\Delta V = V_charge - V_residual (in$ volts)?",
+      "answer": 680,
+      "tolerance": 5,
+      "unit": "V",
+      "explain": "ΔV = 800 V − 120 V = 680 V, the potential difference that drives toner onto the discharged pixels.",
+      "reason": "If the drum is charged to 800 V and the laser leaves a residual potential of 120 V on exposed pixels, what is the contrast voltage $\\Delta V = V_charge - V_residual (in$ volts). Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $\\Delta V = 800$ V − 120 V = 680 V, the potential difference that drives toner onto the discharged pixels."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. What is the correct order of the xerographic printing process? Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: Fuse → transfer → develop → expose → charge",
+        "The law requires: The drum is first charged, then selectively exposed by the laser, then toner develops the latent image, which is transferred to paper and finally fused.",
+        "The law requires: Expose → charge → fuse → develop → transfer",
+        "The law requires: Develop → charge → expose → fuse → transfer"
+      ],
+      "answer": 1,
+      "explain": "The drum is first charged, then selectively exposed by the laser, then toner develops the latent image, which is transferred to paper and finally fused.",
+      "reason": "Harder follow-up. What is the correct order of the xerographic printing process? Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Laser Printer Operating Principle requires.",
+      "solution": "The law requires: The drum is first charged, then selectively exposed by the laser, then toner develops the latent image, which is transferred to paper and finally fused."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Laser Printer Operating Principle?",
+      "choices": [
+        "An electron in an atom isn't a dot on an orbit — it's a cloud of probability.",
+        "Laser printers use xerography on a photoconductive drum.",
+        "In the Geiger region the avalanche saturates, so pulse height is independent of deposited energy — you get counts, not a spectrum.",
+        "Electrons in a metal sit behind a work-function barrier W."
+      ],
+      "answer": 1,
+      "explain": "Laser printers use xerography on a photoconductive drum.",
+      "reason": "The principle of Laser Printer Operating Principle is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Laser printers use xerography on a photoconductive drum."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Laser Printer Operating Principle?",
+      "choices": [
+        "Violet-blue halo + short streamers at the needle tip only.",
+        "Try neutron + U-235 at thermal energy — fission channels open with $Q\\approx200$ MeV.",
+        "Laser raster on the drum; toner on the discharged arc; paper strip picks up the image; fuser green = bond OK.",
+        "Below binding energy: photons arrive but no electrons."
+      ],
+      "answer": 2,
+      "explain": "Laser raster on the drum; toner on the discharged arc; paper strip picks up the image; fuser green = bond OK.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Laser raster on the drum; toner on the discharged arc; paper strip picks up the image; fuser green = bond OK."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Laser Printer Operating Principle, what does “Charge voltage” change?",
+      "choices": [
+        "Higher n → wider orbit, electron less tightly bound (less negative energy).",
+        "0° = |$0\\rangle, 90$° = equator (|$+\\rangle$ family), 180° = |$1\\rangle$.",
+        "Scatter added to each measured charge.",
+        "Corona wire charges the drum's surface to this magnitude before exposure."
+      ],
+      "answer": 3,
+      "explain": "Corona wire charges the drum's surface to this magnitude before exposure.",
+      "reason": "In Laser Printer Operating Principle, what does “Charge voltage” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Laser Printer Operating Principle requires.",
+      "solution": "The required statement is: Corona wire charges the drum's surface to this magnitude before exposure."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Laser Printer Operating Principle actually require?",
+      "choices": [
+        "Waves dump continuous energy; quantum needs hf.",
+        "Charge → expose → develop → transfer → fuse",
+        "$\\beta^{+}$ annihilates with $e^{-}$ → two back-to-back 511 keV photons.",
+        "1895 cathode-ray experiments."
+      ],
+      "answer": 1,
+      "explain": "Charge → expose → develop → transfer → fuse",
+      "reason": "Which statement does Laser Printer Operating Principle actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Laser Printer Operating Principle requires.",
+      "solution": "The required statement is: Charge → expose → develop → transfer → fuse."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Laser Printer Operating Principle?",
+      "choices": [
+        "Highlight a band and read its energy fraction.",
+        "Xerographic process: charge the drum, laser-discharge pixels to write a latent image, develop with toner, transfer to paper, fuse with heat and pressure.",
+        "Matched |$\\psi(x)$|$^{2}$ and |$\\phi(p)$|$^{2}$ — narrow one, the other widens.",
+        "Classically the beam would smear."
+      ],
+      "answer": 1,
+      "explain": "Xerographic process: charge the drum, laser-discharge pixels to write a latent image, develop with toner, transfer to paper, fuse with heat and pressure.",
+      "reason": "Which description matches Laser Printer Operating Principle? The other choices contradict this law or belong to a different experiment. Only one statement is the one Laser Printer Operating Principle requires.",
+      "solution": "The required statement is: Xerographic process: charge the drum, laser-discharge pixels to write a latent image, develop with toner, transfer to paper, fuse with heat and pressure."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Laser Printer Operating Principle make?",
+      "choices": [
+        "Dark fringes: path difference $\\approx (m+\\frac{1}{2})\\lambda$.",
+        "(1) Charge: a corona (or charge roller) gives the drum a uniform surface voltage.",
+        "With the magnet off, the atom emits one colour.",
+        "High-purity germanium (~0.2%) resolves close lines but needs cryogenic cooling to keep leakage noise low."
+      ],
+      "answer": 1,
+      "explain": "(1) Charge: a corona (or charge roller) gives the drum a uniform surface voltage.",
+      "reason": "The principle of Laser Printer Operating Principle is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: (1) Charge: a corona (or charge roller) gives the drum a uniform surface voltage."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "In Laser Printer Operating Principle, what does “Exposed residual voltage” change?",
+      "choices": [
+        "Zero means the two piles sit together in the middle. A stronger gradient pushes them apart.",
+        "Teaching stand-in for solid-angle / ring coverage.",
+        "Sweep across $T_c$ to switch between superconducting and normal states.",
+        "Potential left on a pixel after the laser discharges it — lower means stronger contrast."
+      ],
+      "answer": 3,
+      "explain": "Potential left on a pixel after the laser discharges it — lower means stronger contrast.",
+      "reason": "In Laser Printer Operating Principle, what does “Exposed residual voltage” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Laser Printer Operating Principle requires.",
+      "solution": "The required statement is: Potential left on a pixel after the laser discharges it — lower means stronger contrast."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Laser Printer Operating Principle?",
+      "choices": [
+        "The law requires: Supersaturated vapor condenses along ion trails.",
+        "The drum is first charged, then selectively exposed by the laser, then toner develops the latent image, which is transferred to paper and finally fused.",
+        "Historical peak ~50° at ~54 V.",
+        "$\\lambda = 2.9e-3/2900 = 1\\times10^{-6}$ m = 1 $\\mu m$."
+      ],
+      "answer": 1,
+      "explain": "The drum is first charged, then selectively exposed by the laser, then toner develops the latent image, which is transferred to paper and finally fused.",
+      "reason": "Which full statement fits Laser Printer Operating Principle? The other choices contradict this law or belong to a different experiment. Only one statement is the one Laser Printer Operating Principle requires.",
+      "solution": "The required statement is: The drum is first charged, then selectively exposed by the laser, then toner develops the latent image, which is transferred to paper and finally fused."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Laser Printer Operating Principle require?",
+      "choices": [
+        "Deuterium + tritium make helium-4, a neutron, and 17.6 MeV.",
+        "Because you only look for zero current, battery drift and galvanometer scale errors cancel out — that is why bridges are precise.",
+        "This module adds nuclear depth: isotopic composition, half-lives, decay modes, nuclear spin, binding energy per nucleon, and major decay series (especially for actinides like…",
+        "(2) Expose: a laser discharges only the pixels of the image, leaving a residual voltage — contrast $\\Delta V = V_charge - V_residual$."
+      ],
+      "answer": 3,
+      "explain": "(2) Expose: a laser discharges only the pixels of the image, leaving a residual voltage — contrast ΔV = V_charge − V_residual.",
+      "reason": "The principle of Laser Printer Operating Principle is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: (2) Expose: a laser discharges only the pixels of the image, leaving a residual voltage — contrast $\\Delta V = V_charge - V_residual$."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In Laser Printer Operating Principle, what does “Image density” change?",
+      "choices": [
+        "How fast random detections fire in Detections view.",
+        "Sets v = $\\sqrt{2E/m}$. Higher E → shorter $\\lambda$.",
+        "Fraction of the raster line the laser exposes — higher means a darker page.",
+        "Charge grows as $r^{2}$, drag grows as r — drift velocity w scales with r."
+      ],
+      "answer": 2,
+      "explain": "Fraction of the raster line the laser exposes — higher means a darker page.",
+      "reason": "In Laser Printer Operating Principle, what does “Image density” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Laser Printer Operating Principle requires.",
+      "solution": "The required statement is: Fraction of the raster line the laser exposes — higher means a darker page."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

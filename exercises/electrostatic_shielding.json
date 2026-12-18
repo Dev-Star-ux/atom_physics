@@ -1,0 +1,229 @@
+{
+  "moduleId": "electrostatic_shielding",
+  "title": "Electrostatic Shielding — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Why is the field inside a hollow conductor placed in an external electric field exactly zero in electrostatic equilibrium?",
+      "choices": [
+        "The conductor absorbs the field lines and converts them to heat",
+        "Free charges redistribute on the conductor's surface until their field cancels the external field inside",
+        "Electric fields cannot exist near any solid object",
+        "The interior is always grounded to zero potential"
+      ],
+      "answer": 1,
+      "explain": "Mobile free charges move to the surface and rearrange until the net field inside the conductor (and any cavity it encloses) is zero — that is what 'electrostatic equilibrium' means.",
+      "reason": "Why is the field inside a hollow conductor placed in an external electric field exactly zero in electrostatic equilibrium? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Shielding requires.",
+      "solution": "The required statement is: Free charges redistribute on the conductor's surface until their field cancels the external field inside. Mobile free charges move to the surface and rearrange until the net field inside the conductor (and any cavity it encloses) is zero — that is what 'electrostatic equilibrium' means."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "For a conducting mesh cage, shielding gets ____ (better/worse) as the hole size relative to the cage grows larger.",
+      "answer": "worse",
+      "accept": [
+        "worse",
+        "less effective",
+        "weaker"
+      ],
+      "explain": "Larger gaps let more of the external field leak through, so the shielding factor S drops and the interior field rises.",
+      "reason": "For a conducting mesh cage, shielding gets ____ (better/worse) as the hole size relative to the cage grows larger. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is worse. Larger gaps let more of the external field leak through, so the shielding factor S drops and the interior field rises."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "Why doesn't an insulating enclosure shield its interior from an external electric field?",
+      "choices": [
+        "Insulators are always thinner than conductors",
+        "It amplifies the external field instead of blocking it",
+        "Electric fields cannot pass through any material, including insulators",
+        "It has no free charges that can redistribute to cancel the field"
+      ],
+      "answer": 3,
+      "explain": "Shielding relies on mobile free charges rearranging on a conductor's surface; an insulator's charges are bound and cannot move to cancel the interior field, so the external field passes through essentially undisturbed.",
+      "reason": "Why doesn't an insulating enclosure shield its interior from an external electric field? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Shielding requires.",
+      "solution": "The required statement is: It has no free charges that can redistribute to cancel the field. Shielding relies on mobile free charges rearranging on a conductor's surface; an insulator's charges are bound and cannot move to cancel the interior field, so the external field passes through essentially undisturbed."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "If the external field is $E_{0} = 10$ kV/m and the interior field measured is $E_in = 0.1$ kV/m, what is the shielding effectiveness SE = $20\\cdot log_{10}(E_{0}/E_in)$ in dB?",
+      "answer": 40,
+      "tolerance": 1,
+      "unit": "dB",
+      "explain": "E₀/E_in = 100, and 20·log₁₀(100) = 40 dB.",
+      "reason": "If the external field is $E_{0} = 10$ kV/m and the interior field measured is $E_in = 0.1$ kV/m, what is the shielding effectiveness SE = $20\\cdot log_{10}(E_{0}/E_in)$ in dB. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $E_{0}/E_in = 100$, and $20\\cdot log_{10}(100) = 40$ dB."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Why is the field inside a hollow conductor placed in an external electric field exactly zero in electrostatic equilibrium? Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: The interior is always grounded to zero potential",
+        "The law requires: Electric fields cannot exist near any solid object",
+        "The law requires: The conductor absorbs the field lines and converts them to heat",
+        "The law requires: Mobile free charges move to the surface and rearrange until the net field inside the conductor (and any cavity it encloses) is zero — that is what 'electrostatic equilibrium' means."
+      ],
+      "answer": 3,
+      "explain": "Mobile free charges move to the surface and rearrange until the net field inside the conductor (and any cavity it encloses) is zero — that is what 'electrostatic equilibrium' means.",
+      "reason": "Harder follow-up. Why is the field inside a hollow conductor placed in an external electric field exactly zero in electrostatic equilibrium? Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Shielding requires.",
+      "solution": "The law requires: Mobile free charges move to the surface and rearrange until the net field inside the conductor (and any cavity it encloses) is zero — that is what 'electrostatic equilibrium' means."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Electrostatic Shielding (Faraday Cage)?",
+      "choices": [
+        "That electron is accelerated into the first dynode and knocks out several secondary electrons (yield $\\delta$, which rises with inter-dynode voltage).",
+        "In electrostatic equilibrium, free charges on a hollow conductor rearrange until their field cancels any external field inside the cavity — $E_inside = 0$ for an ideal closed…",
+        "Symplectic leapfrog preserves energy better than Euler.",
+        "FDG $(^{18}F)$ is a common metabolic tracer."
+      ],
+      "answer": 1,
+      "explain": "In electrostatic equilibrium, free charges on a hollow conductor rearrange until their field cancels any external field inside the cavity — E_inside = 0 for an ideal closed conductor (Faraday cage).",
+      "reason": "The principle of Electrostatic Shielding is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: In electrostatic equilibrium, free charges on a hollow conductor rearrange until their field cancels any external field inside the cavity — $E_inside = 0$ for an ideal closed…."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Electrostatic Shielding (Faraday Cage)?",
+      "choices": [
+        "Raise density or target size → more collisions, lower transmission.",
+        "Solid: lines end on the cage with induced +/-.",
+        "Use topic chips: start with “Basic principles & theories”, then constants, atoms, QM, nuclei, decay, fission.",
+        "Watch the loop, the risk curve, and the ranking."
+      ],
+      "answer": 1,
+      "explain": "Solid: lines end on the cage with induced +/−.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Solid: lines end on the cage with induced +/-."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Electrostatic Shielding (Faraday Cage), what does “External field $E_{0}$” change?",
+      "choices": [
+        "Typical NaI $\\approx 6-8$% FWHM. Higher % = broader peaks.",
+        "The uniform field approaching the cage from outside.",
+        "The story runs for 1440 hours. Swap at 720, pump A fails at 1008, and the repair is finished at 1080.",
+        "Barrier / step height (arb. units)."
+      ],
+      "answer": 1,
+      "explain": "The uniform field approaching the cage from outside.",
+      "reason": "In Electrostatic Shielding (Faraday Cage), what does “External field $E_{0}$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Shielding requires.",
+      "solution": "The required statement is: The uniform field approaching the cage from outside."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Electrostatic Shielding (Faraday Cage) actually require?",
+      "choices": [
+        "Microwave quantum matches Zeeman splitting.",
+        "Free charges redistribute on the conductor's surface until their field cancels the external field inside",
+        "Electron diffraction from Ni crystal.",
+        "Hydrogenous + boron materials moderate and absorb neutrons better than lead."
+      ],
+      "answer": 1,
+      "explain": "Free charges redistribute on the conductor's surface until their field cancels the external field inside",
+      "reason": "Which statement does Electrostatic Shielding (Faraday Cage) actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Shielding requires.",
+      "solution": "The required statement is: Free charges redistribute on the conductor's surface until their field cancels the external field inside."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Electrostatic Shielding (Faraday Cage)?",
+      "choices": [
+        "Finite-difference eigenvalues in a square well — compare to exact $E_{n}$.",
+        "Real hydrogen orbitals in GPU 3D, with a neural network that learns the wavefunction live.",
+        "Classical u $\\propto 1/\\lambda^{4}$ diverges in the UV.",
+        "Hollow conductor in an external field $E_{0}$: induced surface charges cancel the field inside — solid conductor shields fully, mesh leaks a little, insulator not at all."
+      ],
+      "answer": 3,
+      "explain": "Hollow conductor in an external field E₀: induced surface charges cancel the field inside — solid conductor shields fully, mesh leaks a little, insulator not at all.",
+      "reason": "Which description matches Electrostatic Shielding (Faraday Cage)? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Shielding requires.",
+      "solution": "The required statement is: Hollow conductor in an external field $E_{0}$: induced surface charges cancel the field inside — solid conductor shields fully, mesh leaks a little, insulator not at all. Hollow conductor in an external field $E_{0}$: induced surface charges cancel the field inside — solid conductor shields fully, mesh leaks a little, insulator not at all."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Electrostatic Shielding (Faraday Cage) make?",
+      "choices": [
+        "Electrons boiled off the cathode are accelerated, then pass between charged plates (electric field, pushes up) and through magnetic coils (pushes down).",
+        "A conducting mesh approximates this but lets some field leak through holes (worse as holes grow).",
+        "The natural linewidth $\\Gamma \\approx \\hbar/\\tau (or \\Delta E \\approx \\hbar/2\\tau)$ widens as $\\tau$ shortens — the energy-time uncertainty relation.",
+        "A droplet cannot carry more charge than the Rayleigh limit without fissioning."
+      ],
+      "answer": 1,
+      "explain": "A conducting mesh approximates this but lets some field leak through holes (worse as holes grow).",
+      "reason": "The principle of Electrostatic Shielding is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A conducting mesh approximates this but lets some field leak through holes (worse as holes grow)."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Electrostatic Shielding (Faraday Cage)?",
+      "choices": [
+        "Change $\\lambda$ or slit separation d to reshape I(y).",
+        "Insulator/OFF: lines go straight through.",
+        "Read the three rows top to bottom.",
+        "Filament brightens with T; electron dots race to the anode."
+      ],
+      "answer": 1,
+      "explain": "Insulator/OFF: lines go straight through.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Insulator/OFF: lines go straight through."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "In Electrostatic Shielding (Faraday Cage), what does “Mesh hole size” change?",
+      "choices": [
+        "Wavelength in picometres (comparable to atomic spacing).",
+        "Only affects the mesh material — smaller holes shield better.",
+        "Distance between cathode and anode.",
+        "Known reference resistor in the top-left arm."
+      ],
+      "answer": 1,
+      "explain": "Only affects the mesh material — smaller holes shield better.",
+      "reason": "In Electrostatic Shielding (Faraday Cage), what does “Mesh hole size” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Shielding requires.",
+      "solution": "The required statement is: Only affects the mesh material — smaller holes shield better."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which full statement fits Electrostatic Shielding (Faraday Cage)?",
+      "choices": [
+        "$B(\\lambda_L) = B_0$ e^$(-\\lambda_L/\\lambda_L) = B_0/e \\approx 0.368 B_0$, about 37% of the surface value.",
+        "Mobile free charges move to the surface and rearrange until the net field inside the conductor (and any cavity it encloses) is zero — that is what 'electrostatic equilibrium'…",
+        "The law requires: Zero resistance alone would trap (freeze) any pre-existing field. The Meissner effect actively pushes the field out of the bulk below $T_c$, regardless of field…",
+        "Field lines crowd near a small-radius conductor, so only there does the local field exceed the ionization threshold while the average gap field stays low"
+      ],
+      "answer": 1,
+      "explain": "Mobile free charges move to the surface and rearrange until the net field inside the conductor (and any cavity it encloses) is zero — that is what 'electrostatic equilibrium' means.",
+      "reason": "Which full statement fits Electrostatic Shielding (Faraday Cage)? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Shielding requires.",
+      "solution": "The required statement is: Mobile free charges move to the surface and rearrange until the net field inside the conductor (and any cavity it encloses) is zero — that is what 'electrostatic equilibrium'…."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Electrostatic Shielding (Faraday Cage) require?",
+      "choices": [
+        "Light nuclei can fuse upward; heavy nuclei can fission into more tightly bound fragments — both release energy.",
+        "Stimulated emission: a photon hits an already excited atom, the electron falls, and two identical photons leave together.",
+        "A droplet cannot carry more charge than the Rayleigh limit without fissioning.",
+        "An insulator has no free charges to rearrange, so it does not shield."
+      ],
+      "answer": 3,
+      "explain": "An insulator has no free charges to rearrange, so it does not shield.",
+      "reason": "The principle of Electrostatic Shielding is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: An insulator has no free charges to rearrange, so it does not shield."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

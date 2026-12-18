@@ -1,0 +1,220 @@
+{
+  "moduleId": "schrodinger_calculator",
+  "title": "1D Schrödinger Calculator — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Infinite square well energies scale as:",
+      "choices": [
+        "1/n",
+        "$n^{2}$",
+        "n",
+        "$n^{3}$"
+      ],
+      "answer": 1,
+      "explain": "Eₙ∝n².",
+      "reason": "Infinite square well energies scale as:. The other choices contradict this law or belong to a different experiment. Only one statement is the one 1D Schrödinger Calculator requires.",
+      "solution": "The required statement is: $n^{2}$. $E_{n}\\propto n^{2}$."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "FDM replaces $d^{2}/dx^{2}$ by a ____ difference stencil.",
+      "answer": "finite",
+      "accept": [
+        "finite",
+        "second-order finite",
+        "discrete"
+      ],
+      "explain": "Discrete Laplacian on grid.",
+      "reason": "FDM replaces $d^{2}/dx^{2}$ by a ____ difference stencil. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is finite. Discrete Laplacian on grid."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If $E_{1}=1$ and $E_{2}=4 (units)$, ratio $E_{2}/E_{1}$?",
+      "answer": 4,
+      "tolerance": 0.01,
+      "unit": "×",
+      "explain": "4/1=4.",
+      "reason": "If $E_{1}=1$ and $E_{2}=4 (units)$, ratio $E_{2}/E_{1}$. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. 4/1=4."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Infinite square well energies scale as. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: $n^{3}$",
+        "The law requires: 1/n",
+        "The law requires: n",
+        "The law requires: $E_{n}\\propto n^{2}$."
+      ],
+      "answer": 3,
+      "explain": "Eₙ∝n².",
+      "reason": "Harder follow-up. Infinite square well energies scale as. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one 1D Schrödinger Calculator requires.",
+      "solution": "The law requires: $E_{n}\\propto n^{2}$. $E_{n}\\propto n^{2}$."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of 1D Schrödinger Calculator?",
+      "choices": [
+        "A spark is a brief, self-extinguishing breakdown of a gas gap when voltage reaches the Paschen threshold $V_b(p\\cdot d)$.",
+        "Discretise $-\\hbar^{2}/2m d^{2}/dx^{2}$ on a grid inside V=0 well.",
+        "Thermal radiation is described by spectral energy density $u(\\lambda,T)$: energy per unit volume per wavelength interval.",
+        "Moderators slow them by elastic collisions."
+      ],
+      "answer": 1,
+      "explain": "Discretise −ℏ²/2m d²/dx² on a grid inside V=0 well.",
+      "reason": "The principle of 1D Schrödinger Calculator is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Discretise $-\\hbar^{2}/2m d^{2}/dx^{2}$ on a grid inside V=0 well. Discretise $-\\hbar^{2}/2m d^{2}/dx^{2}$ on a grid inside V=0 well."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "In 1D Schrödinger Calculator, what does “Well width L” change?",
+      "choices": [
+        "Splitting between hyperfine lines in mT.",
+        "Sets the point marked on the Rayleigh charge-limit curve below.",
+        "Infinite square well — walls at x=0 and x=L.",
+        "Scatter added to each measured charge."
+      ],
+      "answer": 2,
+      "explain": "Infinite square well — walls at x=0 and x=L.",
+      "reason": "In 1D Schrödinger Calculator, what does “Well width L” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one 1D Schrödinger Calculator requires.",
+      "solution": "The required statement is: Infinite square well — walls at x=0 and x=L."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "Which description matches 1D Schrödinger Calculator?",
+      "choices": [
+        "The risk model keeps one fault tree and updates it from the plant, hour by hour.",
+        "Finite-difference eigenvalues in a square well — compare to exact $E_{n}$.",
+        "Corona wire charges dust, field drifts it onto grounded plates: Deutsch-Anderson collection efficiency vs particle size.",
+        "Moseley used it to put the elements in order of Z, not weight."
+      ],
+      "answer": 1,
+      "explain": "Finite-difference eigenvalues in a square well — compare to exact Eₙ.",
+      "reason": "Which description matches 1D Schrödinger Calculator? The other choices contradict this law or belong to a different experiment. Only one statement is the one 1D Schrödinger Calculator requires.",
+      "solution": "The required statement is: Finite-difference eigenvalues in a square well — compare to exact $E_{n}$."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which claim does the principle of 1D Schrödinger Calculator make?",
+      "choices": [
+        "Narrow pulses have broad spectra (uncertainty principle).",
+        "Diagonalising gives approximate quantized energies.",
+        "Ions hitting the cathode free more electrons $(\\gamma)$.",
+        "That is a Weibull lifetime, not a constant failure rate."
+      ],
+      "answer": 1,
+      "explain": "Diagonalising gives approximate quantized energies.",
+      "reason": "The principle of 1D Schrödinger Calculator is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Diagonalising gives approximate quantized energies."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to 1D Schrödinger Calculator?",
+      "choices": [
+        "Infinite square well — walls at x=0 and x=L.",
+        "Finite-difference eigenvalues in a square well — compare to exact $E_{n}$.",
+        "A Gaussian packet spreads, reflects, and can tunnel through a barrier.",
+        "Discretise $-\\hbar^{2}/2m d^{2}/dx^{2}$ on a grid inside V=0 well."
+      ],
+      "answer": 2,
+      "explain": "That statement is not the law of 1D Schrödinger Calculator.",
+      "reason": "Three of these statements are facts of 1D Schrödinger Calculator. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: A Gaussian packet spreads, reflects, and can tunnel through a barrier. That statement is not the law of 1D Schrödinger Calculator."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which of these is about a different experiment, not 1D Schrödinger Calculator?",
+      "choices": [
+        "Diagonalising gives approximate quantized energies.",
+        "Mercury or neon atoms. Inelastic collisions occur when electron KE $\\ge E_{0}$.",
+        "Finite-difference eigenvalues in a square well — compare to exact $E_{n}$.",
+        "Infinite square well — walls at x=0 and x=L."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of 1D Schrödinger Calculator.",
+      "reason": "Three of these statements are facts of 1D Schrödinger Calculator. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Mercury or neon atoms. Inelastic collisions occur when electron KE $\\ge E_{0}$. That statement is not the law of 1D Schrödinger Calculator."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which line is out of place for 1D Schrödinger Calculator?",
+      "choices": [
+        "Diagonalising gives approximate quantized energies.",
+        "Discretise $-\\hbar^{2}/2m d^{2}/dx^{2}$ on a grid inside V=0 well.",
+        "After a 90° pulse the FID envelope decays as exp(-t/T2).",
+        "Infinite square well — walls at x=0 and x=L."
+      ],
+      "answer": 2,
+      "explain": "That statement is not the law of 1D Schrödinger Calculator.",
+      "reason": "Three of these statements are facts of 1D Schrödinger Calculator. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: After a 90° pulse the FID envelope decays as exp(-t/T2). That statement is not the law of 1D Schrödinger Calculator."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which claim is not part of 1D Schrödinger Calculator?",
+      "choices": [
+        "Finite-difference eigenvalues in a square well — compare to exact $E_{n}$.",
+        "Diagonalising gives approximate quantized energies.",
+        "Discretise $-\\hbar^{2}/2m d^{2}/dx^{2}$ on a grid inside V=0 well.",
+        "A liquid at a high-voltage nozzle faces a grounded collector."
+      ],
+      "answer": 3,
+      "explain": "That statement is not the law of 1D Schrödinger Calculator.",
+      "reason": "Three of these statements are facts of 1D Schrödinger Calculator. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: A liquid at a high-voltage nozzle faces a grounded collector. That statement is not the law of 1D Schrödinger Calculator."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to 1D Schrödinger Calculator?",
+      "choices": [
+        "Finite-difference eigenvalues in a square well — compare to exact $E_{n}$.",
+        "Proton at the centre (hydrogen Z = 1).",
+        "Discretise $-\\hbar^{2}/2m d^{2}/dx^{2}$ on a grid inside V=0 well.",
+        "Infinite square well — walls at x=0 and x=L."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of 1D Schrödinger Calculator.",
+      "reason": "Three of these statements are facts of 1D Schrödinger Calculator. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Proton at the centre (hydrogen Z = 1). That statement is not the law of 1D Schrödinger Calculator."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which of these is about a different experiment, not 1D Schrödinger Calculator?",
+      "choices": [
+        "Infinite square well — walls at x=0 and x=L.",
+        "Finite-difference eigenvalues in a square well — compare to exact $E_{n}$.",
+        "Diagonalising gives approximate quantized energies.",
+        "The AI receives noisy (frequency, KE) points from above-threshold measurements."
+      ],
+      "answer": 3,
+      "explain": "That statement is not the law of 1D Schrödinger Calculator.",
+      "reason": "Three of these statements are facts of 1D Schrödinger Calculator. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: The AI receives noisy (frequency, KE) points from above-threshold measurements. That statement is not the law of 1D Schrödinger Calculator."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,214 @@
+{
+  "moduleId": "prism_spectroscope",
+  "title": "Prism Spectroscope — Continuous vs Line Spectra — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "A prism spectroscope separates light by:",
+      "choices": [
+        "mass spectrometry",
+        "only reflection",
+        "nuclear spin",
+        "wavelength-dependent refraction"
+      ],
+      "answer": 3,
+      "explain": "Dispersion: n = n(λ).",
+      "reason": "A prism spectroscope separates light by:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Prism Spectroscope — Continuous vs Line Spectra requires.",
+      "solution": "The required statement is: wavelength-dependent refraction. Dispersion: n = $n(\\lambda)$."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Violet light typically bends ____ than red in a glass prism.",
+      "answer": "more",
+      "accept": [
+        "more",
+        "stronger",
+        "greater"
+      ],
+      "explain": "Higher n for shorter λ.",
+      "reason": "Violet light typically bends ____ than red in a glass prism. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is more. Higher n for shorter $\\lambda$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If two lines are at 400 nm and 800 nm, the wavelength ratio (long/short) is?",
+      "answer": 2,
+      "tolerance": 0.01,
+      "unit": "",
+      "explain": "800/400 = 2.",
+      "reason": "If two lines are at 400 nm and 800 nm, the wavelength ratio (long/short) is. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. 800/400 = 2."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. A prism spectroscope separates light by. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: nuclear spin",
+        "The law requires: Dispersion: n = $n(\\lambda)$.",
+        "The law requires: only reflection",
+        "The law requires: mass spectrometry"
+      ],
+      "answer": 1,
+      "explain": "Dispersion: n = n(λ).",
+      "reason": "Harder follow-up. A prism spectroscope separates light by. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Prism Spectroscope — Continuous vs Line Spectra requires.",
+      "solution": "The law requires: Dispersion: n = $n(\\lambda)$."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Prism Spectroscope — Continuous vs Line Spectra?",
+      "choices": [
+        "(2) Expose: a laser discharges only the pixels of the image, leaving a residual voltage — contrast $\\Delta V = V_charge - V_residual$.",
+        "Hot solids emit a continuous spectrum (every wavelength present).",
+        "The same tip physics appears in lightning rods and ESP corona wires.",
+        "A positron annihilates with an electron producing two 511 keV photons ~180° apart."
+      ],
+      "answer": 1,
+      "explain": "Hot solids emit a continuous spectrum (every wavelength present).",
+      "reason": "The principle of Prism Spectroscope — Continuous vs Line Spectra is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Hot solids emit a continuous spectrum (every wavelength present)."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Prism Spectroscope — Continuous vs Line Spectra?",
+      "choices": [
+        "U-235 + n → fragments A + B + (2-3)n + ~200 MeV $\\cdot$ k = $N_next / N_now$",
+        "$R_1 R_x = R_2 R_3 R_x = (R_2 R_3)/(R_1)$",
+        "V = a + (b)/(I) + (c + (d)/(I) )L (dV)/(dI) < 0",
+        "deviation $\\propto n(\\lambda) \\cdot$ continuous vs emission lines"
+      ],
+      "answer": 3,
+      "explain": "deviation ∝ n(λ) · continuous vs emission lines",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Prism Spectroscope — Continuous vs Line Spectra uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: deviation $\\propto n(\\lambda) \\cdot$ continuous vs emission lines."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Prism Spectroscope — Continuous vs Line Spectra?",
+      "choices": [
+        "Orange pieces flying out = fission fragments.",
+        "Start with Hot solid — smooth rainbow on screen.",
+        "Click Uranium — see isotopes, B/A, and both natural series.",
+        "Raising n adds shells; raising $\\ell$ adds lobes."
+      ],
+      "answer": 1,
+      "explain": "Start with Hot solid — smooth rainbow on screen.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Start with Hot solid — smooth rainbow on screen."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Prism Spectroscope — Continuous vs Line Spectra, what does “Source temperature” change?",
+      "choices": [
+        "Reverse voltage that opposes the electrons; halts them when $V_s \\ge$ KE.",
+        "Increase the electrode gap to see the V-I curve shift to higher voltage.",
+        "More photons per second → more ejected electrons, same max KE (quantum signature).",
+        "Hotter filament → bluer peak in the rainbow."
+      ],
+      "answer": 3,
+      "explain": "Hotter filament → bluer peak in the rainbow.",
+      "reason": "In Prism Spectroscope — Continuous vs Line Spectra, what does “Source temperature” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Prism Spectroscope — Continuous vs Line Spectra requires.",
+      "solution": "The required statement is: Hotter filament → bluer peak in the rainbow."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Prism Spectroscope — Continuous vs Line Spectra actually require?",
+      "choices": [
+        "Fluorodeoxyglucose labeled with $^{18}F$ is widely used.",
+        "The law requires: Rutherford-Bohr era “solar system” picture of the atom.",
+        "create entanglement between qubits",
+        "wavelength-dependent refraction"
+      ],
+      "answer": 3,
+      "explain": "wavelength-dependent refraction",
+      "reason": "Which statement does Prism Spectroscope — Continuous vs Line Spectra actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Prism Spectroscope — Continuous vs Line Spectra requires.",
+      "solution": "The required statement is: wavelength-dependent refraction."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Prism Spectroscope — Continuous vs Line Spectra?",
+      "choices": [
+        "Turn the field up and watch the side lines walk apart.",
+        "High-current, low-voltage, thermally-sustained arc between two electrodes: negative differential resistance, live falling V-I characteristic.",
+        "Source → shield → detector: $\\alpha/\\beta/\\gamma/n$ attenuation by lead, concrete, water, borated poly; live $I/I_{0}$ curve.",
+        "A prism disperses white light into a rainbow or separates gas-discharge lines."
+      ],
+      "answer": 3,
+      "explain": "A prism disperses white light into a rainbow or separates gas-discharge lines.",
+      "reason": "Which description matches Prism Spectroscope — Continuous vs Line Spectra? The other choices contradict this law or belong to a different experiment. Only one statement is the one Prism Spectroscope — Continuous vs Line Spectra requires.",
+      "solution": "The required statement is: A prism disperses white light into a rainbow or separates gas-discharge lines."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Prism Spectroscope — Continuous vs Line Spectra use the measured law?",
+      "choices": [
+        "The AI fits E(t) $\\approx 100 - rate\\cdot t$ to noisy samples and grid-searches the decay rate.",
+        "Each emission line's screen position depends on wavelength and the prism index n.",
+        "Wien's law links peak wavelength and temperature: $\\lambda_max =$ b/T.",
+        "Photon energy and wavelength are linked by hc."
+      ],
+      "answer": 1,
+      "explain": "Each emission line's screen position depends on wavelength and the prism index n.",
+      "reason": "How does Prism Spectroscope — Continuous vs Line Spectra use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Prism Spectroscope — Continuous vs Line Spectra requires.",
+      "solution": "The required statement is: Each emission line's screen position depends on wavelength and the prism index n."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Prism Spectroscope — Continuous vs Line Spectra?",
+      "choices": [
+        "Invisible until a close hit — then a brief flash marks where the $\\alpha$ was deflected.",
+        "Hot tungsten filament (continuous) or gas discharge tube (lines only).",
+        "Many shots build a histogram. One shot collapses the qubit.",
+        "Delivers $B_{1}$ pulse to tip magnetisation."
+      ],
+      "answer": 1,
+      "explain": "Hot tungsten filament (continuous) or gas discharge tube (lines only).",
+      "reason": "Which detail is true in Prism Spectroscope — Continuous vs Line Spectra? The other choices contradict this law or belong to a different experiment. Only one statement is the one Prism Spectroscope — Continuous vs Line Spectra requires.",
+      "solution": "The required statement is: Hot tungsten filament (continuous) or gas discharge tube (lines only)."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Prism Spectroscope — Continuous vs Line Spectra make?",
+      "choices": [
+        "NaI(Tl) scintillators (~6-8% at 662 keV) are cheap and room-temperature.",
+        "Switch modes to run each experiment.",
+        "Dielectrophoresis (DEP): a neutral but polarizable particle in a non-uniform field feels F $\\propto r^{3}$ Re[CM] $\\nabla(E^{2})$ — toward high field if Re[CM] > 0, away if negative.",
+        "Gas discharge lamps emit discrete lines characteristic of the element."
+      ],
+      "answer": 3,
+      "explain": "Gas discharge lamps emit discrete lines characteristic of the element.",
+      "reason": "The principle of Prism Spectroscope — Continuous vs Line Spectra is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Gas discharge lamps emit discrete lines characteristic of the element."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Prism Spectroscope — Continuous vs Line Spectra?",
+      "choices": [
+        "3D: tube view of the same physics.",
+        "Bottom plot is Einstein KE vs f.",
+        "Switch to Hydrogen — only bright lines remain.",
+        "Circles: individual phasors."
+      ],
+      "answer": 2,
+      "explain": "Switch to Hydrogen — only bright lines remain.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Switch to Hydrogen — only bright lines remain."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

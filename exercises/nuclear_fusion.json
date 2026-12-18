@@ -1,0 +1,214 @@
+{
+  "moduleId": "nuclear_fusion",
+  "title": "Nuclear Fusion — D–T Reaction — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "D-T fusion is hard mainly because nuclei:",
+      "choices": [
+        "Have zero charge",
+        "Repel each other (Coulomb barrier)",
+        "Attract at all distances",
+        "Cannot release energy"
+      ],
+      "answer": 1,
+      "explain": "Positive charges → Coulomb barrier.",
+      "reason": "D-T fusion is hard mainly because nuclei:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Fusion — D–T Reaction requires.",
+      "solution": "The required statement is: Repel each other (Coulomb barrier). Positive charges → Coulomb barrier."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "$^{2}H + ^{3}H$ → $^{4}He +$ ____ + energy.",
+      "answer": "n",
+      "accept": [
+        "n",
+        "neutron",
+        "a neutron"
+      ],
+      "explain": "D–T → He-4 + neutron + 17.6 MeV.",
+      "reason": "$^{2}H + ^{3}H$ → $^{4}He +$ ____ + energy. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is n. D–T → He-4 + neutron + 17.6 MeV."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "D-T releases ~17.6 MeV. Rounded to nearest integer?",
+      "answer": 18,
+      "tolerance": 1,
+      "unit": "MeV",
+      "explain": "17.6 ≈ 18.",
+      "reason": "D-T releases ~17.6 MeV. Rounded to nearest integer. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. 17.6 $\\approx 18.$"
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. D-T fusion is hard mainly because nuclei. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: Cannot release energy",
+        "The law requires: Have zero charge",
+        "The law requires: Positive charges → Coulomb barrier.",
+        "The law requires: Attract at all distances"
+      ],
+      "answer": 2,
+      "explain": "Positive charges → Coulomb barrier.",
+      "reason": "Harder follow-up. D-T fusion is hard mainly because nuclei. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Fusion — D–T Reaction requires.",
+      "solution": "The law requires: Positive charges → Coulomb barrier."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Nuclear Fusion — D-T Reaction?",
+      "choices": [
+        "In the Geiger region the avalanche saturates, so pulse height is independent of deposited energy — you get counts, not a spectrum.",
+        "High-purity germanium (~0.2%) resolves close lines but needs cryogenic cooling to keep leakage noise low.",
+        "Deuterium + tritium make helium-4, a neutron, and 17.6 MeV.",
+        "This lab shows that general process — not reactor control hardware."
+      ],
+      "answer": 2,
+      "explain": "Deuterium + tritium make helium-4, a neutron, and 17.6 MeV.",
+      "reason": "The principle of Nuclear Fusion — D–T Reaction is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Deuterium + tritium make helium-4, a neutron, and 17.6 MeV."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Nuclear Fusion — D-T Reaction?",
+      "choices": [
+        "Widen $\\sigma$: |$\\psi$| spreads in x while $\\phi(p)$ narrows.",
+        "Widen d → fringes squeeze; raise $\\lambda$ → fringes spread.",
+        "Red dashed line = repulsion.",
+        "Co-60: HPGe shows two clean peaks; NaI may blend them."
+      ],
+      "answer": 2,
+      "explain": "Red dashed line = repulsion.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Red dashed line = repulsion."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Nuclear Fusion — D-T Reaction, what does “Temperature” change?",
+      "choices": [
+        "More stages → gain grows as $\\delta^N (exponential)$.",
+        "More photons → more $e^{-}/h^{+}$ pairs and current.",
+        "Higher T (up to 600 MK) → faster nuclei → frequent fusion. At low T they bounce.",
+        "Electrode separation — changes $p\\cdot d$ and thus $V_b$."
+      ],
+      "answer": 2,
+      "explain": "Higher T (up to 600 MK) → faster nuclei → frequent fusion. At low T they bounce.",
+      "reason": "In Nuclear Fusion — D-T Reaction, what does “Temperature” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Fusion — D–T Reaction requires.",
+      "solution": "The required statement is: Higher T (up to 600 MK) → faster nuclei → frequent fusion. At low T they bounce."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Nuclear Fusion — D-T Reaction actually require?",
+      "choices": [
+        "Uniform state becomes unstable to spatial modes.",
+        "Microwave quantum matches Zeeman splitting.",
+        "Repel each other (Coulomb barrier)",
+        "The sign of the Clausius-Mossotti factor (particle vs. medium polarizability)"
+      ],
+      "answer": 2,
+      "explain": "Repel each other (Coulomb barrier)",
+      "reason": "Which statement does Nuclear Fusion — D-T Reaction actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Fusion — D–T Reaction requires.",
+      "solution": "The required statement is: Repel each other (Coulomb barrier)."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Nuclear Fusion — D-T Reaction?",
+      "choices": [
+        "An atom can swallow a photon, emit one on its own, or be nudged to emit a second photon that matches the first.",
+        "Dual 2D|3D D-T fusion: tokamak plasma view, 4 collision lanes, Coulomb barrier plot, cumulative energy.",
+        "Finite-difference eigenvalues in a square well — compare to exact $E_{n}$.",
+        "Build your own experiment: drag sources, nuclei, fields, shields, and detectors — connect them, run locally, and let the AI explain what is happening."
+      ],
+      "answer": 1,
+      "explain": "Dual 2D|3D D–T fusion: tokamak plasma view, 4 collision lanes, Coulomb barrier plot, cumulative energy.",
+      "reason": "Which description matches Nuclear Fusion — D-T Reaction? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Fusion — D–T Reaction requires.",
+      "solution": "The required statement is: Dual 2D|3D D-T fusion: tokamak plasma view, 4 collision lanes, Coulomb barrier plot, cumulative energy."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "How does Nuclear Fusion — D-T Reaction use the measured law?",
+      "choices": [
+        "The AI receives noisy amplitude samples vs time.",
+        "The AI receives noisy shot estimates of P(1).",
+        "The AI sees noisy k at many enrichments and searches for the % that best gives k=1.",
+        "Fusion probability rises with temperature."
+      ],
+      "answer": 3,
+      "explain": "Fusion probability rises with temperature.",
+      "reason": "How does Nuclear Fusion — D-T Reaction use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Fusion — D–T Reaction requires.",
+      "solution": "The required statement is: Fusion probability rises with temperature."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Nuclear Fusion — D-T Reaction make?",
+      "choices": [
+        "The free-induction decay (FID) is what NMR detects — MRI images encode spatial variation of these rates.",
+        "On Earth we need huge temperatures because both nuclei are positively charged and repel until they get extremely close.",
+        "Diffusion smooths sharp temperature gradients.",
+        "Always run $\\alpha$ spectroscopy in vacuum (or with a tiny source-detector gap)."
+      ],
+      "answer": 1,
+      "explain": "On Earth we need huge temperatures because both nuclei are positively charged and repel until they get extremely close.",
+      "reason": "The principle of Nuclear Fusion — D–T Reaction is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: On Earth we need huge temperatures because both nuclei are positively charged and repel until they get extremely close."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Nuclear Fusion — D-T Reaction?",
+      "choices": [
+        "Below the nozzle: droplet fan (spray) or whipping fiber (spin).",
+        "Bottom plot: red barrier vs green KE from temperature.",
+        "In 3D follow the orange labels ①→⑤.",
+        "Raise density or target size → more collisions, lower transmission."
+      ],
+      "answer": 1,
+      "explain": "Bottom plot: red barrier vs green KE from temperature.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Bottom plot: red barrier vs green KE from temperature."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "In Nuclear Fusion — D-T Reaction, what does “Confinement” change?",
+      "choices": [
+        "Shape of the energy landscape the particle feels.",
+        "How well we keep particles together (tokamak-style boost).",
+        "Sets the ion energy. Higher V → wider arcs.",
+        "Cavity temperature for both curves."
+      ],
+      "answer": 1,
+      "explain": "How well we keep particles together (tokamak-style boost).",
+      "reason": "In Nuclear Fusion — D-T Reaction, what does “Confinement” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Fusion — D–T Reaction requires.",
+      "solution": "The required statement is: How well we keep particles together (tokamak-style boost)."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which full statement fits Nuclear Fusion — D-T Reaction?",
+      "choices": [
+        "Radon is a gaseous decay product that can accumulate.",
+        "Positive charges → Coulomb barrier.",
+        "The law requires: Inelastic collisions at discrete voltages.",
+        "The failed pump is already out. If the remaining pump fails too, the loop stops, so that pump jumps above the tank."
+      ],
+      "answer": 1,
+      "explain": "Positive charges → Coulomb barrier.",
+      "reason": "Which full statement fits Nuclear Fusion — D-T Reaction? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Fusion — D–T Reaction requires.",
+      "solution": "The required statement is: Positive charges → Coulomb barrier."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

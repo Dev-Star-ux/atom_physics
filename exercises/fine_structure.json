@@ -1,0 +1,217 @@
+{
+  "moduleId": "fine_structure",
+  "title": "Fine Structure — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Resolved, the sodium yellow line is",
+      "choices": [
+        "three lines from a magnet",
+        "a full rainbow",
+        "one line",
+        "two lines close together"
+      ],
+      "answer": 3,
+      "explain": "589.0 nm and 589.6 nm. The split is inside the atom.",
+      "reason": "Resolved, the sodium yellow line is. The other choices contradict this law or belong to a different experiment. Only one statement is the one Fine Structure requires.",
+      "solution": "The required statement is: two lines close together. 589.0 nm and 589.6 nm. The split is inside the atom."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "This split needs",
+      "choices": [
+        "an X-ray tube",
+        "no laboratory magnet",
+        "a magnet of about 1 tesla",
+        "a cool gas in front of a lamp"
+      ],
+      "answer": 1,
+      "explain": "Fine structure is present with the magnet off. The Zeeman effect is the one that needs the magnet.",
+      "reason": "This split needs. The other choices contradict this law or belong to a different experiment. Only one statement is the one Fine Structure requires.",
+      "solution": "The required statement is: no laboratory magnet. Fine structure is present with the magnet off. The Zeeman effect is the one that needs the magnet."
+    },
+    {
+      "id": "q3",
+      "type": "blank",
+      "prompt": "The two sodium lines differ because of the electron's spin and its ____.",
+      "answer": "orbit",
+      "accept": [
+        "orbit",
+        "orbital"
+      ],
+      "explain": "Spin and orbit can sit two ways, so one jump has two energies.",
+      "reason": "The two sodium lines differ because of the electron's spin and its ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is orbit. Spin and orbit can sit two ways, so one jump has two energies."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Resolved, the sodium yellow line is. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: three lines from a magnet",
+        "The law requires: 589.0 nm and 589.6 nm. The split is inside the atom.",
+        "The law requires: a full rainbow",
+        "The law requires: one line"
+      ],
+      "answer": 1,
+      "explain": "589.0 nm and 589.6 nm. The split is inside the atom.",
+      "reason": "Harder follow-up. Resolved, the sodium yellow line is. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Fine Structure requires.",
+      "solution": "The law requires: 589.0 nm and 589.6 nm. The split is inside the atom."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Fine Structure — The Sodium Doublet?",
+      "choices": [
+        "In a PWR the water that touches the fuel stays in a closed loop and never mixes with the steam that spins the turbine.",
+        "The electron is a small magnet (its spin) moving around the nucleus (its orbit).",
+        "$\\beta^{+}$ annihilates with $e^{-}$ → two 511 keV $\\gamma$ in opposite directions — coincidence detection builds the scan.",
+        "The atoms land in two piles: spin up and spin down, ms = $+\\frac{1}{2}$ and ms = $-\\frac{1}{2}$."
+      ],
+      "answer": 1,
+      "explain": "The electron is a small magnet (its spin) moving around the nucleus (its orbit).",
+      "reason": "The principle of Fine Structure is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The electron is a small magnet (its spin) moving around the nucleus (its orbit)."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Fine Structure — The Sodium Doublet?",
+      "choices": [
+        "Energy view: flat bars vs proportional rising bars.",
+        "Read the three rows top to bottom.",
+        "The top strip is what a simple spectroscope shows.",
+        "Photons mode: discrete hits sample the interference probability."
+      ],
+      "answer": 2,
+      "explain": "The top strip is what a simple spectroscope shows.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: The top strip is what a simple spectroscope shows."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "Which statement does Fine Structure — The Sodium Doublet actually require?",
+      "choices": [
+        "recoils and shares energy with the alpha",
+        "589.0 nm and 589.6 nm. The split is inside the atom.",
+        "Supersaturated vapor condenses along ion trails.",
+        "N across, Z vertical — each cell is one (Z, N) nuclide."
+      ],
+      "answer": 1,
+      "explain": "589.0 nm and 589.6 nm. The split is inside the atom.",
+      "reason": "Which statement does Fine Structure — The Sodium Doublet actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Fine Structure requires.",
+      "solution": "The required statement is: 589.0 nm and 589.6 nm. The split is inside the atom."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which description matches Fine Structure — The Sodium Doublet?",
+      "choices": [
+        "High-current, low-voltage, thermally-sustained arc between two electrodes: negative differential resistance, live falling V-I characteristic.",
+        "Gaussian and pulse f(t) with |$F(\\omega)$| — width controls bandwidth.",
+        "Sodium looks like one yellow line.",
+        "Clear status row; AI recovers a gate angle."
+      ],
+      "answer": 2,
+      "explain": "Sodium looks like one yellow line.",
+      "reason": "Which description matches Fine Structure — The Sodium Doublet? The other choices contradict this law or belong to a different experiment. Only one statement is the one Fine Structure requires.",
+      "solution": "The required statement is: Sodium looks like one yellow line."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Fine Structure — The Sodium Doublet make?",
+      "choices": [
+        "A classroom diffusion cloud chamber has a cold black plate and alcohol vapour.",
+        "Ions hitting the cathode free more electrons $(\\gamma)$.",
+        "Those two magnets can sit with each other or against each other, so one jump has two energies.",
+        "Electrophoresis (EP): a charged particle drifts through still fluid, v = $\\varepsilon\\zeta_p E/\\eta$."
+      ],
+      "answer": 2,
+      "explain": "Those two magnets can sit with each other or against each other, so one jump has two energies.",
+      "reason": "The principle of Fine Structure is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Those two magnets can sit with each other or against each other, so one jump has two energies."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Fine Structure — The Sodium Doublet?",
+      "choices": [
+        "Try $\\lambda=100$ pm, d=200 pm, $\\theta=30$° (n=2).",
+        "The bottom strip is the same line opened up.",
+        "Plot: $E_tip$ vs Peek $E_onset$.",
+        "At V $\\approx 54$ V the first peak is near $\\theta \\approx 50$° (Ni D $\\approx 218$ pm)."
+      ],
+      "answer": 1,
+      "explain": "The bottom strip is the same line opened up.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: The bottom strip is the same line opened up."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which full statement fits Fine Structure — The Sodium Doublet?",
+      "choices": [
+        "Higher voltage raises E, which raises drift velocity w, which raises $\\eta = 1 -$ e^(-wA/Q).",
+        "511 keV gamma pairs from annihilation",
+        "Fine structure is present with the magnet off. The Zeeman effect is the one that needs the magnet.",
+        "Classical RJ $\\propto T/\\lambda^{4}$ diverges as $\\lambda$→0."
+      ],
+      "answer": 2,
+      "explain": "Fine structure is present with the magnet off. The Zeeman effect is the one that needs the magnet.",
+      "reason": "Which full statement fits Fine Structure — The Sodium Doublet? The other choices contradict this law or belong to a different experiment. Only one statement is the one Fine Structure requires.",
+      "solution": "The required statement is: Fine structure is present with the magnet off. The Zeeman effect is the one that needs the magnet."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which picture fits Fine Structure — The Sodium Doublet?",
+      "choices": [
+        "A hot solid makes a rainbow.",
+        "Look closer and it is two lines, a fraction of a nanometre apart.",
+        "keV X-rays arrive as photons E = $hc/\\lambda$.",
+        "Discrete $\\alpha$ lines (Am-241, Pu-239, …) with excellent vacuum resolution; air path shifts and smears peaks."
+      ],
+      "answer": 1,
+      "explain": "Look closer and it is two lines, a fraction of a nanometre apart.",
+      "reason": "Which picture fits Fine Structure — The Sodium Doublet? The other choices contradict this law or belong to a different experiment. Only one statement is the one Fine Structure requires.",
+      "solution": "The required statement is: Look closer and it is two lines, a fraction of a nanometre apart."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Fine Structure — The Sodium Doublet require?",
+      "choices": [
+        "Peek’s law gives the onset field $E_onset$ for air corona.",
+        "A spark is a brief, self-extinguishing breakdown of a gas gap when voltage reaches the Paschen threshold $V_b(p\\cdot d)$.",
+        "Sodium's yellow line is the famous pair: 589.0 nm and 589.6 nm.",
+        "Grey background is the potential V(x)."
+      ],
+      "answer": 2,
+      "explain": "Sodium's yellow line is the famous pair: 589.0 nm and 589.6 nm.",
+      "reason": "The principle of Fine Structure is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Sodium's yellow line is the famous pair: 589.0 nm and 589.6 nm."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Fine Structure — The Sodium Doublet?",
+      "choices": [
+        "Balancing gravity and electric force on charged drops yields e.",
+        "Spin and orbit can sit two ways, so one jump has two energies.",
+        "Repel each other (Coulomb barrier)",
+        "1080 is the next 120 hour mark after 1008. The repair at that same hour is not seen until 1200."
+      ],
+      "answer": 1,
+      "explain": "Spin and orbit can sit two ways, so one jump has two energies.",
+      "reason": "Which of these is the law used in Fine Structure — The Sodium Doublet? The other choices contradict this law or belong to a different experiment. Only one statement is the one Fine Structure requires.",
+      "solution": "The required statement is: Spin and orbit can sit two ways, so one jump has two energies."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

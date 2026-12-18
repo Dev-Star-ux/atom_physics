@@ -1,0 +1,229 @@
+{
+  "moduleId": "nai_spectrometer",
+  "title": "NaI(Tl) Gamma Spectrometer — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "The photopeak corresponds to:",
+      "choices": [
+        "$\\alpha$ particle tracks",
+        "full absorption of the $\\gamma$ energy in the crystal",
+        "PMT dark noise",
+        "only Compton scatter with escape"
+      ],
+      "answer": 1,
+      "explain": "Photoelectric (or multiple events that sum) deposits the full γ energy → photopeak.",
+      "reason": "The photopeak corresponds to:. The other choices contradict this law or belong to a different experiment. Only one statement is the one NaI(Tl) Gamma Spectrometer requires.",
+      "solution": "The required statement is: full absorption of the $\\gamma$ energy in the crystal. Photoelectric (or multiple events that sum) deposits the full $\\gamma$ energy → photopeak."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Energy resolution is often quoted as R = FWHM / ____.",
+      "answer": "E",
+      "accept": [
+        "E",
+        "energy",
+        "peak energy"
+      ],
+      "explain": "R = FWHM/E; often given in % at 662 keV for NaI.",
+      "reason": "Energy resolution is often quoted as R = FWHM / ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is E. R = FWHM/E; often given in % at 662 keV for NaI."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "The Compton edge is:",
+      "choices": [
+        "the photopeak centroid",
+        "the PMT gain",
+        "always at 511 keV",
+        "the maximum energy a recoil electron can get in one scatter"
+      ],
+      "answer": 3,
+      "explain": "E_C = E·2α/(1+2α); continuum ends near this energy.",
+      "reason": "The Compton edge is:. The other choices contradict this law or belong to a different experiment. Only one statement is the one NaI(Tl) Gamma Spectrometer requires.",
+      "solution": "The required statement is: the maximum energy a recoil electron can get in one scatter. $E_C = E\\cdot2\\alpha/(1+2\\alpha)$; continuum ends near this energy."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "If FWHM = 46 keV at E = 662 keV, R in percent is about?",
+      "answer": 7,
+      "tolerance": 0.5,
+      "unit": "%",
+      "explain": "100×46/662 ≈ 7%.",
+      "reason": "If FWHM = 46 keV at E = 662 keV, R in percent is about. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $100\\times46/662 \\approx 7$%."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. The photopeak corresponds to. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: $\\alpha$ particle tracks",
+        "The law requires: PMT dark noise",
+        "The law requires: Photoelectric (or multiple events that sum) deposits the full $\\gamma$ energy → photopeak.",
+        "The law requires: only Compton scatter with escape"
+      ],
+      "answer": 2,
+      "explain": "Photoelectric (or multiple events that sum) deposits the full γ energy → photopeak.",
+      "reason": "Harder follow-up. The photopeak corresponds to. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one NaI(Tl) Gamma Spectrometer requires.",
+      "solution": "The law requires: Photoelectric (or multiple events that sum) deposits the full $\\gamma$ energy → photopeak."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of NaI(Tl) Gamma Spectrometer?",
+      "choices": [
+        "A Gaussian packet saturates $\\Delta x\\cdot\\Delta p = \\hbar/2.$",
+        "The binding energy per nucleon B/A peaks near iron-56.",
+        "A $\\gamma$ ray deposits energy in NaI(Tl).",
+        "The Fourier transform maps time ↔ frequency."
+      ],
+      "answer": 2,
+      "explain": "A γ ray deposits energy in NaI(Tl).",
+      "reason": "The principle of NaI(Tl) Gamma Spectrometer is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A $\\gamma$ ray deposits energy in NaI(Tl)."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in NaI(Tl) Gamma Spectrometer?",
+      "choices": [
+        "2D: apparatus + $I(\\theta)$ curve — green marker is your detector.",
+        "Green = photopeak $\\cdot$ orange band = Compton continuum $\\cdot$ pink = backscatter.",
+        "Bottom: spectrum shape for each radiation type.",
+        "Above: discrete ejection events."
+      ],
+      "answer": 1,
+      "explain": "Green = photopeak · orange band = Compton continuum · pink = backscatter.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Green = photopeak $\\cdot$ orange band = Compton continuum $\\cdot$ pink = backscatter."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In NaI(Tl) Gamma Spectrometer, what does “Resolution at 662 keV” change?",
+      "choices": [
+        "More air → more energy loss and straggling (teaching model).",
+        "Typical NaI $\\approx 6-8$% FWHM at 662 keV. Higher % = broader peaks.",
+        "Photon energy E = $h\\nu$. Below threshold → no electrons.",
+        "Electron energy rises with V. Dips appear when KE crosses $n\\cdot E_{0}$."
+      ],
+      "answer": 1,
+      "explain": "Typical NaI ≈ 6–8% FWHM at 662 keV. Higher % = broader peaks.",
+      "reason": "In NaI(Tl) Gamma Spectrometer, what does “Resolution at 662 keV” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one NaI(Tl) Gamma Spectrometer requires.",
+      "solution": "The required statement is: Typical NaI $\\approx 6-8$% FWHM at 662 keV. Higher % = broader peaks."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does NaI(Tl) Gamma Spectrometer actually require?",
+      "choices": [
+        "two 511 keV $\\gamma$ rays from $e^{+}e^{-}$ annihilation",
+        "full absorption of the $\\gamma$ energy in the crystal",
+        "The atoms landed in two piles: spin $+\\frac{1}{2}$ and spin $-\\frac{1}{2}$.",
+        "Square wave symmetry ⇒ sine terms with n=1,3,5…"
+      ],
+      "answer": 1,
+      "explain": "full absorption of the γ energy in the crystal",
+      "reason": "Which statement does NaI(Tl) Gamma Spectrometer actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one NaI(Tl) Gamma Spectrometer requires.",
+      "solution": "The required statement is: full absorption of the $\\gamma$ energy in the crystal."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches NaI(Tl) Gamma Spectrometer?",
+      "choices": [
+        "Born rule in a 1-D box: 2D shows $\\psi /$ |$\\psi$|$^{2}$ charts; 3D is a measurement chamber where detections fall onto a detector.",
+        "Scintillation MCA spectrum: photopeak, Compton continuum & edge, backscatter, and energy resolution (FWHM).",
+        "B/A vs mass number: one plot explains fission and fusion — climb toward iron-56, with animated highlights and energy bars.",
+        "Fire a particle beam through a target slab."
+      ],
+      "answer": 1,
+      "explain": "Scintillation MCA spectrum: photopeak, Compton continuum & edge, backscatter, and energy resolution (FWHM).",
+      "reason": "Which description matches NaI(Tl) Gamma Spectrometer? The other choices contradict this law or belong to a different experiment. Only one statement is the one NaI(Tl) Gamma Spectrometer requires.",
+      "solution": "The required statement is: Scintillation MCA spectrum: photopeak, Compton continuum & edge, backscatter, and energy resolution (FWHM)."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of NaI(Tl) Gamma Spectrometer make?",
+      "choices": [
+        "On Earth we need huge temperatures because both nuclei are positively charged and repel until they get extremely close.",
+        "EPR identifies radicals, defects, and spin labels in chemistry and materials.",
+        "Scintillation light reaches a PMT; pulse height is proportional to deposited energy.",
+        "Rutherford's nuclear model places electrons in classical orbits, but electrodynamics predicts radiative collapse, continuous emission spectra, and no preferred orbit size — all…"
+      ],
+      "answer": 2,
+      "explain": "Scintillation light reaches a PMT; pulse height is proportional to deposited energy.",
+      "reason": "The principle of NaI(Tl) Gamma Spectrometer is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Scintillation light reaches a PMT; pulse height is proportional to deposited energy."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab NaI(Tl) Gamma Spectrometer?",
+      "choices": [
+        "Deposit thickens on the cathode; anode thins slightly.",
+        "Raising n adds shells; raising $\\ell$ adds lobes.",
+        "Widen resolution % to smear peaks.",
+        "Violet-blue halo + short streamers at the needle tip only."
+      ],
+      "answer": 2,
+      "explain": "Widen resolution % to smear peaks.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Widen resolution % to smear peaks."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits NaI(Tl) Gamma Spectrometer?",
+      "choices": [
+        "Charge time t = $R\\cdot C\\cdot ln$[$V_supply/(V_supply-V_b)$] grows with both R and C, and frequency f = 1/t, so a longer charge time means a lower spark frequency.",
+        "Photoelectric (or multiple events that sum) deposits the full $\\gamma$ energy → photopeak.",
+        "The Ayrton-style relation V = a + b/I + (c + d/I)L has terms that fall with increasing I, giving the arc's characteristic falling V-I curve.",
+        "Fine structure is present with the magnet off. The Zeeman effect is the one that needs the magnet."
+      ],
+      "answer": 1,
+      "explain": "Photoelectric (or multiple events that sum) deposits the full γ energy → photopeak.",
+      "reason": "Which full statement fits NaI(Tl) Gamma Spectrometer? The other choices contradict this law or belong to a different experiment. Only one statement is the one NaI(Tl) Gamma Spectrometer requires.",
+      "solution": "The required statement is: Photoelectric (or multiple events that sum) deposits the full $\\gamma$ energy → photopeak."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these does the principle of NaI(Tl) Gamma Spectrometer require?",
+      "choices": [
+        "It splits uranium atoms (fission).",
+        "$^{222}Rn$ is a gas that can accumulate indoors.",
+        "Full absorption → photopeak.",
+        "The binding energy per nucleon B/A peaks near iron-56."
+      ],
+      "answer": 2,
+      "explain": "Full absorption → photopeak.",
+      "reason": "The principle of NaI(Tl) Gamma Spectrometer is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Full absorption → photopeak."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these is the law used in NaI(Tl) Gamma Spectrometer?",
+      "choices": [
+        "Electron diffraction from Ni crystal.",
+        "R = FWHM/E; often given in % at 662 keV for NaI.",
+        "If the electron's magnet could point anywhere, every deflection between the extremes would show up.",
+        "The law requires: k > 1 → each generation grows."
+      ],
+      "answer": 1,
+      "explain": "R = FWHM/E; often given in % at 662 keV for NaI.",
+      "reason": "Which of these is the law used in NaI(Tl) Gamma Spectrometer? The other choices contradict this law or belong to a different experiment. Only one statement is the one NaI(Tl) Gamma Spectrometer requires.",
+      "solution": "The required statement is: R = FWHM/E; often given in % at 662 keV for NaI."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,228 @@
+{
+  "moduleId": "alpha_spectroscopy",
+  "title": "Si Detector α Spectroscopy — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "$\\alpha$ spectroscopy with a Si detector is best done in:",
+      "choices": [
+        "lead shielding only",
+        "thick air at STP",
+        "vacuum (or very short path)",
+        "water"
+      ],
+      "answer": 2,
+      "explain": "Air causes energy loss and straggling that smear and shift α peaks.",
+      "reason": "$\\alpha$ spectroscopy with a Si detector is best done in:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Si Detector $\\alpha$ Spectroscopy requires.",
+      "solution": "The required statement is: vacuum (or very short path). Air causes energy loss and straggling that smear and shift $\\alpha$ peaks."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Am-241’s main $\\alpha$ line is about 5.486 ____.",
+      "answer": "MeV",
+      "accept": [
+        "MeV",
+        "mev"
+      ],
+      "explain": "Alpha energies are typically several MeV.",
+      "reason": "Am-241’s main $\\alpha$ line is about 5.486 ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is MeV. Alpha energies are typically several MeV."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "Increasing air thickness between source and detector mainly:",
+      "choices": [
+        "stops all betas only",
+        "makes peaks sharper",
+        "creates 511 keV peaks",
+        "shifts peaks down and broadens them"
+      ],
+      "answer": 3,
+      "explain": "dE/dx loss + straggling → lower centroid and larger FWHM.",
+      "reason": "Increasing air thickness between source and detector mainly:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Si Detector $\\alpha$ Spectroscopy requires.",
+      "solution": "The required statement is: shifts peaks down and broadens them. dE/dx loss + straggling → lower centroid and larger FWHM."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "If FWHM = 20 keV at E = 5.486 MeV, R in percent is about?",
+      "answer": 0.36,
+      "tolerance": 0.05,
+      "unit": "%",
+      "explain": "100×0.020/5.486 ≈ 0.36%.",
+      "reason": "If FWHM = 20 keV at E = 5.486 MeV, R in percent is about. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $100\\times0.020/5.486 \\approx 0.36$%."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. $\\alpha$ spectroscopy with a Si detector is best done in. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: lead shielding only",
+        "The law requires: Air causes energy loss and straggling that smear and shift $\\alpha$ peaks.",
+        "The law requires: thick air at STP",
+        "The law requires: water"
+      ],
+      "answer": 1,
+      "explain": "Air causes energy loss and straggling that smear and shift α peaks.",
+      "reason": "Harder follow-up. $\\alpha$ spectroscopy with a Si detector is best done in. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Si Detector $\\alpha$ Spectroscopy requires.",
+      "solution": "The law requires: Air causes energy loss and straggling that smear and shift $\\alpha$ peaks."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Si Detector $\\alpha$ Spectroscopy?",
+      "choices": [
+        "That heat boils water into steam, and steam turns a turbine that makes electricity — the same idea as many power stations, but the heat source is nuclear.",
+        "Ions hitting the cathode free more electrons $(\\gamma)$.",
+        "Electrophoresis (EP): a charged particle drifts through still fluid, v = $\\varepsilon\\zeta_p E/\\eta$.",
+        "Silicon charged-particle detectors measure $\\alpha$ energies with excellent resolution in vacuum."
+      ],
+      "answer": 3,
+      "explain": "Silicon charged-particle detectors measure α energies with excellent resolution in vacuum.",
+      "reason": "The principle of Si Detector $\\alpha$ Spectroscopy is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Silicon charged-particle detectors measure $\\alpha$ energies with excellent resolution in vacuum."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Si Detector $\\alpha$ Spectroscopy?",
+      "choices": [
+        "3D: cavity aperture emits; the sphere shows the thermal colour.",
+        "Green dashed = vacuum line energies.",
+        "Below $T_c$: expelled field + hovering magnet.",
+        "Fire a batch of ~40 — expect a few bright gold/red bends."
+      ],
+      "answer": 1,
+      "explain": "Green dashed = vacuum line energies.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Green dashed = vacuum line energies."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Si Detector $\\alpha$ Spectroscopy, what does “Air path” change?",
+      "choices": [
+        "Gaussian width in ångströms $(\\approx \\Delta x)$.",
+        "More air → more energy loss and straggling (teaching model).",
+        "Animation clock (seconds). Physical half-life is shown below — e.g. C-14 is 5,730 years.",
+        "Stronger $B_{0}$ → higher Larmor frequency (MHz scale for protons)."
+      ],
+      "answer": 1,
+      "explain": "More air → more energy loss and straggling (teaching model).",
+      "reason": "In Si Detector $\\alpha$ Spectroscopy, what does “Air path” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Si Detector $\\alpha$ Spectroscopy requires.",
+      "solution": "The required statement is: More air → more energy loss and straggling (teaching model)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Si Detector $\\alpha$ Spectroscopy actually require?",
+      "choices": [
+        "$\\lambda =$ h/p = h/(mv) non-relativistically.",
+        "The law requires: $E_{n}=(n+\\frac{1}{2})\\hbar\\omega$.",
+        "Equal steps in Z are equal steps along the straight line.",
+        "Air causes energy loss and straggling that smear and shift $\\alpha$ peaks."
+      ],
+      "answer": 3,
+      "explain": "Air causes energy loss and straggling that smear and shift α peaks.",
+      "reason": "Which statement does Si Detector $\\alpha$ Spectroscopy actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Si Detector $\\alpha$ Spectroscopy requires.",
+      "solution": "The required statement is: Air causes energy loss and straggling that smear and shift $\\alpha$ peaks."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Si Detector $\\alpha$ Spectroscopy?",
+      "choices": [
+        "An AI reads the isotope pattern and identifies which element the sample is.",
+        "High-current, low-voltage, thermally-sustained arc between two electrodes: negative differential resistance, live falling V-I characteristic.",
+        "Discrete $\\alpha$ lines (Am-241, Pu-239, …) with excellent vacuum resolution; air path shifts and smears peaks.",
+        "Electrons sit on fixed circular orbits (n = 1, 2, 3…)."
+      ],
+      "answer": 2,
+      "explain": "Discrete α lines (Am-241, Pu-239, …) with excellent vacuum resolution; air path shifts and smears peaks.",
+      "reason": "Which description matches Si Detector $\\alpha$ Spectroscopy? The other choices contradict this law or belong to a different experiment. Only one statement is the one Si Detector $\\alpha$ Spectroscopy requires.",
+      "solution": "The required statement is: Discrete $\\alpha$ lines (Am-241, Pu-239, …) with excellent vacuum resolution; air path shifts and smears peaks."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Si Detector $\\alpha$ Spectroscopy make?",
+      "choices": [
+        "Switch modes to run each experiment.",
+        "In air, $\\alpha$ particles lose energy (dE/dx) and straggle — peaks shift to lower energy and broaden.",
+        "(1) Charge: a corona (or charge roller) gives the drum a uniform surface voltage.",
+        "Three related effects on chip scales."
+      ],
+      "answer": 1,
+      "explain": "In air, α particles lose energy (dE/dx) and straggle — peaks shift to lower energy and broaden.",
+      "reason": "The principle of Si Detector $\\alpha$ Spectroscopy is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: In air, $\\alpha$ particles lose energy (dE/dx) and straggle — peaks shift to lower energy and broaden."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Si Detector $\\alpha$ Spectroscopy?",
+      "choices": [
+        "Info panel shows charge time and spark frequency.",
+        "With air, gold spectrum shifts left and widens.",
+        "Try $\\lambda=100$ pm, d=200 pm, $\\theta=30$° (n=2).",
+        "Bottom: spectrum shape for each radiation type."
+      ],
+      "answer": 1,
+      "explain": "With air, gold spectrum shifts left and widens.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: With air, gold spectrum shifts left and widens."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Si Detector $\\alpha$ Spectroscopy?",
+      "choices": [
+        "The law requires: Flux $\\propto 1/r^{2}$ → rate $\\propto 1/r^{2}$.",
+        "Alpha energies are typically several MeV.",
+        "A copper anode oxidizes and dissolves at the same rate copper deposits on the cathode, transferring copper from anode to cathode without depleting the solution — the basis of…",
+        "The law requires: Large-angle $\\alpha$ scatters require a compact massive nucleus."
+      ],
+      "answer": 1,
+      "explain": "Alpha energies are typically several MeV.",
+      "reason": "Which full statement fits Si Detector $\\alpha$ Spectroscopy? The other choices contradict this law or belong to a different experiment. Only one statement is the one Si Detector $\\alpha$ Spectroscopy requires.",
+      "solution": "The required statement is: Alpha energies are typically several MeV."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Si Detector $\\alpha$ Spectroscopy require?",
+      "choices": [
+        "When that equals $n\\lambda$, reflected waves are in phase — Bragg diffraction — proof that X-rays are waves (OSP Bragg's Law style).",
+        "Moderators slow them by elastic collisions.",
+        "A solar cell: photons at a p-n junction create e-h pairs swept to contacts, driving current through a load.",
+        "Always run $\\alpha$ spectroscopy in vacuum (or with a tiny source-detector gap)."
+      ],
+      "answer": 3,
+      "explain": "Always run α spectroscopy in vacuum (or with a tiny source–detector gap).",
+      "reason": "The principle of Si Detector $\\alpha$ Spectroscopy is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Always run $\\alpha$ spectroscopy in vacuum (or with a tiny source-detector gap)."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Si Detector $\\alpha$ Spectroscopy?",
+      "choices": [
+        "Exponential law with linear attenuation coefficient $\\mu$.",
+        "two 511 keV $\\gamma$ rays from $e^{+}e^{-}$ annihilation",
+        "Positive charges → Coulomb barrier.",
+        "shifts peaks down and broadens them"
+      ],
+      "answer": 3,
+      "explain": "shifts peaks down and broadens them",
+      "reason": "Which of these is the law used in Si Detector $\\alpha$ Spectroscopy? The other choices contradict this law or belong to a different experiment. Only one statement is the one Si Detector $\\alpha$ Spectroscopy requires.",
+      "solution": "The required statement is: shifts peaks down and broadens them."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

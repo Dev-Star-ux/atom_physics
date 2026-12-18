@@ -1,0 +1,229 @@
+{
+  "moduleId": "glow_discharge",
+  "title": "Glow Discharge — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Paschen's law states that the breakdown voltage of a gas gap depends primarily on:",
+      "choices": [
+        "the color of the gas",
+        "the product $p\\cdot d (pressure \\times$ electrode spacing)",
+        "pressure alone, regardless of spacing",
+        "electrode spacing alone, regardless of pressure"
+      ],
+      "answer": 1,
+      "explain": "V_b is a function of the single variable p·d, not p or d individually.",
+      "reason": "Paschen's law states that the breakdown voltage of a gas gap depends primarily on:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Glow Discharge requires.",
+      "solution": "The required statement is: the product $p\\cdot d (pressure \\times$ electrode spacing). $V_b$ is a function of the single variable p·d, not p or d individually."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "The Paschen curve has a ____ at some $p\\cdot d$, below and above which $V_b$ is higher.",
+      "answer": "minimum",
+      "accept": [
+        "minimum",
+        "Paschen minimum",
+        "min"
+      ],
+      "explain": "At low p·d electrons lack enough collisions to ionize; at high p·d they collide too often to gain enough energy between collisions — both raise V_b, leaving a minimum in between.",
+      "reason": "The Paschen curve has a ____ at some $p\\cdot d$, below and above which $V_b$ is higher. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is minimum. At low p·d electrons lack enough collisions to ionize; at high p·d they collide too often to gain enough energy between collisions — both raise $V_b$, leaving a minimum in between."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "In the luminous structure of a glow discharge, the negative glow and positive column are best described as:",
+      "choices": [
+        "regions where no current flows at all",
+        "bright zones of ionization/excitation activity separated by darker zones where electrons are gaining energy without much excitation",
+        "the same physical region seen twice",
+        "artifacts only visible in vacuum, never in real tubes"
+      ],
+      "answer": 1,
+      "explain": "The negative glow (bright, near cathode) and positive column (long, dim, extends to anode) are luminous regions; dark spaces (Crookes, Faraday) are where electrons accelerate without enough excitation collisions to glow brightly.",
+      "reason": "In the luminous structure of a glow discharge, the negative glow and positive column are best described as:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Glow Discharge requires.",
+      "solution": "The required statement is: bright zones of ionization/excitation activity separated by darker zones where electrons are gaining energy without much excitation. The negative glow (bright, near cathode) and positive column (long, dim, extends to anode) are luminous regions; dark spaces (Crookes, Faraday) are where electrons accelerate without enough excitation collisions to glow brightly."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "Using $V_b =$ B(pd)/[$ln(A\\cdot pd) - ln(ln(1+1/\\gamma))$] with A=15 $(cm\\cdot Torr)^{-1}$, B=365 $V/(cm\\cdot Torr), \\gamma=0.01$, estimate $V_b (in$ volts) at $p\\cdot d = 2 Torr\\cdot cm$.",
+      "answer": 390,
+      "tolerance": 20,
+      "unit": "V",
+      "explain": "ln(A·pd)=ln(30)≈3.401; ln(1+1/γ)=ln(101)≈4.615, ln(4.615)≈1.529; denom≈1.872; V_b≈365×2/1.872≈390 V.",
+      "reason": "Using $V_b =$ B(pd)/[$ln(A\\cdot pd) - ln(ln(1+1/\\gamma))$] with A=15 $(cm\\cdot Torr)^{-1}$, B=365 $V/(cm\\cdot Torr), \\gamma=0.01$, estimate $V_b (in$ volts) at $p\\cdot d = 2 Torr\\cdot cm$.. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $ln(A\\cdot pd)=ln(30)\\approx3.401$; $ln(1+1/\\gamma)=ln(101)\\approx4.615$, $ln(4.615)\\approx1.529$; $denom\\approx1.872$; $V_b\\approx365\\times2/1.872\\approx390$ V."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Paschen's law states that the breakdown voltage of a gas gap depends primarily on. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: pressure alone, regardless of spacing",
+        "The law requires: electrode spacing alone, regardless of pressure",
+        "The law requires: $V_b$ is a function of the single variable $p\\cdot d$, not p or d individually.",
+        "The law requires: the color of the gas"
+      ],
+      "answer": 2,
+      "explain": "V_b is a function of the single variable p·d, not p or d individually.",
+      "reason": "Harder follow-up. Paschen's law states that the breakdown voltage of a gas gap depends primarily on. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Glow Discharge requires.",
+      "solution": "The law requires: $V_b$ is a function of the single variable $p\\cdot d$, not p or d individually."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Glow Discharge Tube?",
+      "choices": [
+        "The fraction transmitted through thickness L falls as $exp(-L/\\lambda)$.",
+        "Free electrons accelerate, ionize gas atoms, and start an avalanche.",
+        "If $V_supply$ < $V_b$, the gap never sparks.",
+        "Any trial wavefunction gives an upper bound on ground-state energy."
+      ],
+      "answer": 1,
+      "explain": "Free electrons accelerate, ionize gas atoms, and start an avalanche.",
+      "reason": "The principle of Glow Discharge is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Free electrons accelerate, ionize gas atoms, and start an avalanche."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Glow Discharge Tube?",
+      "choices": [
+        "Try $\\lambda=100$ pm, d=200 pm, $\\theta=30$° (n=2).",
+        "3D: Bohr orbits + ladder + spectrum panel.",
+        "Tube lights in bands only when V > $V_b$.",
+        "Raise intensity — classical bar grows, quantum bar unchanged."
+      ],
+      "answer": 2,
+      "explain": "Tube lights in bands only when V > V_b.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Tube lights in bands only when V > $V_b$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Glow Discharge Tube, what does “Gas pressure p” change?",
+      "choices": [
+        "Zero means the two piles sit together in the middle. A stronger gradient pushes them apart.",
+        "Lower pressure means fewer collisions per unit length.",
+        "Teaching stand-in for solid-angle / ring coverage.",
+        "Higher D spreads heat faster (watch stability)."
+      ],
+      "answer": 1,
+      "explain": "Lower pressure means fewer collisions per unit length.",
+      "reason": "In Glow Discharge Tube, what does “Gas pressure p” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Glow Discharge requires.",
+      "solution": "The required statement is: Lower pressure means fewer collisions per unit length."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Glow Discharge Tube actually require?",
+      "choices": [
+        "Coupled u,v with diffusion and reaction.",
+        "the product $p\\cdot d (pressure \\times$ electrode spacing)",
+        "Semiconductor HPGe peaks are far sharper than scintillator NaI peaks.",
+        "Same exponential law as other decays."
+      ],
+      "answer": 1,
+      "explain": "the product p·d (pressure × electrode spacing)",
+      "reason": "Which statement does Glow Discharge Tube actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Glow Discharge requires.",
+      "solution": "The required statement is: the product $p\\cdot d (pressure \\times$ electrode spacing)."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Glow Discharge Tube?",
+      "choices": [
+        "An AI discovers the Rydberg constant $R_H$ from line wavelengths.",
+        "Low-pressure DC gas tube: below Paschen breakdown voltage no current flows; above it, a self-maintained glow with cathode glow, negative glow, and positive column bands.",
+        "Compare with the measured Planck curve.",
+        "Sharp grounded rod: field concentration + preferred strike attachment + safe path to ground; rolling-sphere protection radius."
+      ],
+      "answer": 1,
+      "explain": "Low-pressure DC gas tube: below Paschen breakdown voltage no current flows; above it, a self-maintained glow with cathode glow, negative glow, and positive column bands.",
+      "reason": "Which description matches Glow Discharge Tube? The other choices contradict this law or belong to a different experiment. Only one statement is the one Glow Discharge requires.",
+      "solution": "The required statement is: Low-pressure DC gas tube: below Paschen breakdown voltage no current flows; above it, a self-maintained glow with cathode glow, negative glow, and positive column bands."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Glow Discharge Tube make?",
+      "choices": [
+        "The energy diagram and spectrum strip are linked.",
+        "Ions hitting the cathode free more electrons $(\\gamma)$.",
+        "A positron annihilates with an electron producing two 511 keV photons ~180° apart.",
+        "Pure classical orbits are unstable: accelerating charges must radiate."
+      ],
+      "answer": 1,
+      "explain": "Ions hitting the cathode free more electrons (γ).",
+      "reason": "The principle of Glow Discharge is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Ions hitting the cathode free more electrons $(\\gamma)$."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "In Glow Discharge Tube, what does “Electrode spacing d” change?",
+      "choices": [
+        "Teaching stand-in for solid-angle / ring coverage.",
+        "Starting wavefunction before time evolution.",
+        "Distance between cathode and anode.",
+        "Sets the point marked on the Rayleigh charge-limit curve below."
+      ],
+      "answer": 2,
+      "explain": "Distance between cathode and anode.",
+      "reason": "In Glow Discharge Tube, what does “Electrode spacing d” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Glow Discharge requires.",
+      "solution": "The required statement is: Distance between cathode and anode."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Glow Discharge Tube?",
+      "choices": [
+        "Einstein/Planck picture: discrete quanta.",
+        "The superconductor actively expels an existing field, whereas a perfect conductor would only freeze in whatever field was present when it became resistance-free",
+        "Fewer collisions in water → faster moderation in this teaching model.",
+        "$V_b$ is a function of the single variable $p\\cdot d$, not p or d individually."
+      ],
+      "answer": 3,
+      "explain": "V_b is a function of the single variable p·d, not p or d individually.",
+      "reason": "Which full statement fits Glow Discharge Tube? The other choices contradict this law or belong to a different experiment. Only one statement is the one Glow Discharge requires.",
+      "solution": "The required statement is: $V_b$ is a function of the single variable $p\\cdot d$, not p or d individually."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Glow Discharge Tube require?",
+      "choices": [
+        "This handbook opens with conservation laws, atomic models, duality, quantum postulates, and nuclear ideas — then lists the working formulas.",
+        "Diffusion smooths sharp temperature gradients.",
+        "As $\\lambda$→0 it predicts infinite energy — the ultraviolet catastrophe.",
+        "When that feedback sustains the avalanche, the gas breaks down — a self-maintained glow."
+      ],
+      "answer": 3,
+      "explain": "When that feedback sustains the avalanche, the gas breaks down — a self-maintained glow.",
+      "reason": "The principle of Glow Discharge is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: When that feedback sustains the avalanche, the gas breaks down — a self-maintained glow."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In Glow Discharge Tube, what does “Applied voltage V” change?",
+      "choices": [
+        "Higher energy → smaller scattering angles (faster alphas).",
+        "Raise V above $V_b$ to strike and sustain the glow.",
+        "0% = rods pulled out → strongest fission. 100% = rods fully in → reactor almost off. Move slowly.",
+        "Higher frequency → shorter wavelength → tighter fringes."
+      ],
+      "answer": 1,
+      "explain": "Raise V above V_b to strike and sustain the glow.",
+      "reason": "In Glow Discharge Tube, what does “Applied voltage V” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Glow Discharge requires.",
+      "solution": "The required statement is: Raise V above $V_b$ to strike and sustain the glow."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

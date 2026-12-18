@@ -1,0 +1,213 @@
+{
+  "moduleId": "bb_features",
+  "title": "Features of Blackbody Radiation — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "As a blackbody gets hotter, its spectrum peak moves toward:",
+      "choices": [
+        "longer wavelengths",
+        "shorter wavelengths",
+        "zero intensity",
+        "only infrared forever"
+      ],
+      "answer": 1,
+      "explain": "Wien: hotter → blue-shifted peak.",
+      "reason": "As a blackbody gets hotter, its spectrum peak moves toward:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Features of Blackbody Radiation requires.",
+      "solution": "The required statement is: shorter wavelengths. Wien: hotter → blue-shifted peak."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Total radiated power $\\propto$ T to the power ____ (Stefan-Boltzmann).",
+      "answer": "4",
+      "accept": [
+        "4",
+        "four"
+      ],
+      "explain": "P ∝ T⁴.",
+      "reason": "Total radiated power $\\propto$ T to the power ____ (Stefan-Boltzmann). The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is 4. P $\\propto T^{4}$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If T doubles, total power increases by what factor?",
+      "answer": 16,
+      "tolerance": 0.01,
+      "unit": "×",
+      "explain": "2⁴ = 16.",
+      "reason": "If T doubles, total power increases by what factor. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $2^{4} = 16.$"
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. As a blackbody gets hotter, its spectrum peak moves toward. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: only infrared forever",
+        "The law requires: Wien: hotter → blue-shifted peak.",
+        "The law requires: longer wavelengths",
+        "The law requires: zero intensity"
+      ],
+      "answer": 1,
+      "explain": "Wien: hotter → blue-shifted peak.",
+      "reason": "Harder follow-up. As a blackbody gets hotter, its spectrum peak moves toward. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Features of Blackbody Radiation requires.",
+      "solution": "The law requires: Wien: hotter → blue-shifted peak."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Features of Blackbody Radiation?",
+      "choices": [
+        "(1) Charge: a corona (or charge roller) gives the drum a uniform surface voltage.",
+        "Fission emits fast neutrons (~MeV).",
+        "Power P = VI is still large because I is large.",
+        "A cavity with a small hole is an ideal blackbody (Kirchhoff)."
+      ],
+      "answer": 3,
+      "explain": "A cavity with a small hole is an ideal blackbody (Kirchhoff).",
+      "reason": "The principle of Features of Blackbody Radiation is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A cavity with a small hole is an ideal blackbody (Kirchhoff)."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Features of Blackbody Radiation?",
+      "choices": [
+        "2D: traveling matter wave + $\\lambda(v)$ or $\\lambda(E)$ curve (green marker = now).",
+        "2D: rainbow visible band, Wien peak marker, colour orb.",
+        "Use topic chips: start with “Basic principles & theories”, then constants, atoms, QM, nuclei, decay, fission.",
+        "Activity plot shows approach to secular equilibrium."
+      ],
+      "answer": 1,
+      "explain": "2D: rainbow visible band, Wien peak marker, colour orb.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: 2D: rainbow visible band, Wien peak marker, colour orb."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Features of Blackbody Radiation, what does “Temperature” change?",
+      "choices": [
+        "Faster gas flow means less time in the duct to drift onto a plate.",
+        "Blackbody temperature in kelvin (Sun $\\approx 5800$ K).",
+        "Visual carrier wavelength (legacy).",
+        "Distance from slits to detection screen."
+      ],
+      "answer": 1,
+      "explain": "Blackbody temperature in kelvin (Sun ≈ 5800 K).",
+      "reason": "In Features of Blackbody Radiation, what does “Temperature” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Features of Blackbody Radiation requires.",
+      "solution": "The required statement is: Blackbody temperature in kelvin (Sun $\\approx 5800$ K)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Features of Blackbody Radiation actually require?",
+      "choices": [
+        "It decreases — charging takes longer, so sparks occur less often",
+        "Wien: hotter → blue-shifted peak.",
+        "The law requires: The photocathode converts incoming photons into a photocurrent of photoelectrons, the starting point of the cascade.",
+        "The law requires: Energy comes in quanta hf."
+      ],
+      "answer": 1,
+      "explain": "Wien: hotter → blue-shifted peak.",
+      "reason": "Which statement does Features of Blackbody Radiation actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Features of Blackbody Radiation requires.",
+      "solution": "The required statement is: Wien: hotter → blue-shifted peak."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Features of Blackbody Radiation?",
+      "choices": [
+        "Build your own experiment: drag sources, nuclei, fields, shields, and detectors — connect them, run locally, and let the AI explain what is happening.",
+        "Two slits produce fringes I $\\propto cos^{2}(\\pi dy/\\lambda L)$.",
+        "Dual 2D|3D EPR lab: Lorentzian/Gauss spectrum vs B, g-factor, hyperfine splitting A, linewidth.",
+        "Planck spectrum with Wien peak and blackbody colour — raise T and watch $\\lambda_max$ shift."
+      ],
+      "answer": 3,
+      "explain": "Planck spectrum with Wien peak and blackbody colour — raise T and watch λ_max shift.",
+      "reason": "Which description matches Features of Blackbody Radiation? The other choices contradict this law or belong to a different experiment. Only one statement is the one Features of Blackbody Radiation requires.",
+      "solution": "The required statement is: Planck spectrum with Wien peak and blackbody colour — raise T and watch $\\lambda_max$ shift."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "How does Features of Blackbody Radiation use the measured law?",
+      "choices": [
+        "At fixed temperature, the Planck spectral shape depends on h.",
+        "Wien's law links peak wavelength and temperature: $\\lambda_max =$ b/T.",
+        "The AI is given noisy (frequency, stopping-voltage) points.",
+        "PMT gain grows as $\\delta$ raised to the number of dynodes."
+      ],
+      "answer": 1,
+      "explain": "Wien's law links peak wavelength and temperature: λ_max = b/T.",
+      "reason": "How does Features of Blackbody Radiation use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Features of Blackbody Radiation requires.",
+      "solution": "The required statement is: Wien's law links peak wavelength and temperature: $\\lambda_max =$ b/T."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which detail is true in Features of Blackbody Radiation?",
+      "choices": [
+        "Height = |$\\psi$|; colour = quantum phase.",
+        "Ideal blackbody — Kirchhoff: perfect absorber and emitter. Light from the aperture has the Planck spectrum.",
+        "Turns used steam back into water and dumps leftover heat. Then the water can be boiled again.",
+        "Current in the coils creates B perpendicular to the beam, pushing electrons downward."
+      ],
+      "answer": 1,
+      "explain": "Ideal blackbody — Kirchhoff: perfect absorber and emitter. Light from the aperture has the Planck spectrum.",
+      "reason": "Which detail is true in Features of Blackbody Radiation? The other choices contradict this law or belong to a different experiment. Only one statement is the one Features of Blackbody Radiation requires.",
+      "solution": "The required statement is: Ideal blackbody — Kirchhoff: perfect absorber and emitter. Light from the aperture has the Planck spectrum."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Features of Blackbody Radiation make?",
+      "choices": [
+        "Thermal neutrons are much more likely to cause another fission in enriched uranium — the heart of reactor physics.",
+        "Heat the cathode and the high-energy tail of the thermal distribution can escape — thermionic emission.",
+        "The rolling-sphere method estimates the protected zone: a sphere of radius equal to the striking distance $r_s$ rolled over the structure must not touch the building without first…",
+        "Wien’s law $\\lambda_max =$ b/T shifts the peak; Stefan-Boltzmann power grows as $\\sigma T^{4}$."
+      ],
+      "answer": 3,
+      "explain": "Wien’s law λ_max = b/T shifts the peak; Stefan–Boltzmann power grows as σT⁴.",
+      "reason": "The principle of Features of Blackbody Radiation is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Wien’s law $\\lambda_max =$ b/T shifts the peak; Stefan-Boltzmann power grows as $\\sigma T^{4}$."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Features of Blackbody Radiation?",
+      "choices": [
+        "Co-60: HPGe shows two clean peaks; NaI may blend them.",
+        "Raise T → peak shifts left and brightens.",
+        "The top strip is what a simple spectroscope shows.",
+        "3D: particle rides a glowing wave ribbon; yellow ticks mark one $\\lambda$."
+      ],
+      "answer": 1,
+      "explain": "Raise T → peak shifts left and brightens.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Raise T → peak shifts left and brightens."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which full statement fits Features of Blackbody Radiation?",
+      "choices": [
+        "Larger gaps let more of the external field leak through, so the shielding factor S drops and the interior field rises.",
+        "The law requires: Wien: hotter → blue-shifted peak.",
+        "The law requires: A glow discharge relies on a cold cathode and a large cathode-fall voltage to liberate electrons; an arc's cathode spot is hot enough for thermionic emission, so…",
+        "The law requires: Photocells and detectors rely on photoemission / photoconduction."
+      ],
+      "answer": 1,
+      "explain": "The law requires: Wien: hotter → blue-shifted peak.",
+      "reason": "Which full statement fits Features of Blackbody Radiation? The other choices contradict this law or belong to a different experiment. Only one statement is the one Features of Blackbody Radiation requires.",
+      "solution": "The law requires: Wien: hotter → blue-shifted peak."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

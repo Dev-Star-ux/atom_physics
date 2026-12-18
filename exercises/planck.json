@@ -1,0 +1,215 @@
+{
+  "moduleId": "planck",
+  "title": "Planck's Law — Quantum Radiation — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Planck resolved the UV catastrophe by quantizing:",
+      "choices": [
+        "only electron charge",
+        "only gravity",
+        "oscillator energy E = nhf",
+        "temperature alone"
+      ],
+      "answer": 2,
+      "explain": "Energy comes in quanta hf.",
+      "reason": "Planck resolved the UV catastrophe by quantizing:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Planck's Law — Quantum Radiation requires.",
+      "solution": "The required statement is: oscillator energy E = nhf. Energy comes in quanta hf."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "A single quantum of energy for frequency f is E = ____.",
+      "answer": "hf",
+      "accept": [
+        "hf",
+        "h f",
+        "hν",
+        "hν"
+      ],
+      "explain": "E = hf = hν.",
+      "reason": "A single quantum of energy for frequency f is E = ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is hf. E = hf = $h\\nu$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If h = $6.63\\times10^{-34}$ and f = $1.0\\times10^{14}$ Hz, E in joules (scientific, 2 sig)?",
+      "answer": 6.63e-20,
+      "tolerance": 5e-22,
+      "unit": "J",
+      "explain": "E = hf = 6.63×10⁻²⁰ J.",
+      "reason": "If h = $6.63\\times10^{-34}$ and f = $1.0\\times10^{14}$ Hz, E in joules (scientific, 2 sig). Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. E = hf = $6.63\\times10^{-20}$ J. The value is 6.63e-20 J."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Planck resolved the UV catastrophe by quantizing. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: only gravity",
+        "The law requires: Energy comes in quanta hf.",
+        "The law requires: only electron charge",
+        "The law requires: temperature alone"
+      ],
+      "answer": 1,
+      "explain": "Energy comes in quanta hf.",
+      "reason": "Harder follow-up. Planck resolved the UV catastrophe by quantizing. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Planck's Law — Quantum Radiation requires.",
+      "solution": "The law requires: Energy comes in quanta hf."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Planck's Law — Quantum Radiation?",
+      "choices": [
+        "That is the Pauli principle.",
+        "When an electron's kinetic energy reaches the first excitation energy $E_{0}$, inelastic collisions drain energy and fewer electrons arrive — a dip in current.",
+        "High-purity germanium (~0.2%) resolves close lines but needs cryogenic cooling to keep leakage noise low.",
+        "Classical physics predicted infinite energy at short wavelengths (the ultraviolet catastrophe)."
+      ],
+      "answer": 3,
+      "explain": "Classical physics predicted infinite energy at short wavelengths (the ultraviolet catastrophe).",
+      "reason": "The principle of Planck's Law — Quantum Radiation is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Classical physics predicted infinite energy at short wavelengths (the ultraviolet catastrophe)."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Planck's Law — Quantum Radiation?",
+      "choices": [
+        "$\\lambda = h/\\sqrt{2meV} \\cdot n\\lambda =$ D sin $\\theta$",
+        "$u(\\lambda,T) = 8\\pi hc/\\lambda^{5} \\cdot 1/(e^hc/\\lambda kT-1) \\cdot \\lambda_max$ T = b",
+        "$r_n = n^{2} a_{0} \\cdot E_n = -13.6/n^{2}$ eV $\\cdot 1/\\lambda = R_H(1/n_{1}^{2} - 1/n_{2}^{2})$",
+        "Q = It n = (Q)/(zF) m = (I t M)/(zF)"
+      ],
+      "answer": 1,
+      "explain": "u(λ,T) = 8πhc/λ⁵ · 1/(e^hc/λkT−1) · λ_max T = b",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Planck's Law — Quantum Radiation uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $u(\\lambda,T) = 8\\pi hc/\\lambda^{5} \\cdot 1/(e^hc/\\lambda kT-1) \\cdot \\lambda_max$ T = b. $u(\\lambda,T) = 8\\pi hc/\\lambda^{5} \\cdot 1/(e^hc/\\lambda kT-1) \\cdot \\lambda_max$ T = b."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Planck's Law — Quantum Radiation?",
+      "choices": [
+        "Gold dot = your (m,n) on the curve.",
+        "Below threshold: photons arrive but no electrons.",
+        "Raise temperature → peak shifts to shorter $\\lambda$.",
+        "Blue marker = elapsed time on the m-t line."
+      ],
+      "answer": 2,
+      "explain": "Raise temperature → peak shifts to shorter λ.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Raise temperature → peak shifts to shorter $\\lambda$."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Planck's Law — Quantum Radiation, what does “Temperature” change?",
+      "choices": [
+        "Aluminium is 13. Copper is 29. Zinc is 30.",
+        "Rectangular barrier potential height.",
+        "Hotter → brighter, peak at shorter wavelength.",
+        "Increase x to see exponential drop in count rate."
+      ],
+      "answer": 2,
+      "explain": "Hotter → brighter, peak at shorter wavelength.",
+      "reason": "In Planck's Law — Quantum Radiation, what does “Temperature” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Planck's Law — Quantum Radiation requires.",
+      "solution": "The required statement is: Hotter → brighter, peak at shorter wavelength."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Planck's Law — Quantum Radiation actually require?",
+      "choices": [
+        "Balance requires the two voltage-divider ratios to match: R3/(R1+R3) = Rx/(R2+Rx), which simplifies to $R1\\cdot Rx = R2\\cdot R3.$",
+        "Better long-term energy behaviour.",
+        "The law requires: Energy comes in quanta hf.",
+        "Square wave symmetry ⇒ sine terms with n=1,3,5…"
+      ],
+      "answer": 2,
+      "explain": "The law requires: Energy comes in quanta hf.",
+      "reason": "Which statement does Planck's Law — Quantum Radiation actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Planck's Law — Quantum Radiation requires.",
+      "solution": "The law requires: Energy comes in quanta hf."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Planck's Law — Quantum Radiation?",
+      "choices": [
+        "High-current, low-voltage, thermally-sustained arc between two electrodes: negative differential resistance, live falling V-I characteristic.",
+        "A glowing cavity follows Planck's law — shrink h toward zero and the classical Rayleigh-Jeans catastrophe returns.",
+        "Plot $\\lambda$ vs speed or energy (MatterWaveX-style), watch the matter wave, and let an AI discover h.",
+        "Fast fission neutrons slow in graphite or water; thermal cross-section on U-235 peaks near 0.025 eV."
+      ],
+      "answer": 1,
+      "explain": "A glowing cavity follows Planck's law — shrink h toward zero and the classical Rayleigh–Jeans catastrophe returns.",
+      "reason": "Which description matches Planck's Law — Quantum Radiation? The other choices contradict this law or belong to a different experiment. Only one statement is the one Planck's Law — Quantum Radiation requires.",
+      "solution": "The required statement is: A glowing cavity follows Planck's law — shrink h toward zero and the classical Rayleigh-Jeans catastrophe returns."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Planck's Law — Quantum Radiation use the measured law?",
+      "choices": [
+        "On the experimental side, $KE_max = h\\nu -$ W is a straight line in frequency.",
+        "The AI scores a candidate e by how well ALL charges land on multiples of it (a 'comb' that is zero when they line up perfectly).",
+        "Einstein's relation makes $KE_max$ a linear function of frequency with slope h/e.",
+        "At fixed temperature, the Planck spectral shape depends on h."
+      ],
+      "answer": 3,
+      "explain": "At fixed temperature, the Planck spectral shape depends on h.",
+      "reason": "How does Planck's Law — Quantum Radiation use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Planck's Law — Quantum Radiation requires.",
+      "solution": "The required statement is: At fixed temperature, the Planck spectral shape depends on h."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Planck's Law — Quantum Radiation?",
+      "choices": [
+        "Localized in x — a narrow packet needs many momentum components.",
+        "An ideal radiator. Its colour and spectrum depend only on temperature.",
+        "Definite 0/1 voltages — no superposition, no collapse.",
+        "Orange U-235 can fission; grey U-238 usually does not."
+      ],
+      "answer": 1,
+      "explain": "An ideal radiator. Its colour and spectrum depend only on temperature.",
+      "reason": "Which detail is true in Planck's Law — Quantum Radiation? The other choices contradict this law or belong to a different experiment. Only one statement is the one Planck's Law — Quantum Radiation requires.",
+      "solution": "The required statement is: An ideal radiator. Its colour and spectrum depend only on temperature."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Planck's Law — Quantum Radiation make?",
+      "choices": [
+        "A spark is a brief, self-extinguishing breakdown of a gas gap when voltage reaches the Paschen threshold $V_b(p\\cdot d)$.",
+        "The chart of nuclides maps every nucleus by neutron number N (horizontal) and proton number Z (vertical).",
+        "High-viscosity polymer solutions resist breakup; the jet whips and stretches into a nanofiber (electrospinning).",
+        "Planck fixed it by assuming energy is exchanged in quanta E = $h\\nu$."
+      ],
+      "answer": 3,
+      "explain": "Planck fixed it by assuming energy is exchanged in quanta E = hν.",
+      "reason": "The principle of Planck's Law — Quantum Radiation is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Planck fixed it by assuming energy is exchanged in quanta E = $h\\nu$."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Planck's Law — Quantum Radiation?",
+      "choices": [
+        "The three pictures underneath show the legal arrangement beside a Hund mistake and a Pauli mistake.",
+        "Above $T_c$: magnet down, field through.",
+        "Every element from aluminium to zinc is on the board at once.",
+        "Lower h scale → Planck curve approaches classical (diverges in UV)."
+      ],
+      "answer": 3,
+      "explain": "Lower h scale → Planck curve approaches classical (diverges in UV).",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Lower h scale → Planck curve approaches classical (diverges in UV)."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,214 @@
+{
+  "moduleId": "spectral_density",
+  "title": "Spectral Energy Density — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Blackbody spectral radiance depends strongly on:",
+      "choices": [
+        "only volume",
+        "only magnetic field",
+        "temperature T",
+        "nuclear spin only"
+      ],
+      "answer": 2,
+      "explain": "Planck / Wien / Stefan–Boltzmann all involve T.",
+      "reason": "Blackbody spectral radiance depends strongly on:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Spectral Energy Density requires.",
+      "solution": "The required statement is: temperature T. Planck / Wien / Stefan–Boltzmann all involve T."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "The peak wavelength of a blackbody shifts with T according to Wien’s ____ law.",
+      "answer": "displacement",
+      "accept": [
+        "displacement",
+        "wien",
+        "Wien's"
+      ],
+      "explain": "λ_max T = constant.",
+      "reason": "The peak wavelength of a blackbody shifts with T according to Wien’s ____ law. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is displacement. $\\lambda_max$ T = constant."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If $\\lambda_max$ T = $2.9\\times10^{-3} m\\cdot K$ and T = 2900 K, $\\lambda_max$ in $\\mu m$ is approximately?",
+      "answer": 1,
+      "tolerance": 0.05,
+      "unit": "μm",
+      "explain": "λ = 2.9e-3/2900 = 1×10⁻⁶ m = 1 μm.",
+      "reason": "If $\\lambda_max$ T = $2.9\\times10^{-3} m\\cdot K$ and T = 2900 K, $\\lambda_max$ in $\\mu m$ is approximately. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $\\lambda = 2.9e-3/2900 = 1\\times10^{-6}$ m = 1 $\\mu m$."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Blackbody spectral radiance depends strongly on. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: only magnetic field",
+        "The law requires: only volume",
+        "The law requires: Planck / Wien / Stefan-Boltzmann all involve T.",
+        "The law requires: nuclear spin only"
+      ],
+      "answer": 2,
+      "explain": "Planck / Wien / Stefan–Boltzmann all involve T.",
+      "reason": "Harder follow-up. Blackbody spectral radiance depends strongly on. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spectral Energy Density requires.",
+      "solution": "The law requires: Planck / Wien / Stefan-Boltzmann all involve T."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Spectral Energy Density?",
+      "choices": [
+        "Classical computers move definite bits through logic gates.",
+        "(4) Transfer: another field pulls toner onto paper.",
+        "Thermal radiation is described by spectral energy density $u(\\lambda,T)$: energy per unit volume per wavelength interval.",
+        "Positron emitters are produced in cyclotrons, injected, and imaged before they decay."
+      ],
+      "answer": 2,
+      "explain": "Thermal radiation is described by spectral energy density u(λ,T): energy per unit volume per wavelength interval.",
+      "reason": "The principle of Spectral Energy Density is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Thermal radiation is described by spectral energy density $u(\\lambda,T)$: energy per unit volume per wavelength interval."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Spectral Energy Density?",
+      "choices": [
+        "B/A(A) peak $\\approx 8.8$ MeV at Fe $\\cdot \\Delta E$ from moving up the curve",
+        "$u(\\lambda,T) = 8\\pi hc/\\lambda^{5} \\cdot 1/(e^hc/\\lambda kT-1)$",
+        "deviation $\\propto n(\\lambda) \\cdot$ continuous vs emission lines",
+        "PMT gain $\\approx \\delta^N \\cdot$ Solar: I $\\propto$ light intensity"
+      ],
+      "answer": 1,
+      "explain": "u(λ,T) = 8πhc/λ⁵ · 1/(e^hc/λkT−1)",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Spectral Energy Density uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $u(\\lambda,T) = 8\\pi hc/\\lambda^{5} \\cdot 1/(e^hc/\\lambda kT-1)$. $u(\\lambda,T) = 8\\pi hc/\\lambda^{5} \\cdot 1/(e^hc/\\lambda kT-1)$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Spectral Energy Density?",
+      "choices": [
+        "v-field heatmap evolves in time.",
+        "Move the cursor: the shaded band shows $u\\cdot d\\lambda$ — energy in a narrow wavelength range.",
+        "The newest electron is highlighted.",
+        "The teal path highlights the series on the chart."
+      ],
+      "answer": 1,
+      "explain": "Move the cursor: the shaded band shows u·dλ — energy in a narrow wavelength range.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Move the cursor: the shaded band shows $u\\cdot d\\lambda$ — energy in a narrow wavelength range."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Spectral Energy Density, what does “Temperature” change?",
+      "choices": [
+        "How fast the packet spreads while propagating.",
+        "Width of the classically forbidden region.",
+        "Hotter → brighter, peak shifts to shorter $\\lambda$.",
+        "Peak width in mT (homogeneous broadening)."
+      ],
+      "answer": 2,
+      "explain": "Hotter → brighter, peak shifts to shorter λ.",
+      "reason": "In Spectral Energy Density, what does “Temperature” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spectral Energy Density requires.",
+      "solution": "The required statement is: Hotter → brighter, peak shifts to shorter $\\lambda$."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Spectral Energy Density actually require?",
+      "choices": [
+        "Magnet off is one line. Magnet on is three. Compare the two cards.",
+        "Z = 92 protons. A = 238 or 235 labels isotopes.",
+        "Planck / Wien / Stefan-Boltzmann all involve T.",
+        "The outer shell repeats down a group. Li and Na are both one electron past a noble gas."
+      ],
+      "answer": 2,
+      "explain": "Planck / Wien / Stefan–Boltzmann all involve T.",
+      "reason": "Which statement does Spectral Energy Density actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spectral Energy Density requires.",
+      "solution": "The required statement is: Planck / Wien / Stefan-Boltzmann all involve T."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Spectral Energy Density?",
+      "choices": [
+        "Each element emits a characteristic $K\\alpha$ X-ray.",
+        "Blackbody $u(\\lambda,T)$ vs wavelength.",
+        "Transient gas-gap breakdown at the Paschen voltage $V_b(p\\cdot d)$; RC relaxation oscillator charges a capacitor toward $V_supply$ and sparks over each time it reaches $V_b$, producing a…",
+        "Balance a four-arm resistor bridge (R1, R2, R3, Rx) with a galvanometer null to measure an unknown resistance precisely."
+      ],
+      "answer": 1,
+      "explain": "Blackbody u(λ,T) vs wavelength.",
+      "reason": "Which description matches Spectral Energy Density? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spectral Energy Density requires.",
+      "solution": "The required statement is: Blackbody $u(\\lambda,T)$ vs wavelength."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Spectral Energy Density use the measured law?",
+      "choices": [
+        "The unknown here is one number: the electron's charge-to-mass ratio e/m.",
+        "At each wavelength the Planck shape depends on T.",
+        "Pushing rods in does not cut power in a straight line.",
+        "In the particle picture, photon energy is E = $h\\nu$ — one constant links every frequency."
+      ],
+      "answer": 1,
+      "explain": "At each wavelength the Planck shape depends on T.",
+      "reason": "How does Spectral Energy Density use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spectral Energy Density requires.",
+      "solution": "The required statement is: At each wavelength the Planck shape depends on T."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Spectral Energy Density?",
+      "choices": [
+        "Localized mass m moving with momentum p. The glowing ribbon is its de Broglie matter wave $\\lambda =$ h/p.",
+        "Single proton — hydrogen is the simplest atom.",
+        "Physical qubit inside a cryostat / vacuum stack — isolation and control.",
+        "Hot walls emit thermal radiation at every wavelength inside."
+      ],
+      "answer": 3,
+      "explain": "Hot walls emit thermal radiation at every wavelength inside.",
+      "reason": "Which detail is true in Spectral Energy Density? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spectral Energy Density requires.",
+      "solution": "The required statement is: Hot walls emit thermal radiation at every wavelength inside."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Spectral Energy Density make?",
+      "choices": [
+        "Electrons boiled off the cathode are accelerated toward a collector through low-pressure gas.",
+        "The Fourier transform maps time ↔ frequency.",
+        "The electron is a small magnet (its spin) moving around the nucleus (its orbit).",
+        "The Planck curve is the measured blackbody spectrum."
+      ],
+      "answer": 3,
+      "explain": "The Planck curve is the measured blackbody spectrum.",
+      "reason": "The principle of Spectral Energy Density is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The Planck curve is the measured blackbody spectrum."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In Spectral Energy Density, what does “Cursor $\\lambda$” change?",
+      "choices": [
+        "Accelerating potential in kV. Sets maximum photon energy and cutoff wavelength.",
+        "Distance between parallel crystal planes.",
+        "Centre of the highlighted wavelength band.",
+        "How hard the pump pushes water through the core. Low pump + high power = overheating."
+      ],
+      "answer": 2,
+      "explain": "Centre of the highlighted wavelength band.",
+      "reason": "In Spectral Energy Density, what does “Cursor $\\lambda$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spectral Energy Density requires.",
+      "solution": "The required statement is: Centre of the highlighted wavelength band."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

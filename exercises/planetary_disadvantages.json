@@ -1,0 +1,214 @@
+{
+  "moduleId": "planetary_disadvantages",
+  "title": "Disadvantages of the Planetary Model — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "A key failure of the classical planetary atom is:",
+      "choices": [
+        "electrons have no mass",
+        "orbiting charges should radiate and spiral in",
+        "Coulomb’s law fails always",
+        "nuclei are too light"
+      ],
+      "answer": 1,
+      "explain": "Accelerating charges radiate classically.",
+      "reason": "A key failure of the classical planetary atom is:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Disadvantages of the Planetary Model requires.",
+      "solution": "The required statement is: orbiting charges should radiate and spiral in. Accelerating charges radiate classically."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Classical electrodynamics predicts atoms are ____ (unstable).",
+      "answer": "unstable",
+      "accept": [
+        "unstable",
+        "radiating",
+        "collapsing"
+      ],
+      "explain": "Radiation damping collapses orbits.",
+      "reason": "Classical electrodynamics predicts atoms are ____ (unstable). The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is unstable. Radiation damping collapses orbits."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If a classical orbit radiates and radius shrinks by 10%, remaining radius is what fraction of original?",
+      "answer": 0.9,
+      "tolerance": 0.01,
+      "unit": "",
+      "explain": "90% = 0.9.",
+      "reason": "If a classical orbit radiates and radius shrinks by 10%, remaining radius is what fraction of original. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. 90% = 0.9."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. A key failure of the classical planetary atom is. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: nuclei are too light",
+        "The law requires: Accelerating charges radiate classically.",
+        "The law requires: electrons have no mass",
+        "The law requires: Coulomb’s law fails always"
+      ],
+      "answer": 1,
+      "explain": "Accelerating charges radiate classically.",
+      "reason": "Harder follow-up. A key failure of the classical planetary atom is. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Disadvantages of the Planetary Model requires.",
+      "solution": "The law requires: Accelerating charges radiate classically."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Disadvantages of the Planetary Model?",
+      "choices": [
+        "Full absorption → photopeak.",
+        "Rutherford's nuclear model places electrons in classical orbits, but electrodynamics predicts radiative collapse, continuous emission spectra, and no preferred orbit size — all…",
+        "Each time a shell fills, the next electron opens a new shell and the outer pattern starts over — the periods of the table.",
+        "Different radiations and materials have very different $\\mu$: $\\alpha/\\beta$ stop easily; $\\gamma$ needs dense high-Z; neutrons favor hydrogenous / borated materials."
+      ],
+      "answer": 1,
+      "explain": "Rutherford's nuclear model places electrons in classical orbits, but electrodynamics predicts radiative collapse, continuous emission spectra, and no preferred orbit size — all wrong for real atoms.",
+      "reason": "The principle of Disadvantages of the Planetary Model is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Rutherford's nuclear model places electrons in classical orbits, but electrodynamics predicts radiative collapse, continuous emission spectra, and no preferred orbit size — all…."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Disadvantages of the Planetary Model?",
+      "choices": [
+        "$r_n = n^{2} a_{0} \\cdot E_n = -13.6/n^{2}$ eV $\\cdot 1/\\lambda = R_H(1/n_{1}^{2} - 1/n_{2}^{2})$",
+        "i ( )/( t)=- $^22m ^2 x^2+V(x)$",
+        "accelerating charge radiates → spiral $\\cdot$ any r allowed → continuous spectrum",
+        "$I_CL V^3/2 (space-charge$ limited)"
+      ],
+      "answer": 2,
+      "explain": "accelerating charge radiates → spiral · any r allowed → continuous spectrum",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Disadvantages of the Planetary Model uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: accelerating charge radiates → spiral $\\cdot$ any r allowed → continuous spectrum."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Disadvantages of the Planetary Model?",
+      "choices": [
+        "Try Carbon-14 with $N_{0} = 10,000.$",
+        "Reset to see a new noisy path.",
+        "Pulse-height peak near Q; continuum = wall effect.",
+        "Step through radiation, spectrum, and stability animations."
+      ],
+      "answer": 3,
+      "explain": "Step through radiation, spectrum, and stability animations.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Step through radiation, spectrum, and stability animations."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Disadvantages of the Planetary Model actually require?",
+      "choices": [
+        "t = $(1e6)(10e-9)\\cdot ln(600/300) = (1e-2)\\cdot ln(2) \\approx 0.01\\cdot0.693 = 0.00693$ s = 6.93 ms. (Note: $R\\cdot C = 1e-2$ s, so t $\\approx 6.93$ ms.)",
+        "orbiting charges should radiate and spiral in",
+        "A spark is a transient breakdown, not self-sustained, while glow and arc discharges are steady, self-sustained conduction",
+        "Viscoelastic resistance keeps the jet intact; the whipping instability stretches and thins it into a long nanofiber rather than letting it fragment into droplets."
+      ],
+      "answer": 1,
+      "explain": "orbiting charges should radiate and spiral in",
+      "reason": "Which statement does Disadvantages of the Planetary Model actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Disadvantages of the Planetary Model requires.",
+      "solution": "The required statement is: orbiting charges should radiate and spiral in."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Disadvantages of the Planetary Model?",
+      "choices": [
+        "Duane-Hunt cutoff $\\lambda_min =$ hc/V — let an AI discover hc from tube data.",
+        "Rectangular barrier — $\\psi(x)$ and transmission T(E).",
+        "Matched |$\\psi(x)$|$^{2}$ and |$\\phi(p)$|$^{2}$ — narrow one, the other widens.",
+        "Three classical failures: radiative collapse, continuous spectra, no stable radius."
+      ],
+      "answer": 3,
+      "explain": "Three classical failures: radiative collapse, continuous spectra, no stable radius.",
+      "reason": "Which description matches Disadvantages of the Planetary Model? The other choices contradict this law or belong to a different experiment. Only one statement is the one Disadvantages of the Planetary Model requires.",
+      "solution": "The required statement is: Three classical failures: radiative collapse, continuous spectra, no stable radius."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "How does Disadvantages of the Planetary Model use the measured law?",
+      "choices": [
+        "Given noisy $E_n$ measurements the AI scores candidate widths by how well they reproduce every level.",
+        "The AI scores a candidate $\\hbar$ by how well it predicts every measured $\\Delta E$ from $\\tau$.",
+        "We give the AI the measured count-vs-angle data (with noise).",
+        "Classical radiation drains orbital energy at some rate."
+      ],
+      "answer": 3,
+      "explain": "Classical radiation drains orbital energy at some rate.",
+      "reason": "How does Disadvantages of the Planetary Model use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Disadvantages of the Planetary Model requires.",
+      "solution": "The required statement is: Classical radiation drains orbital energy at some rate."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which detail is true in Disadvantages of the Planetary Model?",
+      "choices": [
+        "Cold cathode emits electrons when struck — start of the discharge.",
+        "Bends each ion into a circular arc. Radius r $\\propto \\sqrt{m}$ — heavier ions swing wider.",
+        "Internal field separates photogenerated $e^{-}$ and $h^{+}$ — no battery needed.",
+        "Classical model fails: radiating electrons should spiral inward."
+      ],
+      "answer": 3,
+      "explain": "Classical model fails: radiating electrons should spiral inward.",
+      "reason": "Which detail is true in Disadvantages of the Planetary Model? The other choices contradict this law or belong to a different experiment. Only one statement is the one Disadvantages of the Planetary Model requires.",
+      "solution": "The required statement is: Classical model fails: radiating electrons should spiral inward."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Disadvantages of the Planetary Model?",
+      "choices": [
+        "Because you only need to detect zero current (a null), the method is insensitive to battery voltage drift or galvanometer calibration — only the ratio of the known resistors…",
+        "A glow discharge relies on a cold cathode and a large cathode-fall voltage to liberate electrons; an arc's cathode spot is hot enough for thermionic emission, so it sustains high…",
+        "The law requires: Exponential law with linear attenuation coefficient $\\mu$.",
+        "Accelerating charges radiate classically."
+      ],
+      "answer": 3,
+      "explain": "Accelerating charges radiate classically.",
+      "reason": "Which full statement fits Disadvantages of the Planetary Model? The other choices contradict this law or belong to a different experiment. Only one statement is the one Disadvantages of the Planetary Model requires.",
+      "solution": "The required statement is: Accelerating charges radiate classically."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "How does Disadvantages of the Planetary Model use the measured law?",
+      "choices": [
+        "For each measurement the AI predicts $\\Delta y$ from a candidate d.",
+        "The AI knows the ideal fingerprint of each candidate element.",
+        "The AI receives noisy (N, gain) measurements.",
+        "The AI fits E(t) $\\approx 100 - rate\\cdot t$ to noisy samples and grid-searches the decay rate."
+      ],
+      "answer": 3,
+      "explain": "The AI fits E(t) ≈ 100 − rate·t to noisy samples and grid-searches the decay rate.",
+      "reason": "How does Disadvantages of the Planetary Model use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Disadvantages of the Planetary Model requires.",
+      "solution": "The required statement is: The AI fits E(t) $\\approx 100 - rate\\cdot t$ to noisy samples and grid-searches the decay rate."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Disadvantages of the Planetary Model?",
+      "choices": [
+        "Q = $(m_reactants - m_products)c^{2}$.",
+        "Radiation damping collapses orbits.",
+        "$\\mu =$ linear attenuation coefficient.",
+        "The Ayrton-style relation V = a + b/I + (c + d/I)L has terms that fall with increasing I, giving the arc's characteristic falling V-I curve."
+      ],
+      "answer": 1,
+      "explain": "Radiation damping collapses orbits.",
+      "reason": "Which of these is the law used in Disadvantages of the Planetary Model? The other choices contradict this law or belong to a different experiment. Only one statement is the one Disadvantages of the Planetary Model requires.",
+      "solution": "The required statement is: Radiation damping collapses orbits."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,213 @@
+{
+  "moduleId": "rayleigh_jeans",
+  "title": "Rayleigh–Jeans — UV Catastrophe — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "The Rayleigh-Jeans formula fails at short wavelengths — the:",
+      "choices": [
+        "infrared catastrophe",
+        "photoelectric effect",
+        "Compton shift",
+        "ultraviolet catastrophe"
+      ],
+      "answer": 3,
+      "explain": "Classical RJ ∝ T/λ⁴ diverges as λ→0.",
+      "reason": "The Rayleigh-Jeans formula fails at short wavelengths — the:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Rayleigh–Jeans — UV Catastrophe requires.",
+      "solution": "The required statement is: ultraviolet catastrophe. Classical RJ $\\propto T/\\lambda^{4}$ diverges as $\\lambda$→0."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Rayleigh-Jeans spectral density is proportional to T / $\\lambda$____.",
+      "answer": "4",
+      "accept": [
+        "4",
+        "^4"
+      ],
+      "explain": "u(λ) ∝ T/λ⁴.",
+      "reason": "Rayleigh-Jeans spectral density is proportional to T / $\\lambda$____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is 4. $u(\\lambda) \\propto T/\\lambda^{4}$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If $\\lambda$ is halved (RJ regime), intensity prediction scales by what factor?",
+      "answer": 16,
+      "tolerance": 0.01,
+      "unit": "×",
+      "explain": "1/(1/2)⁴ = 16.",
+      "reason": "If $\\lambda$ is halved (RJ regime), intensity prediction scales by what factor. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $1/(1/2)^{4} = 16.$"
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. The Rayleigh-Jeans formula fails at short wavelengths — the. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: photoelectric effect",
+        "The law requires: infrared catastrophe",
+        "The law requires: Compton shift",
+        "The law requires: Classical RJ $\\propto T/\\lambda^{4}$ diverges as $\\lambda$→0."
+      ],
+      "answer": 3,
+      "explain": "Classical RJ ∝ T/λ⁴ diverges as λ→0.",
+      "reason": "Harder follow-up. The Rayleigh-Jeans formula fails at short wavelengths — the. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Rayleigh–Jeans — UV Catastrophe requires.",
+      "solution": "The law requires: Classical RJ $\\propto T/\\lambda^{4}$ diverges as $\\lambda$→0. Classical RJ $\\propto T/\\lambda^{4}$ diverges as $\\lambda$→0."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Rayleigh-Jeans — UV Catastrophe?",
+      "choices": [
+        "After many detections the histogram converges to |$\\psi_n(x)$|$^{2}$.",
+        "Classical equipartition gives u = $8\\pi kT/\\lambda^{4}$, matching experiment only at long wavelengths.",
+        "Neutrons are neutral and leave little direct ionization.",
+        "A $\\gamma$ ray deposits energy in NaI(Tl)."
+      ],
+      "answer": 1,
+      "explain": "Classical equipartition gives u = 8πkT/λ⁴, matching experiment only at long wavelengths.",
+      "reason": "The principle of Rayleigh–Jeans — UV Catastrophe is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Classical equipartition gives u = $8\\pi kT/\\lambda^{4}$, matching experiment only at long wavelengths. Classical equipartition gives u = $8\\pi kT/\\lambda^{4}$, matching experiment only at long wavelengths."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Rayleigh-Jeans — UV Catastrophe?",
+      "choices": [
+        "PMT: green photon → 1 electron → $\\delta$ at each dynode → huge pulse at anode.",
+        "2D overlay: curves agree at long $\\lambda$; classical shoots up in the UV while Planck rolls over.",
+        "Raise pump flow to keep the core cool.",
+        "2D: absorption vs B with peak markers."
+      ],
+      "answer": 1,
+      "explain": "2D overlay: curves agree at long λ; classical shoots up in the UV while Planck rolls over.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: 2D overlay: curves agree at long $\\lambda$; classical shoots up in the UV while Planck rolls over."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Rayleigh-Jeans — UV Catastrophe, what does “Temperature” change?",
+      "choices": [
+        "0% = rods pulled out → strongest fission. 100% = rods fully in → reactor almost off. Move slowly.",
+        "Quick presets. Each nucleus is simulated with a random chance to decay each step.",
+        "Cavity temperature for both curves.",
+        "Larger d → denser fringes (lookang-style control)."
+      ],
+      "answer": 2,
+      "explain": "Cavity temperature for both curves.",
+      "reason": "In Rayleigh-Jeans — UV Catastrophe, what does “Temperature” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Rayleigh–Jeans — UV Catastrophe requires.",
+      "solution": "The required statement is: Cavity temperature for both curves."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Rayleigh-Jeans — UV Catastrophe actually require?",
+      "choices": [
+        "A spark is a brief, transient breakdown event that self-extinguishes once the capacitor/charge source discharges; glow and arc discharges are continuously sustained by the circuit.",
+        "Ions seed droplet formation.",
+        "Non-symplectic ⇒ energy drift.",
+        "Classical RJ $\\propto T/\\lambda^{4}$ diverges as $\\lambda$→0."
+      ],
+      "answer": 3,
+      "explain": "Classical RJ ∝ T/λ⁴ diverges as λ→0.",
+      "reason": "Which statement does Rayleigh-Jeans — UV Catastrophe actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Rayleigh–Jeans — UV Catastrophe requires.",
+      "solution": "The required statement is: Classical RJ $\\propto T/\\lambda^{4}$ diverges as $\\lambda$→0. Classical RJ $\\propto T/\\lambda^{4}$ diverges as $\\lambda$→0."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Rayleigh-Jeans — UV Catastrophe?",
+      "choices": [
+        "The square root of that frequency is a straight line in atomic number.",
+        "Ions are separated by mass in a magnetic field.",
+        "Deflect an electron beam with electric and magnetic fields, and let an AI measure the electron's charge-to-mass ratio e/m.",
+        "Classical u $\\propto 1/\\lambda^{4}$ diverges in the UV."
+      ],
+      "answer": 3,
+      "explain": "Classical u ∝ 1/λ⁴ diverges in the UV.",
+      "reason": "Which description matches Rayleigh-Jeans — UV Catastrophe? The other choices contradict this law or belong to a different experiment. Only one statement is the one Rayleigh–Jeans — UV Catastrophe requires.",
+      "solution": "The required statement is: Classical u $\\propto 1/\\lambda^{4}$ diverges in the UV. Classical u $\\propto 1/\\lambda^{4}$ diverges in the UV."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "How does Rayleigh-Jeans — UV Catastrophe use the measured law?",
+      "choices": [
+        "Energy-time uncertainty links lifetime and linewidth: $\\Delta E \\approx \\hbar/2\\tau$.",
+        "Only the Planck curve matches the measured short-wavelength roll-off.",
+        "The I-V curve has dips whenever V is a multiple of the unknown $E_{0}$.",
+        "The AI receives noisy peak-angle measurements at different voltages."
+      ],
+      "answer": 1,
+      "explain": "Only the Planck curve matches the measured short-wavelength roll-off.",
+      "reason": "How does Rayleigh-Jeans — UV Catastrophe use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Rayleigh–Jeans — UV Catastrophe requires.",
+      "solution": "The required statement is: Only the Planck curve matches the measured short-wavelength roll-off."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which detail is true in Rayleigh-Jeans — UV Catastrophe?",
+      "choices": [
+        "Electron ejected when a photon delivers enough energy to overcome the work function.",
+        "An ideal radiator. Its colour and spectrum depend only on temperature.",
+        "Classical equipartition predicts u grows as $lambda^-4$ — UV catastrophe.",
+        "Single-qubit pure states live on a sphere. Gates rotate the arrow; noise shortens it."
+      ],
+      "answer": 2,
+      "explain": "Classical equipartition predicts u grows as lambda^-4 — UV catastrophe.",
+      "reason": "Which detail is true in Rayleigh-Jeans — UV Catastrophe? The other choices contradict this law or belong to a different experiment. Only one statement is the one Rayleigh–Jeans — UV Catastrophe requires.",
+      "solution": "The required statement is: Classical equipartition predicts u grows as $lambda^-4$ — UV catastrophe."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Rayleigh-Jeans — UV Catastrophe make?",
+      "choices": [
+        "Grey background is the potential V(x).",
+        "U-238 decays through a long chain of $\\alpha$ and $\\beta$ steps.",
+        "As $\\lambda$→0 it predicts infinite energy — the ultraviolet catastrophe.",
+        "Discretise $-\\hbar^{2}/2m d^{2}/dx^{2}$ on a grid inside V=0 well."
+      ],
+      "answer": 2,
+      "explain": "As λ→0 it predicts infinite energy — the ultraviolet catastrophe.",
+      "reason": "The principle of Rayleigh–Jeans — UV Catastrophe is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: As $\\lambda$→0 it predicts infinite energy — the ultraviolet catastrophe."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which full statement fits Rayleigh-Jeans — UV Catastrophe?",
+      "choices": [
+        "It decreases — charging takes longer, so sparks occur less often",
+        "The law requires: Classical RJ $\\propto T/\\lambda^{4}$ diverges as $\\lambda$→0.",
+        "Charge → expose → develop → transfer → fuse",
+        "Charged products that strike the wall deposit less than Q → continuum below the peak."
+      ],
+      "answer": 1,
+      "explain": "The law requires: Classical RJ ∝ T/λ⁴ diverges as λ→0.",
+      "reason": "Which full statement fits Rayleigh-Jeans — UV Catastrophe? The other choices contradict this law or belong to a different experiment. Only one statement is the one Rayleigh–Jeans — UV Catastrophe requires.",
+      "solution": "The law requires: Classical RJ $\\propto T/\\lambda^{4}$ diverges as $\\lambda$→0. The law requires: Classical RJ $\\propto T/\\lambda^{4}$ diverges as $\\lambda$→0."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which picture fits Rayleigh-Jeans — UV Catastrophe?",
+      "choices": [
+        "Photomultiplier tubes amplify single photons through dynode cascades; solar cells convert light directly to electricity.",
+        "Electrophoresis, electroosmosis, and dielectrophoresis in microfluidics — particle drift, plug flow, and field-gradient forces on lab-on-a-chip scales.",
+        "Look closer and it is two lines, a fraction of a nanometre apart.",
+        "Compare with the measured Planck curve."
+      ],
+      "answer": 3,
+      "explain": "Compare with the measured Planck curve.",
+      "reason": "Which picture fits Rayleigh-Jeans — UV Catastrophe? The other choices contradict this law or belong to a different experiment. Only one statement is the one Rayleigh–Jeans — UV Catastrophe requires.",
+      "solution": "The required statement is: Compare with the measured Planck curve."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,219 @@
+{
+  "moduleId": "zeeman",
+  "title": "Zeeman Effect — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "With the magnet on, one spectral colour becomes",
+      "choices": [
+        "dark",
+        "a rainbow",
+        "two colours only",
+        "three colours"
+      ],
+      "answer": 3,
+      "explain": "The normal Zeeman effect is a triplet: shorter, original, and longer.",
+      "reason": "With the magnet on, one spectral colour becomes. The other choices contradict this law or belong to a different experiment. Only one statement is the one Zeeman Effect requires.",
+      "solution": "The required statement is: three colours. The normal Zeeman effect is a triplet: shorter, original, and longer."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "The middle colour",
+      "choices": [
+        "moves only to the red",
+        "stays at the original wavelength",
+        "is the smear",
+        "disappears"
+      ],
+      "answer": 1,
+      "explain": "The jump that does not change m stays put. The outer lines move apart as the field grows.",
+      "reason": "The middle colour. The other choices contradict this law or belong to a different experiment. Only one statement is the one Zeeman Effect requires.",
+      "solution": "The required statement is: stays at the original wavelength. The jump that does not change m stays put. The outer lines move apart as the field grows."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "The top card on the board is",
+      "choices": [
+        "the sodium doublet",
+        "an X-ray",
+        "the same line with the magnet off",
+        "a different element"
+      ],
+      "answer": 2,
+      "explain": "Magnet off is one line. Magnet on is three. Compare the two cards.",
+      "reason": "The top card on the board is. The other choices contradict this law or belong to a different experiment. Only one statement is the one Zeeman Effect requires.",
+      "solution": "The required statement is: the same line with the magnet off. Magnet off is one line. Magnet on is three. Compare the two cards."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. With the magnet on, one spectral colour becomes. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: dark",
+        "The law requires: The normal Zeeman effect is a triplet: shorter, original, and longer.",
+        "The law requires: a rainbow",
+        "The law requires: two colours only"
+      ],
+      "answer": 1,
+      "explain": "The normal Zeeman effect is a triplet: shorter, original, and longer.",
+      "reason": "Harder follow-up. With the magnet on, one spectral colour becomes. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Zeeman Effect requires.",
+      "solution": "The law requires: The normal Zeeman effect is a triplet: shorter, original, and longer."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Zeeman Effect — A Line in a Magnetic Field?",
+      "choices": [
+        "A droplet cannot carry more charge than the Rayleigh limit without fissioning.",
+        "With the magnet off, the atom emits one colour.",
+        "Hard X-rays behave as discrete photons.",
+        "Unpaired electrons resonate when microwave energy $h\\nu$ matches the Zeeman splitting $g\\mu_BB$."
+      ],
+      "answer": 1,
+      "explain": "With the magnet off, the atom emits one colour.",
+      "reason": "The principle of Zeeman Effect is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: With the magnet off, the atom emits one colour."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Zeeman Effect — A Line in a Magnetic Field?",
+      "choices": [
+        "2D and 3D both show source → slits → wavefronts → screen fringes + I(y).",
+        "The bottom card follows the field slider.",
+        "Both screens are on the board at once.",
+        "Top: target (dashed) vs partial sum."
+      ],
+      "answer": 1,
+      "explain": "The bottom card follows the field slider.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: The bottom card follows the field slider."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Zeeman Effect — A Line in a Magnetic Field, what does “Field B” change?",
+      "choices": [
+        "Visual carrier wavelength (legacy).",
+        "Higher D spreads heat faster (watch stability).",
+        "How fast phasors rotate $(\\omega \\propto n^{2})$.",
+        "About 1 tesla is a strong laboratory magnet. The drawing stretches the split so the three colours separate."
+      ],
+      "answer": 3,
+      "explain": "About 1 tesla is a strong laboratory magnet. The drawing stretches the split so the three colours separate.",
+      "reason": "In Zeeman Effect — A Line in a Magnetic Field, what does “Field B” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Zeeman Effect requires.",
+      "solution": "The required statement is: About 1 tesla is a strong laboratory magnet. The drawing stretches the split so the three colours separate."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Zeeman Effect — A Line in a Magnetic Field actually require?",
+      "choices": [
+        "The law requires: Path difference 2d $sin\\theta = n\\lambda$.",
+        "The normal Zeeman effect is a triplet: shorter, original, and longer.",
+        "The law requires: $\\lambda =$ h/p = h/(mv) non-relativistically.",
+        "The law requires: v is eigenvector, $\\lambda$ is eigenvalue."
+      ],
+      "answer": 1,
+      "explain": "The normal Zeeman effect is a triplet: shorter, original, and longer.",
+      "reason": "Which statement does Zeeman Effect — A Line in a Magnetic Field actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Zeeman Effect requires.",
+      "solution": "The required statement is: The normal Zeeman effect is a triplet: shorter, original, and longer."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Zeeman Effect — A Line in a Magnetic Field?",
+      "choices": [
+        "Intensity raises the rate, not $KE_max$.",
+        "PhET-style 2D + 3D dual lab: plum pudding vs nuclear atom, $\\alpha$ trajectories, $\\theta$ histogram; 3D beam with click tips; AI deduces Z from $N(\\theta)$.",
+        "A single spectral line splits into three when the atom sits in a magnetic field.",
+        "Electrorefining cell: $Cu^{2+}$ deposits at the cathode, copper anode dissolves — Faraday's laws relate mass deposited to current and time."
+      ],
+      "answer": 2,
+      "explain": "A single spectral line splits into three when the atom sits in a magnetic field.",
+      "reason": "Which description matches Zeeman Effect — A Line in a Magnetic Field? The other choices contradict this law or belong to a different experiment. Only one statement is the one Zeeman Effect requires.",
+      "solution": "The required statement is: A single spectral line splits into three when the atom sits in a magnetic field."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Zeeman Effect — A Line in a Magnetic Field make?",
+      "choices": [
+        "As $\\lambda$→0 it predicts infinite energy — the ultraviolet catastrophe.",
+        "Classical equipartition gives u = $8\\pi kT/\\lambda^{4}$, matching experiment only at long wavelengths.",
+        "Turn a magnetic field on and that colour becomes three: one unchanged, and one on each side.",
+        "Raising the plate voltage increases the upward electric force; when it exactly balances gravity the drop floats."
+      ],
+      "answer": 2,
+      "explain": "Turn a magnetic field on and that colour becomes three: one unchanged, and one on each side.",
+      "reason": "The principle of Zeeman Effect is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Turn a magnetic field on and that colour becomes three: one unchanged, and one on each side."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Zeeman Effect — A Line in a Magnetic Field?",
+      "choices": [
+        "2D: toggle $\\psi$ ↔ |$\\psi$|$^{2}$ and watch amber bars fill the cyan curve.",
+        "The picture exaggerates a shift that is a tiny fraction of a nanometre.",
+        "Deposit thickens on the cathode; anode thins slightly.",
+        "Step through radiation, spectrum, and stability animations."
+      ],
+      "answer": 1,
+      "explain": "The picture exaggerates a shift that is a tiny fraction of a nanometre.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: The picture exaggerates a shift that is a tiny fraction of a nanometre."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Zeeman Effect — A Line in a Magnetic Field?",
+      "choices": [
+        "A copper anode oxidizes and dissolves at the same rate copper deposits on the cathode, transferring copper from anode to cathode without depleting the solution — the basis of…",
+        "stays at the original wavelength",
+        "t = $(1e6)(10e-9)\\cdot ln(600/300) = (1e-2)\\cdot ln(2) \\approx 0.01\\cdot0.693 = 0.00693$ s = 6.93 ms. (Note: $R\\cdot C = 1e-2$ s, so t $\\approx 6.93$ ms.)",
+        "The law requires: Amplitudes are normalized complex numbers."
+      ],
+      "answer": 1,
+      "explain": "stays at the original wavelength",
+      "reason": "Which full statement fits Zeeman Effect — A Line in a Magnetic Field? The other choices contradict this law or belong to a different experiment. Only one statement is the one Zeeman Effect requires.",
+      "solution": "The required statement is: stays at the original wavelength."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which picture fits Zeeman Effect — A Line in a Magnetic Field?",
+      "choices": [
+        "AI recovers T2 from decay envelope.",
+        "Turn the field up and watch the side lines walk apart.",
+        "Charged oil drops float between capacitor plates.",
+        "Sharp grounded rod: field concentration + preferred strike attachment + safe path to ground; rolling-sphere protection radius."
+      ],
+      "answer": 1,
+      "explain": "Turn the field up and watch the side lines walk apart.",
+      "reason": "Which picture fits Zeeman Effect — A Line in a Magnetic Field? The other choices contradict this law or belong to a different experiment. Only one statement is the one Zeeman Effect requires.",
+      "solution": "The required statement is: Turn the field up and watch the side lines walk apart."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Zeeman Effect — A Line in a Magnetic Field require?",
+      "choices": [
+        "Different finite-difference schemes trade accuracy vs stability.",
+        "Just inside the surface, B decays as B(x) = $B_{0}$ e^$-x/\\lambda_L$ over the London depth $\\lambda_L$.",
+        "A Wheatstone bridge is two voltage dividers sharing one battery.",
+        "The side colours move farther apart as the field gets stronger."
+      ],
+      "answer": 3,
+      "explain": "The side colours move farther apart as the field gets stronger.",
+      "reason": "The principle of Zeeman Effect is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The side colours move farther apart as the field gets stronger."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

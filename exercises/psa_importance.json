@@ -1,0 +1,82 @@
+{
+  "moduleId": "psa_importance",
+  "title": "Importance measures — Exercises",
+  "choiceOrder": "shuffled-v1",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Which failures matter: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "Fussell-Vesely is the share of risk involving the event. RAW is the rise if the event is certain. RRW is the drop if the event is removed.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "Fussell-Vesely is the share of risk involving the event. RAW is the rise if the event is certain. RRW is the drop if the event is removed.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Fussell-Vesely is the share of risk involving the event. RAW is the rise if the event is certain. RRW is the drop if the event is removed."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "Which failures matter: which statement belongs to this experiment?",
+      "choices": [
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function.",
+        "Fussell-Vesely is the share of risk involving the event. RAW is the rise if the event is certain. RRW is the drop if the event is removed.",
+        "The plant is safe whenever the reactor is shut down."
+      ],
+      "answer": 2,
+      "explain": "Fussell-Vesely is the share of risk involving the event. RAW is the rise if the event is certain. RRW is the drop if the event is removed.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Fussell-Vesely is the share of risk involving the event. RAW is the rise if the event is certain. RRW is the drop if the event is removed."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "Which failures matter: which statement belongs to this experiment?",
+      "choices": [
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters.",
+        "The plant is safe whenever the reactor is shut down.",
+        "Fussell-Vesely is the share of risk involving the event. RAW is the rise if the event is certain. RRW is the drop if the event is removed."
+      ],
+      "answer": 3,
+      "explain": "Fussell-Vesely is the share of risk involving the event. RAW is the rise if the event is certain. RRW is the drop if the event is removed.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Fussell-Vesely is the share of risk involving the event. RAW is the rise if the event is certain. RRW is the drop if the event is removed."
+    },
+    {
+      "id": "q4",
+      "type": "selection",
+      "prompt": "Which failures matter: which statement belongs to this experiment?",
+      "choices": [
+        "Fussell-Vesely is the share of risk involving the event. RAW is the rise if the event is certain. RRW is the drop if the event is removed.",
+        "The plant is safe whenever the reactor is shut down.",
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function."
+      ],
+      "answer": 0,
+      "explain": "Fussell-Vesely is the share of risk involving the event. RAW is the rise if the event is certain. RRW is the drop if the event is removed.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Fussell-Vesely is the share of risk involving the event. RAW is the rise if the event is certain. RRW is the drop if the event is removed."
+    },
+    {
+      "id": "q5",
+      "type": "selection",
+      "prompt": "Which failures matter: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "Fussell-Vesely is the share of risk involving the event. RAW is the rise if the event is certain. RRW is the drop if the event is removed.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "Fussell-Vesely is the share of risk involving the event. RAW is the rise if the event is certain. RRW is the drop if the event is removed.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Fussell-Vesely is the share of risk involving the event. RAW is the rise if the event is certain. RRW is the drop if the event is removed."
+    }
+  ]
+}

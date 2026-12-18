@@ -1,0 +1,213 @@
+{
+  "moduleId": "wave_theory",
+  "title": "Wave Theory vs Photoelectric Effect — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Classical wave theory of light wrongly predicts photoelectric KE depends on:",
+      "choices": [
+        "only Planck’s h",
+        "only frequency",
+        "nuclear charge",
+        "intensity (not frequency)"
+      ],
+      "answer": 3,
+      "explain": "Waves dump continuous energy; quantum needs hf.",
+      "reason": "Classical wave theory of light wrongly predicts photoelectric KE depends on:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave Theory vs Photoelectric Effect requires.",
+      "solution": "The required statement is: intensity (not frequency). Waves dump continuous energy; quantum needs hf."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "In wave theory, brighter light means larger wave ____.",
+      "answer": "amplitude",
+      "accept": [
+        "amplitude",
+        "A"
+      ],
+      "explain": "Intensity ∝ amplitude².",
+      "reason": "In wave theory, brighter light means larger wave ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is amplitude. Intensity $\\propto amplitude^{2}$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If intensity doubles and area is fixed, power through that area becomes what factor?",
+      "answer": 2,
+      "tolerance": 0.01,
+      "unit": "×",
+      "explain": "P ∝ I.",
+      "reason": "If intensity doubles and area is fixed, power through that area becomes what factor. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. P $\\propto$ I. The value is 2 $\\times$."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Classical wave theory of light wrongly predicts photoelectric KE depends on. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: only Planck’s h",
+        "The law requires: nuclear charge",
+        "The law requires: only frequency",
+        "The law requires: Waves dump continuous energy; quantum needs hf."
+      ],
+      "answer": 3,
+      "explain": "Waves dump continuous energy; quantum needs hf.",
+      "reason": "Harder follow-up. Classical wave theory of light wrongly predicts photoelectric KE depends on. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave Theory vs Photoelectric Effect requires.",
+      "solution": "The law requires: Waves dump continuous energy; quantum needs hf."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Wave Theory vs Photoelectric Effect?",
+      "choices": [
+        "Finite light/statistics broaden peaks (FWHM).",
+        "Silicon charged-particle detectors measure $\\alpha$ energies with excellent resolution in vacuum.",
+        "The Fourier transform maps time ↔ frequency.",
+        "Classical wave theory says electron energy should grow with light intensity, any frequency should work if bright enough, and dim light needs time to accumulate energy."
+      ],
+      "answer": 3,
+      "explain": "Classical wave theory says electron energy should grow with light intensity, any frequency should work if bright enough, and dim light needs time to accumulate energy.",
+      "reason": "The principle of Wave Theory vs Photoelectric Effect is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Classical wave theory says electron energy should grow with light intensity, any frequency should work if bright enough, and dim light needs time to accumulate energy."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Wave Theory vs Photoelectric Effect?",
+      "choices": [
+        "$\\lambda = h/\\sqrt{2meV} \\cdot n\\lambda =$ D sin $\\theta$",
+        "Classical: KE $\\propto$ I $\\cdot$ Quantum: $KE_max = h\\nu -$ W",
+        "B/A(A) peak $\\approx 8.8$ MeV at Fe $\\cdot \\Delta E$ from moving up the curve",
+        "$q_R = 8 _0 R^3 (Rayleigh$ limit)"
+      ],
+      "answer": 1,
+      "explain": "Classical: KE ∝ I · Quantum: KE_max = hν − W",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Wave Theory vs Photoelectric Effect uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: Classical: KE $\\propto$ I $\\cdot$ Quantum: $KE_max = h\\nu -$ W."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Wave Theory vs Photoelectric Effect?",
+      "choices": [
+        "Pull rods OUT to raise power; push IN to shut down.",
+        "Raise intensity — classical bar grows, quantum bar unchanged.",
+        "Larger scattering angle → bigger $\\Delta\\lambda$.",
+        "Pink uptake fades as tracer decays."
+      ],
+      "answer": 1,
+      "explain": "Raise intensity — classical bar grows, quantum bar unchanged.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Raise intensity — classical bar grows, quantum bar unchanged."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Wave Theory vs Photoelectric Effect, what does “Light frequency $\\nu$” change?",
+      "choices": [
+        "Distance between the two slits.",
+        "Photon energy E = $h\\nu$. Below threshold → no electrons.",
+        "Corona wire charges the drum's surface to this magnitude before exposure.",
+        "Rollers must sit roughly in 180-220 °C to permanently bond toner to paper."
+      ],
+      "answer": 1,
+      "explain": "Photon energy E = hν. Below threshold → no electrons.",
+      "reason": "In Wave Theory vs Photoelectric Effect, what does “Light frequency $\\nu$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave Theory vs Photoelectric Effect requires.",
+      "solution": "The required statement is: Photon energy E = $h\\nu$. Below threshold → no electrons."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Wave Theory vs Photoelectric Effect actually require?",
+      "choices": [
+        "Cooling $(LN_{2}$ or cryocooler) keeps leakage noise low so peaks stay sharp.",
+        "Waves dump continuous energy; quantum needs hf.",
+        "The normal Zeeman effect is a triplet: shorter, original, and longer.",
+        "Uniform state becomes unstable to spatial modes."
+      ],
+      "answer": 1,
+      "explain": "Waves dump continuous energy; quantum needs hf.",
+      "reason": "Which statement does Wave Theory vs Photoelectric Effect actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave Theory vs Photoelectric Effect requires.",
+      "solution": "The required statement is: Waves dump continuous energy; quantum needs hf."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Wave Theory vs Photoelectric Effect?",
+      "choices": [
+        "Current dips at $E_{0}, 2E_{0}, 3E_{0}$ prove atomic energy levels are quantized — let an AI discover $E_{0}$.",
+        "AI measures h from $V_s$ vs f.",
+        "Classical wave predictions for the photoelectric effect are wrong on all three counts — compare them side by side with experiment and let an AI discover h.",
+        "Scintillation MCA spectrum: photopeak, Compton continuum & edge, backscatter, and energy resolution (FWHM)."
+      ],
+      "answer": 2,
+      "explain": "Classical wave predictions for the photoelectric effect are wrong on all three counts — compare them side by side with experiment and let an AI discover h.",
+      "reason": "Which description matches Wave Theory vs Photoelectric Effect? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave Theory vs Photoelectric Effect requires.",
+      "solution": "The required statement is: Classical wave predictions for the photoelectric effect are wrong on all three counts — compare them side by side with experiment and let an AI discover h."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Wave Theory vs Photoelectric Effect use the measured law?",
+      "choices": [
+        "Energy-time uncertainty links lifetime and linewidth: $\\Delta E \\approx \\hbar/2\\tau$.",
+        "The AI receives noisy product measurements at different widths.",
+        "On the experimental side, $KE_max = h\\nu -$ W is a straight line in frequency.",
+        "The AI fits E(t) $\\approx 100 - rate\\cdot t$ to noisy samples and grid-searches the decay rate."
+      ],
+      "answer": 2,
+      "explain": "On the experimental side, KE_max = hν − W is a straight line in frequency.",
+      "reason": "How does Wave Theory vs Photoelectric Effect use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave Theory vs Photoelectric Effect requires.",
+      "solution": "The required statement is: On the experimental side, $KE_max = h\\nu -$ W is a straight line in frequency."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Wave Theory vs Photoelectric Effect?",
+      "choices": [
+        "Thick white condensation trail. Straight = empty atom; kink = nuclear scatter.",
+        "Wave theory: continuous energy delivery — no threshold frequency.",
+        "Top capacitor plate. Positive charge pulls electrons on the drops upward when voltage is high enough.",
+        "Net nuclear magnetisation — precesses and relaxes."
+      ],
+      "answer": 1,
+      "explain": "Wave theory: continuous energy delivery — no threshold frequency.",
+      "reason": "Which detail is true in Wave Theory vs Photoelectric Effect? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave Theory vs Photoelectric Effect requires.",
+      "solution": "The required statement is: Wave theory: continuous energy delivery — no threshold frequency."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Wave Theory vs Photoelectric Effect make?",
+      "choices": [
+        "Equations are true LaTeX (KaTeX), offline.",
+        "Experiment shows KE depends only on frequency, there is a threshold, and emission is instantaneous.",
+        "Born rule: each measurement finds the particle at one random x.",
+        "A gas absorbs the same wavelengths it emits."
+      ],
+      "answer": 1,
+      "explain": "Experiment shows KE depends only on frequency, there is a threshold, and emission is instantaneous.",
+      "reason": "The principle of Wave Theory vs Photoelectric Effect is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Experiment shows KE depends only on frequency, there is a threshold, and emission is instantaneous."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Wave Theory vs Photoelectric Effect?",
+      "choices": [
+        "Needle centers + green = balanced.",
+        "Raise frequency past threshold — electrons appear instantly.",
+        "Co-60: HPGe shows two clean peaks; NaI may blend them.",
+        "Shield slab between source and tube cuts rate."
+      ],
+      "answer": 1,
+      "explain": "Raise frequency past threshold — electrons appear instantly.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Raise frequency past threshold — electrons appear instantly."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

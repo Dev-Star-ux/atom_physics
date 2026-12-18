@@ -1,0 +1,214 @@
+{
+  "moduleId": "xray_particle",
+  "title": "Particle Property of X-Rays — Photons — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Hard X-rays eject electrons when photon energy exceeds:",
+      "choices": [
+        "sound energy",
+        "binding energy W",
+        "nuclear binding always",
+        "only kT"
+      ],
+      "answer": 1,
+      "explain": "Photoelectric absorption in matter.",
+      "reason": "Hard X-rays eject electrons when photon energy exceeds:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Particle Property of X-Rays — Photons requires.",
+      "solution": "The required statement is: binding energy W. Photoelectric absorption in matter."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Photon energy E = hc / ____.",
+      "answer": "λ",
+      "accept": [
+        "λ",
+        "lambda",
+        "wavelength"
+      ],
+      "explain": "E = hc/λ.",
+      "reason": "Photon energy E = hc / ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is $\\lambda$. E = $hc/\\lambda$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If E = 10 keV and W = 7 keV, photoelectron KE in keV is?",
+      "answer": 3,
+      "tolerance": 0.01,
+      "unit": "keV",
+      "explain": "KE = E − W = 3 keV.",
+      "reason": "If E = 10 keV and W = 7 keV, photoelectron KE in keV is. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. KE = E − W = 3 keV."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Hard X-rays eject electrons when photon energy exceeds. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: sound energy",
+        "The law requires: only kT",
+        "The law requires: nuclear binding always",
+        "The law requires: Photoelectric absorption in matter."
+      ],
+      "answer": 3,
+      "explain": "Photoelectric absorption in matter.",
+      "reason": "Harder follow-up. Hard X-rays eject electrons when photon energy exceeds. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Particle Property of X-Rays — Photons requires.",
+      "solution": "The law requires: Photoelectric absorption in matter."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Particle Property of X-Rays — Photons?",
+      "choices": [
+        "A gas absorbs the same wavelengths it emits.",
+        "Hard X-rays behave as discrete photons.",
+        "Pick an experiment from the list to load a ready layout with basic knowledge, or build your own from the parts tray.",
+        "With the magnet off, the atom emits one colour."
+      ],
+      "answer": 1,
+      "explain": "Hard X-rays behave as discrete photons.",
+      "reason": "The principle of Particle Property of X-Rays — Photons is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Hard X-rays behave as discrete photons."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Particle Property of X-Rays — Photons?",
+      "choices": [
+        "Each step: N → N e^$(-\\lambda t)$ with its own $T\\frac{1}{2}$",
+        "E = $hc/\\lambda =$ W + $KE_photoelectron$",
+        "n = (m)/(1+m ) m = (n)/(1-n )",
+        "$\\lambda = h/\\sqrt{2meV} \\cdot n\\lambda =$ D sin $\\theta$"
+      ],
+      "answer": 1,
+      "explain": "E = hc/λ = W + KE_photoelectron",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Particle Property of X-Rays — Photons uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: E = $hc/\\lambda =$ W + $KE_photoelectron$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Particle Property of X-Rays — Photons?",
+      "choices": [
+        "2D: apparatus + $I(\\theta)$ curve — green marker is your detector.",
+        "Below binding energy: photons arrive but no electrons.",
+        "Raise voltage → shorter $\\lambda_min$ and harder, more penetrating X-rays.",
+        "Bottom plot: red barrier vs green KE from temperature."
+      ],
+      "answer": 1,
+      "explain": "Below binding energy: photons arrive but no electrons.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Below binding energy: photons arrive but no electrons."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Particle Property of X-Rays — Photons actually require?",
+      "choices": [
+        "Teaching model uses mT for field splitting.",
+        "Photoelectric absorption in matter.",
+        "Charge time t = $R\\cdot C\\cdot ln$[$V_supply/(V_supply-V_b)$] grows with both R and C, and frequency f = 1/t, so a longer charge time means a lower spark frequency.",
+        "$R^{3} = (5\\times10^{-6})^{3} = 1.25\\times10^{-16} m^{3}. \\varepsilon_{0}\\gamma R^{3} \\approx 8.854e-12 \\times 0.072 \\times 1.25e-16 \\approx 7.97e-29. \\sqrt{...} \\approx 8.9\\times10^{-15}$. $q_R = 8\\pi \\times 8.9\\times10^{-15} \\approx 2.2\\times10^{-13}$ C $\\approx 0.22\\times10^{-12}$ C."
+      ],
+      "answer": 1,
+      "explain": "Photoelectric absorption in matter.",
+      "reason": "Which statement does Particle Property of X-Rays — Photons actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Particle Property of X-Rays — Photons requires.",
+      "solution": "The required statement is: Photoelectric absorption in matter."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Particle Property of X-Rays — Photons?",
+      "choices": [
+        "Classically the beam would smear.",
+        "The square root of that frequency is a straight line in atomic number.",
+        "Fast fission neutrons slow in graphite or water; thermal cross-section on U-235 peaks near 0.025 eV.",
+        "keV X-rays arrive as photons E = $hc/\\lambda$."
+      ],
+      "answer": 3,
+      "explain": "keV X-rays arrive as photons E = hc/λ.",
+      "reason": "Which description matches Particle Property of X-Rays — Photons? The other choices contradict this law or belong to a different experiment. Only one statement is the one Particle Property of X-Rays — Photons requires.",
+      "solution": "The required statement is: keV X-rays arrive as photons E = $hc/\\lambda$."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "How does Particle Property of X-Rays — Photons use the measured law?",
+      "choices": [
+        "The AI receives noisy shot estimates of P(1).",
+        "PMT gain grows as $\\delta$ raised to the number of dynodes.",
+        "Photon energy and wavelength are linked by hc.",
+        "The AI tries different radii and compares predicted periods to noisy measurements."
+      ],
+      "answer": 2,
+      "explain": "Photon energy and wavelength are linked by hc.",
+      "reason": "How does Particle Property of X-Rays — Photons use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Particle Property of X-Rays — Photons requires.",
+      "solution": "The required statement is: Photon energy and wavelength are linked by hc."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which detail is true in Particle Property of X-Rays — Photons?",
+      "choices": [
+        "V = $\\infty$ — $\\psi$ must be zero at the boundaries.",
+        "Moves water: core → steam generator → back. Your cooling control. Too little flow risks a trip.",
+        "Emerges at angle $\\theta$ with longer wavelength $\\lambda$' = $\\lambda + \\Delta\\lambda$.",
+        "Compton scattering: photon collides with electron like a particle collision."
+      ],
+      "answer": 3,
+      "explain": "Compton scattering: photon collides with electron like a particle collision.",
+      "reason": "Which detail is true in Particle Property of X-Rays — Photons? The other choices contradict this law or belong to a different experiment. Only one statement is the one Particle Property of X-Rays — Photons requires.",
+      "solution": "The required statement is: Compton scattering: photon collides with electron like a particle collision."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Particle Property of X-Rays — Photons make?",
+      "choices": [
+        "A rare sharp kink is a close encounter with a tiny nucleus.",
+        "Any state is a superposition of these; each amplitude rotates in the complex plane at a rate $\\propto E_n \\propto n^{2}$ — the picture used in Schroeder’s Quantum Square Well.",
+        "The series ends at stable lead-206.",
+        "When $E_photon$ exceeds a shell binding energy, one photon ejects at most one photoelectron: E = W + KE."
+      ],
+      "answer": 3,
+      "explain": "When E_photon exceeds a shell binding energy, one photon ejects at most one photoelectron: E = W + KE.",
+      "reason": "The principle of Particle Property of X-Rays — Photons is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: When $E_photon$ exceeds a shell binding energy, one photon ejects at most one photoelectron: E = W + KE."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Particle Property of X-Rays — Photons?",
+      "choices": [
+        "Photon → cathode → multiplying cloud at each dynode → bright anode burst.",
+        "Above: discrete ejection events.",
+        "Raising n adds shells; raising $\\ell$ adds lobes.",
+        "Click Uranium — see isotopes, B/A, and both natural series."
+      ],
+      "answer": 1,
+      "explain": "Above: discrete ejection events.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Above: discrete ejection events."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which full statement fits Particle Property of X-Rays — Photons?",
+      "choices": [
+        "So it dissolves (Cu → $Cu^{2+} + 2e^{-})$, replenishing $Cu^{2+}$ and keeping the bath concentration roughly constant",
+        "Photocells and detectors rely on photoemission / photoconduction.",
+        "The law requires: Photoelectric absorption in matter.",
+        "fission cross-section peaks at low energy"
+      ],
+      "answer": 2,
+      "explain": "The law requires: Photoelectric absorption in matter.",
+      "reason": "Which full statement fits Particle Property of X-Rays — Photons? The other choices contradict this law or belong to a different experiment. Only one statement is the one Particle Property of X-Rays — Photons requires.",
+      "solution": "The law requires: Photoelectric absorption in matter."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

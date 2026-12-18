@@ -1,0 +1,230 @@
+{
+  "moduleId": "spark_discharge",
+  "title": "Spark Discharge — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "What distinguishes a spark from a glow or arc discharge?",
+      "choices": [
+        "There is no real difference, only naming convention",
+        "A spark only happens in vacuum, glow/arc only happen in air",
+        "A spark uses AC power while glow/arc discharges only use DC",
+        "A spark is a transient breakdown, not self-sustained, while glow and arc discharges are steady, self-sustained conduction"
+      ],
+      "answer": 3,
+      "explain": "A spark is a brief, transient breakdown event that self-extinguishes once the capacitor/charge source discharges; glow and arc discharges are continuously sustained by the circuit.",
+      "reason": "What distinguishes a spark from a glow or arc discharge? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spark Discharge requires.",
+      "solution": "The required statement is: A spark is a transient breakdown, not self-sustained, while glow and arc discharges are steady, self-sustained conduction. A spark is a brief, transient breakdown event that self-extinguishes once the capacitor/charge source discharges; glow and arc discharges are continuously sustained by the circuit."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "In the RC relaxation-oscillator model, if $V_supply$ is less than or equal to $V_b$, the gap ____.",
+      "answer": "never fires",
+      "accept": [
+        "never fires",
+        "never sparks",
+        "does not spark",
+        "never breaks down"
+      ],
+      "explain": "t = R·C·ln[V_supply/(V_supply−V_b)] is only valid (finite and positive) when V_supply > V_b; otherwise the capacitor voltage asymptotically approaches V_supply without ever reaching breakdown.",
+      "reason": "In the RC relaxation-oscillator model, if $V_supply$ is less than or equal to $V_b$, the gap ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is never fires. t = R·C·ln[V_supply/(V_$supply-V_b)$] is only valid (finite and positive) when V_supply > $V_b$; otherwise the capacitor voltage asymptotically approaches V_supply without ever reaching breakdown."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "If you increase R or C (with $V_supply$ and $V_b$ fixed), what happens to the spark frequency?",
+      "choices": [
+        "It stays exactly the same",
+        "It increases — charging takes longer, so sparks occur more often",
+        "It becomes infinite",
+        "It decreases — charging takes longer, so sparks occur less often"
+      ],
+      "answer": 3,
+      "explain": "Charge time t = R·C·ln[V_supply/(V_supply−V_b)] grows with both R and C, and frequency f = 1/t, so a longer charge time means a lower spark frequency.",
+      "reason": "If you increase R or C (with $V_supply$ and $V_b$ fixed), what happens to the spark frequency? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spark Discharge requires.",
+      "solution": "The required statement is: It decreases — charging takes longer, so sparks occur less often. Charge time t = R·C·ln[V_supply/(V_$supply-V_b)$] grows with both R and C, and frequency f = 1/t, so a longer charge time means a lower spark frequency."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "R = 1 $M\\Omega$, C = 10 nF, $V_supply = 600$ V, $V_b = 300$ V. Find the charge time to breakdown t = $R\\cdot C\\cdot ln$[$V_supply/(V_supply-V_b)$] in ms.",
+      "answer": 6.93,
+      "tolerance": 0.1,
+      "unit": "ms",
+      "explain": "t = (1e6)(10e-9)·ln(600/300) = (1e-2)·ln(2) ≈ 0.01·0.693 = 0.00693 s = 6.93 ms. (Note: R·C = 1e-2 s, so t ≈ 6.93 ms.)",
+      "reason": "R = 1 $M\\Omega$, C = 10 nF, $V_supply = 600$ V, $V_b = 300$ V. Find the charge time to breakdown t = $R\\cdot C\\cdot ln$[$V_supply/(V_supply-V_b)$] in ms.. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. t = (1e6)(10e-9)·ln(600/300) = (1e-2)·ln(2) $\\approx 0.01\\cdot0.693 = 0.00693$ s = 6.93 ms. (Note: R·C = 1e-2 s, so t $\\approx 6.93$ ms.)."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. What distinguishes a spark from a glow or arc discharge? Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: A spark only happens in vacuum, glow/arc only happen in air",
+        "The law requires: A spark is a brief, transient breakdown event that self-extinguishes once the capacitor/charge source discharges; glow and arc discharges are continuously sustained by the circuit.",
+        "The law requires: There is no real difference, only naming convention",
+        "The law requires: A spark uses AC power while glow/arc discharges only use DC"
+      ],
+      "answer": 1,
+      "explain": "A spark is a brief, transient breakdown event that self-extinguishes once the capacitor/charge source discharges; glow and arc discharges are continuously sustained by the circuit.",
+      "reason": "Harder follow-up. What distinguishes a spark from a glow or arc discharge? Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spark Discharge requires.",
+      "solution": "The law requires: A spark is a brief, transient breakdown event that self-extinguishes once the capacitor/charge source discharges; glow and arc discharges are continuously sustained by the circuit."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Spark Discharge?",
+      "choices": [
+        "Rutherford's nuclear model concentrates charge in a tiny core — rare head-on hits bounce back.",
+        "Truncating the series causes overshoot near jumps (Gibbs phenomenon).",
+        "2D is the Wavefiz-style plot; 3D is a chamber — glowing lobes mark likely regions, amber hits fall and stack on the detector.",
+        "A spark is a brief, self-extinguishing breakdown of a gas gap when voltage reaches the Paschen threshold $V_b(p\\cdot d)$."
+      ],
+      "answer": 3,
+      "explain": "A spark is a brief, self-extinguishing breakdown of a gas gap when voltage reaches the Paschen threshold V_b(p·d).",
+      "reason": "The principle of Spark Discharge is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A spark is a brief, self-extinguishing breakdown of a gas gap when voltage reaches the Paschen threshold $V_b(p\\cdot d)$."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Spark Discharge?",
+      "choices": [
+        "The teal path highlights the series on the chart.",
+        "Scope sawtooth climbs; white/blue flash at each reset.",
+        "Below $T_c$: expelled field + hovering magnet.",
+        "Plot: $E_tip$ vs Peek $E_onset$."
+      ],
+      "answer": 1,
+      "explain": "Scope sawtooth climbs; white/blue flash at each reset.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Scope sawtooth climbs; white/blue flash at each reset."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Spark Discharge, what does “Pressure” change?",
+      "choices": [
+        "Blackbody temperature in kelvin (Sun $\\approx 5800$ K).",
+        "Gas pressure between the electrodes — changes $p\\cdot d$ and thus $V_b$.",
+        "Typical HPGe $\\approx 0.15-0.3$% FWHM. Needs cooling.",
+        "Known reference resistor in the top-left arm."
+      ],
+      "answer": 1,
+      "explain": "Gas pressure between the electrodes — changes p·d and thus V_b.",
+      "reason": "In Spark Discharge, what does “Pressure” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spark Discharge requires.",
+      "solution": "The required statement is: Gas pressure between the electrodes — changes $p\\cdot d$ and thus $V_b$."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Spark Discharge actually require?",
+      "choices": [
+        "Larger gaps let more of the external field leak through, so the shielding factor S drops and the interior field rises.",
+        "shifts peaks down and broadens them",
+        "It absorbs incident photons and ejects photoelectrons via the photoelectric effect",
+        "A spark is a transient breakdown, not self-sustained, while glow and arc discharges are steady, self-sustained conduction"
+      ],
+      "answer": 3,
+      "explain": "A spark is a transient breakdown, not self-sustained, while glow and arc discharges are steady, self-sustained conduction",
+      "reason": "Which statement does Spark Discharge actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spark Discharge requires.",
+      "solution": "The required statement is: A spark is a transient breakdown, not self-sustained, while glow and arc discharges are steady, self-sustained conduction."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Spark Discharge?",
+      "choices": [
+        "Heated cathode emits electrons over the work function; Richardson-Dushman J = A $T^{2}$ e^(-W/kT), vacuum-diode temperature-limited vs space-charge-limited I-V curve.",
+        "Intensity raises the rate, not $KE_max$.",
+        "Transient gas-gap breakdown at the Paschen voltage $V_b(p\\cdot d)$; RC relaxation oscillator charges a capacitor toward $V_supply$ and sparks over each time it reaches $V_b$, producing a…",
+        "Current dips at $E_{0}, 2E_{0}, 3E_{0}$ prove atomic energy levels are quantized — let an AI discover $E_{0}$."
+      ],
+      "answer": 2,
+      "explain": "Transient gas-gap breakdown at the Paschen voltage V_b(p·d); RC relaxation oscillator charges a capacitor toward V_supply and sparks over each time it reaches V_b, producing a repeating sawtooth.",
+      "reason": "Which description matches Spark Discharge? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spark Discharge requires.",
+      "solution": "The required statement is: Transient gas-gap breakdown at the Paschen voltage $V_b(p\\cdot d)$; RC relaxation oscillator charges a capacitor toward $V_supply$ and sparks over each time it reaches $V_b$, producing a…."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Spark Discharge make?",
+      "choices": [
+        "How often large angles occur reveals the nuclear charge Z.",
+        "The classic lab circuit is an RC relaxation oscillator: capacitor C charges through R from $V_supply$.",
+        "Turn a magnetic field on and that colour becomes three: one unchanged, and one on each side.",
+        "Inspired by QEntangle’s quantum-computers lab — expanded here with fuller step-by-step Learn."
+      ],
+      "answer": 1,
+      "explain": "The classic lab circuit is an RC relaxation oscillator: capacitor C charges through R from V_supply.",
+      "reason": "The principle of Spark Discharge is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The classic lab circuit is an RC relaxation oscillator: capacitor C charges through R from $V_supply$."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Spark Discharge?",
+      "choices": [
+        "Plotted functions; product shows orthogonality when distinct.",
+        "3D: watch electrons scatter; detector glows at a Bragg peak.",
+        "Compare measured $\\lambda$ with theory.",
+        "Info panel shows charge time and spark frequency."
+      ],
+      "answer": 3,
+      "explain": "Info panel shows charge time and spark frequency.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Info panel shows charge time and spark frequency."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "In Spark Discharge, what does “Gap spacing” change?",
+      "choices": [
+        "Second index — compare orthogonality when the two orders differ.",
+        "Electrode separation — changes $p\\cdot d$ and thus $V_b$.",
+        "Raise I and watch arc voltage V fall — negative differential resistance.",
+        "More ions = easier to see the mass separation."
+      ],
+      "answer": 1,
+      "explain": "Electrode separation — changes p·d and thus V_b.",
+      "reason": "In Spark Discharge, what does “Gap spacing” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spark Discharge requires.",
+      "solution": "The required statement is: Electrode separation — changes $p\\cdot d$ and thus $V_b$."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which full statement fits Spark Discharge?",
+      "choices": [
+        "The law requires: Neutrino carries variable energy → electron energy spectrum is continuous.",
+        "The law requires: The drum is first charged, then selectively exposed by the laser, then toner develops the latent image, which is transferred to paper and finally fused.",
+        "The law requires: Mobile free charges move to the surface and rearrange until the net field inside the conductor (and any cavity it encloses) is zero — that is what 'electrostatic…",
+        "A spark is a brief, transient breakdown event that self-extinguishes once the capacitor/charge source discharges; glow and arc discharges are continuously sustained by the circuit."
+      ],
+      "answer": 3,
+      "explain": "A spark is a brief, transient breakdown event that self-extinguishes once the capacitor/charge source discharges; glow and arc discharges are continuously sustained by the circuit.",
+      "reason": "Which full statement fits Spark Discharge? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spark Discharge requires.",
+      "solution": "The required statement is: A spark is a brief, transient breakdown event that self-extinguishes once the capacitor/charge source discharges; glow and arc discharges are continuously sustained by the circuit."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Spark Discharge require?",
+      "choices": [
+        "Born rule: each measurement finds the particle at one random x.",
+        "When $V_C$ hits $V_b$ the gap fires, dumps the capacitor, and charging starts again — a sawtooth on the scope and a flash each cycle.",
+        "Moderators slow them by elastic collisions.",
+        "Light is neither purely wave nor purely particle."
+      ],
+      "answer": 1,
+      "explain": "When V_C hits V_b the gap fires, dumps the capacitor, and charging starts again — a sawtooth on the scope and a flash each cycle.",
+      "reason": "The principle of Spark Discharge is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: When $V_C$ hits $V_b$ the gap fires, dumps the capacitor, and charging starts again — a sawtooth on the scope and a flash each cycle."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

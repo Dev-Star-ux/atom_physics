@@ -1,0 +1,229 @@
+{
+  "moduleId": "thermionic_emission",
+  "title": "Thermionic Emission — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Thermionic emission is best described as:",
+      "choices": [
+        "Photons ejecting electrons from a cold metal surface",
+        "Electrons tunneling through an insulator at any temperature",
+        "Electrons escaping a hot cathode after gaining enough thermal energy to overcome the work function",
+        "Electrons emitted only when the metal is negatively charged"
+      ],
+      "answer": 2,
+      "explain": "Heating the cathode lets the high-energy tail of the electron thermal distribution climb over the work function barrier W and leave the surface.",
+      "reason": "Thermionic emission is best described as:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Thermionic Emission requires.",
+      "solution": "The required statement is: Electrons escaping a hot cathode after gaining enough thermal energy to overcome the work function. Heating the cathode lets the high-energy tail of the electron thermal distribution climb over the work function barrier W and leave the surface."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "According to J = A $T^{2}$ e^$(-W/k_BT)$, which change increases the saturated current density J the most?",
+      "choices": [
+        "None of these change J",
+        "Lowering T with W fixed",
+        "Raising T (since $W/k_BT$ sits in the exponent)",
+        "Raising W with T fixed"
+      ],
+      "answer": 2,
+      "explain": "Because W/(k_BT) is in the exponent, J is extremely sensitive to T; raising W instead strongly suppresses emission.",
+      "reason": "According to J = A $T^{2}$ e^$(-W/k_BT)$, which change increases the saturated current density J the most? The other choices contradict this law or belong to a different experiment. Only one statement is the one Thermionic Emission requires.",
+      "solution": "The required statement is: Raising T (since $W/k_BT$ sits in the exponent). Because $W/(k_BT)$ is in the exponent, J is extremely sensitive to T; raising W instead strongly suppresses emission."
+    },
+    {
+      "id": "q3",
+      "type": "blank",
+      "prompt": "At low anode voltage the diode current is limited by the electron cloud near the cathode repelling further emission — this regime is called ___$_-limited$.",
+      "answer": "space-charge",
+      "accept": [
+        "space-charge",
+        "space charge",
+        "Child-Langmuir"
+      ],
+      "explain": "At low V the current follows the Child-Langmuir V^1.5 law (space-charge-limited); at high V it saturates at the Richardson value (temperature-limited).",
+      "reason": "At low anode voltage the diode current is limited by the electron cloud near the cathode repelling further emission — this regime is called ___$_-limited$. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is space-charge. At low V the current follows the Child-Langmuir $V^1.5$ law (space-charge-limited); at high V it saturates at the Richardson value (temperature-limited)."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "Using A = $6.0\\times10^{5} A/(m^{2}\\cdot K^{2})$, T = 2000 K, W = 4.5 eV, $k_B = 1.380649\\times10^{-23}$ J/K, and 1 eV = $1.602176634\\times10^{-19}$ J, estimate J = A $T^{2}$ e^$(-W/k_BT)$ in $A/m^{2} (answer$ as a power of 10, e.g. enter the coefficient rounded to 1 decimal times $10^n$ as a decimal number).",
+      "answer": 11,
+      "tolerance": 5,
+      "unit": "A/m²",
+      "explain": "W/(k_BT) = (4.5·1.602e-19)/(1.38e-23·2000) ≈ 26.1, so J ≈ 6.0e5 · (2000)² · e^(−26.1) ≈ 11 A/m² — a small but nonzero saturated current density at this temperature and work function.",
+      "reason": "Using A = $6.0\\times10^{5} A/(m^{2}\\cdot K^{2})$, T = 2000 K, W = 4.5 eV, $k_B = 1.380649\\times10^{-23}$ J/K, and 1 eV = $1.602176634\\times10^{-19}$ J, estimate J = A $T^{2}$ e^$(-W/k_BT)$ in $A/m^{2} (answer$ as a power of 10, e.g. enter the coefficient rounded to 1 decimal times $10^n$ as a decimal number).. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $W/(k_BT) = (4.5\\cdot1.602e-19)/(1.38e-23\\cdot2000) \\approx 26.1$, so J $\\approx 6.0e5 \\cdot (2000)^{2} \\cdot$ e^(−26.1) $\\approx 11 A/m^{2}$ — a small but nonzero saturated current density at this temperature and work function."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Thermionic emission is best described as. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: Electrons emitted only when the metal is negatively charged",
+        "The law requires: Electrons tunneling through an insulator at any temperature",
+        "The law requires: Heating the cathode lets the high-energy tail of the electron thermal distribution climb over the work function barrier W and leave the surface.",
+        "The law requires: Photons ejecting electrons from a cold metal surface"
+      ],
+      "answer": 2,
+      "explain": "Heating the cathode lets the high-energy tail of the electron thermal distribution climb over the work function barrier W and leave the surface.",
+      "reason": "Harder follow-up. Thermionic emission is best described as. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Thermionic Emission requires.",
+      "solution": "The law requires: Heating the cathode lets the high-energy tail of the electron thermal distribution climb over the work function barrier W and leave the surface."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Thermionic Emission?",
+      "choices": [
+        "Width sets $\\Delta x$, momentum sets drift and $\\lambda$, dispersion makes the packet spread — as in physics-simulations.org wave-packet demos.",
+        "Electrons in a metal sit behind a work-function barrier W.",
+        "That is true diamagnetism: the field that was present is pushed out, not frozen in.",
+        "Equations are true LaTeX (KaTeX), offline."
+      ],
+      "answer": 1,
+      "explain": "Electrons in a metal sit behind a work-function barrier W.",
+      "reason": "The principle of Thermionic Emission is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Electrons in a metal sit behind a work-function barrier W."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Thermionic Emission?",
+      "choices": [
+        "$\\lambda = 1 / (n\\cdot\\sigma) \\cdot$ T = $exp(-L / \\lambda)$",
+        "$I_CL V^3/2 (space-charge$ limited)",
+        "$\\lambda_min =$ hc / (eV) $\\cdot E_max =$ eV",
+        "v = $\\sqrt{2\\cdot(e/m)\\cdot V_acc} \\cdot$ balance: v = E/B"
+      ],
+      "answer": 1,
+      "explain": "I_CL V^3/2 (space-charge limited)",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Thermionic Emission uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $I_CL V^3/2 (space-charge$ limited)."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Thermionic Emission?",
+      "choices": [
+        "2D: toggle $\\psi$ ↔ |$\\psi$|$^{2}$ and watch amber bars fill the cyan curve.",
+        "Gold dot = operating point on the I-V curve.",
+        "2D: energy ladder with coloured transition arrows and emission strip.",
+        "Solar: more sunlight → more carriers → higher µA."
+      ],
+      "answer": 1,
+      "explain": "Gold dot = operating point on the I–V curve.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Gold dot = operating point on the I-V curve."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Thermionic Emission, what does “Cathode temperature” change?",
+      "choices": [
+        "Mean momentum $\\langle p\\rangle$ — controls drift speed and carrier wavelength.",
+        "Hotter cathode → far more electrons cross the work function barrier (exponential dependence).",
+        "Distance between cathode and anode.",
+        "Hotter filament → bluer peak in the rainbow."
+      ],
+      "answer": 1,
+      "explain": "Hotter cathode → far more electrons cross the work function barrier (exponential dependence).",
+      "reason": "In Thermionic Emission, what does “Cathode temperature” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Thermionic Emission requires.",
+      "solution": "The required statement is: Hotter cathode → far more electrons cross the work function barrier (exponential dependence)."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Thermionic Emission actually require?",
+      "choices": [
+        "$\\approx99.3$% of natural U is $^{238}U$.",
+        "The law requires: Microwave quantum matches Zeeman splitting.",
+        "1080 is the next 120 hour mark after 1008. The repair at that same hour is not seen until 1200.",
+        "Electrons escaping a hot cathode after gaining enough thermal energy to overcome the work function"
+      ],
+      "answer": 3,
+      "explain": "Electrons escaping a hot cathode after gaining enough thermal energy to overcome the work function",
+      "reason": "Which statement does Thermionic Emission actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Thermionic Emission requires.",
+      "solution": "The required statement is: Electrons escaping a hot cathode after gaining enough thermal energy to overcome the work function."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Thermionic Emission?",
+      "choices": [
+        "Dual 2D|3D chain-reaction lab: k gauge, generation bars, U-235 grid, fragments & neutrons.",
+        "Heated cathode emits electrons over the work function; Richardson-Dushman J = A $T^{2}$ e^(-W/kT), vacuum-diode temperature-limited vs space-charge-limited I-V curve.",
+        "Silver atoms fly through an uneven magnet.",
+        "Add electrons one at a time."
+      ],
+      "answer": 1,
+      "explain": "Heated cathode emits electrons over the work function; Richardson-Dushman J = A T² e^(−W/kT), vacuum-diode temperature-limited vs space-charge-limited I-V curve.",
+      "reason": "Which description matches Thermionic Emission? The other choices contradict this law or belong to a different experiment. Only one statement is the one Thermionic Emission requires.",
+      "solution": "The required statement is: Heated cathode emits electrons over the work function; Richardson-Dushman J = A $T^{2}$ e^(-W/kT), vacuum-diode temperature-limited vs space-charge-limited I-V curve. Heated cathode emits electrons over the work function; Richardson-Dushman J = A $T^{2}$ e^(−W/kT), vacuum-diode temperature-limited vs space-charge-limited I-V curve."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Thermionic Emission make?",
+      "choices": [
+        "Silver atoms fly between the poles of an uneven magnet.",
+        "A liquid at a high-voltage nozzle faces a grounded collector.",
+        "Heat the cathode and the high-energy tail of the thermal distribution can escape — thermionic emission.",
+        "Discretise $-\\hbar^{2}/2m d^{2}/dx^{2}$ on a grid inside V=0 well."
+      ],
+      "answer": 2,
+      "explain": "Heat the cathode and the high-energy tail of the thermal distribution can escape — thermionic emission.",
+      "reason": "The principle of Thermionic Emission is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Heat the cathode and the high-energy tail of the thermal distribution can escape — thermionic emission."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Thermionic Emission?",
+      "choices": [
+        "Raising n adds shells; raising $\\ell$ adds lobes.",
+        "Filament brightens with T; electron dots race to the anode.",
+        "Plum pudding keeps angles small.",
+        "Photons mode: discrete hits sample the interference probability."
+      ],
+      "answer": 1,
+      "explain": "Filament brightens with T; electron dots race to the anode.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Filament brightens with T; electron dots race to the anode."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "In Thermionic Emission, what does “Work function” change?",
+      "choices": [
+        "Hotter → brighter, peak at shorter wavelength.",
+        "Starting displacement $(v_{0} = 0)$.",
+        "Lower work function → easier emission at the same temperature.",
+        "DEP force scales with the cube of particle radius."
+      ],
+      "answer": 2,
+      "explain": "Lower work function → easier emission at the same temperature.",
+      "reason": "In Thermionic Emission, what does “Work function” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Thermionic Emission requires.",
+      "solution": "The required statement is: Lower work function → easier emission at the same temperature."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which full statement fits Thermionic Emission?",
+      "choices": [
+        "The drum is first charged, then selectively exposed by the laser, then toner develops the latent image, which is transferred to paper and finally fused.",
+        "Heating the cathode lets the high-energy tail of the electron thermal distribution climb over the work function barrier W and leave the surface.",
+        "Equal steps in Z are equal steps along the straight line.",
+        "R = FWHM/E; often given in % at 662 keV for NaI."
+      ],
+      "answer": 1,
+      "explain": "Heating the cathode lets the high-energy tail of the electron thermal distribution climb over the work function barrier W and leave the surface.",
+      "reason": "Which full statement fits Thermionic Emission? The other choices contradict this law or belong to a different experiment. Only one statement is the one Thermionic Emission requires.",
+      "solution": "The required statement is: Heating the cathode lets the high-energy tail of the electron thermal distribution climb over the work function barrier W and leave the surface."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,82 @@
+{
+  "moduleId": "psa_maintenance",
+  "title": "Maintenance policy — Exercises",
+  "choiceOrder": "shuffled-v1",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Repair from condition: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "A low threshold repairs early. A high threshold waits longer and accepts more wear.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "A low threshold repairs early. A high threshold waits longer and accepts more wear.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "A low threshold repairs early. A high threshold waits longer and accepts more wear."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "Repair from condition: which statement belongs to this experiment?",
+      "choices": [
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function.",
+        "A low threshold repairs early. A high threshold waits longer and accepts more wear.",
+        "The plant is safe whenever the reactor is shut down."
+      ],
+      "answer": 2,
+      "explain": "A low threshold repairs early. A high threshold waits longer and accepts more wear.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "A low threshold repairs early. A high threshold waits longer and accepts more wear."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "Repair from condition: which statement belongs to this experiment?",
+      "choices": [
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters.",
+        "The plant is safe whenever the reactor is shut down.",
+        "A low threshold repairs early. A high threshold waits longer and accepts more wear."
+      ],
+      "answer": 3,
+      "explain": "A low threshold repairs early. A high threshold waits longer and accepts more wear.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "A low threshold repairs early. A high threshold waits longer and accepts more wear."
+    },
+    {
+      "id": "q4",
+      "type": "selection",
+      "prompt": "Repair from condition: which statement belongs to this experiment?",
+      "choices": [
+        "A low threshold repairs early. A high threshold waits longer and accepts more wear.",
+        "The plant is safe whenever the reactor is shut down.",
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function."
+      ],
+      "answer": 0,
+      "explain": "A low threshold repairs early. A high threshold waits longer and accepts more wear.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "A low threshold repairs early. A high threshold waits longer and accepts more wear."
+    },
+    {
+      "id": "q5",
+      "type": "selection",
+      "prompt": "Repair from condition: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "A low threshold repairs early. A high threshold waits longer and accepts more wear.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "A low threshold repairs early. A high threshold waits longer and accepts more wear.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "A low threshold repairs early. A high threshold waits longer and accepts more wear."
+    }
+  ]
+}

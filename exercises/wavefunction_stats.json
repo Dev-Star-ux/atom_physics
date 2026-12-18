@@ -1,0 +1,213 @@
+{
+  "moduleId": "wavefunction_stats",
+  "title": "Wavefunction Statistics — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Expectation value $\\langle x\\rangle$ is the average of x weighted by:",
+      "choices": [
+        "E only",
+        "random noise",
+        "|$\\psi$|$^{2}$",
+        "$\\psi$ alone"
+      ],
+      "answer": 2,
+      "explain": "⟨x⟩ = ∫ x|ψ|² dx.",
+      "reason": "Expectation value $\\langle x\\rangle$ is the average of x weighted by:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Wavefunction Statistics requires.",
+      "solution": "The required statement is: |$\\psi$|$^{2}$. $\\langle x\\rangle = \\int$ x|$\\psi$|$^{2}$ dx."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Variance of x relates to uncertainty $\\Delta x = \\sqrt{\\langle x^{2}\\rangle - \\langle x}$____).",
+      "answer": "2",
+      "accept": [
+        "2",
+        "²"
+      ],
+      "explain": "Δx = √(⟨x²⟩ − ⟨x⟩²).",
+      "reason": "Variance of x relates to uncertainty $\\Delta x = \\sqrt{\\langle x^{2}\\rangle - \\langle x}$____). The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is 2. $\\Delta x = \\sqrt{\\langle x^{2}\\rangle - \\langle x\\rangle^{2}}$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If $\\langle x\\rangle = 0$ and $\\langle x^{2}\\rangle = 4, \\Delta x$ is?",
+      "answer": 2,
+      "tolerance": 0.01,
+      "unit": "",
+      "explain": "√4 = 2.",
+      "reason": "If $\\langle x\\rangle = 0$ and $\\langle x^{2}\\rangle = 4, \\Delta x$ is. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $\\sqrt{4} = 2.$"
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Expectation value $\\langle x\\rangle$ is the average of x weighted by. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: $\\psi$ alone",
+        "The law requires: $\\langle x\\rangle = \\int$ x|$\\psi$|$^{2}$ dx.",
+        "The law requires: E only",
+        "The law requires: random noise"
+      ],
+      "answer": 1,
+      "explain": "⟨x⟩ = ∫ x|ψ|² dx.",
+      "reason": "Harder follow-up. Expectation value $\\langle x\\rangle$ is the average of x weighted by. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wavefunction Statistics requires.",
+      "solution": "The law requires: $\\langle x\\rangle = \\int$ x|$\\psi$|$^{2}$ dx. $\\langle x\\rangle = \\int$ x|$\\psi$|$^{2}$ dx."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Wavefunction Statistics?",
+      "choices": [
+        "Because both electrodes are copper, bath concentration stays roughly steady — the idea behind electrorefining.",
+        "Born rule: each measurement finds the particle at one random x.",
+        "The shift $\\Delta\\lambda = (h/mc)(1-cos \\theta)$ depends only on $\\theta$ — proving photons carry momentum, not just energy.",
+        "They label atomic orbital angular patterns."
+      ],
+      "answer": 1,
+      "explain": "Born rule: each measurement finds the particle at one random x.",
+      "reason": "The principle of Wavefunction Statistics is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Born rule: each measurement finds the particle at one random x."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Wavefunction Statistics?",
+      "choices": [
+        "Open “Match detector to particle”.",
+        "Bars: true / scatter / random rates vs activity and window.",
+        "2D: toggle $\\psi$ ↔ |$\\psi$|$^{2}$ and watch amber bars fill the cyan curve.",
+        "Left: eigenvectors from matrix."
+      ],
+      "answer": 2,
+      "explain": "2D: toggle ψ ↔ |ψ|² and watch amber bars fill the cyan curve.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: 2D: toggle $\\psi$ ↔ |$\\psi$|$^{2}$ and watch amber bars fill the cyan curve. 2D: toggle $\\psi$ ↔ |$\\psi$|$^{2}$ and watch amber bars fill the cyan curve."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Wavefunction Statistics, what does “Quantum number n” change?",
+      "choices": [
+        "Splitting between hyperfine lines in mT.",
+        "Energy level of the particle in the box (changes node count).",
+        "Quick presets. Each nucleus is simulated with a random chance to decay each step.",
+        "Hotter → brighter, peak shifts to shorter $\\lambda$."
+      ],
+      "answer": 1,
+      "explain": "Energy level of the particle in the box (changes node count).",
+      "reason": "In Wavefunction Statistics, what does “Quantum number n” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wavefunction Statistics requires.",
+      "solution": "The required statement is: Energy level of the particle in the box (changes node count)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Wavefunction Statistics actually require?",
+      "choices": [
+        "Plateau: nearly constant rate vs HV — stable counting.",
+        "The law requires: $\\langle x\\rangle = \\int$ x|$\\psi$|$^{2}$ dx.",
+        "The arc's hot cathode emits electrons thermionically, sustaining very high current at comparatively low voltage",
+        "$x/\\lambda_L = 2$, so B = $20\\cdot e^(-2) \\approx 20 \\times 0.1353 \\approx 2.71$ mT."
+      ],
+      "answer": 1,
+      "explain": "The law requires: ⟨x⟩ = ∫ x|ψ|² dx.",
+      "reason": "Which statement does Wavefunction Statistics actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wavefunction Statistics requires.",
+      "solution": "The law requires: $\\langle x\\rangle = \\int$ x|$\\psi$|$^{2}$ dx. The law requires: $\\langle x\\rangle = \\int$ x|$\\psi$|$^{2}$ dx."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Wavefunction Statistics?",
+      "choices": [
+        "AI recovers T2 from decay envelope.",
+        "Born rule in a 1-D box: 2D shows $\\psi /$ |$\\psi$|$^{2}$ charts; 3D is a measurement chamber where detections fall onto a detector.",
+        "Low-pressure DC gas tube: below Paschen breakdown voltage no current flows; above it, a self-maintained glow with cathode glow, negative glow, and positive column bands.",
+        "Deflect an electron beam with electric and magnetic fields, and let an AI measure the electron's charge-to-mass ratio e/m."
+      ],
+      "answer": 1,
+      "explain": "Born rule in a 1-D box: 2D shows ψ / |ψ|² charts; 3D is a measurement chamber where detections fall onto a detector.",
+      "reason": "Which description matches Wavefunction Statistics? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wavefunction Statistics requires.",
+      "solution": "The required statement is: Born rule in a 1-D box: 2D shows $\\psi /$ |$\\psi$|$^{2}$ charts; 3D is a measurement chamber where detections fall onto a detector. Born rule in a 1-D box: 2D shows $\\psi /$ |$\\psi$|$^{2}$ charts; 3D is a measurement chamber where detections fall onto a detector."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "How does Wavefunction Statistics use the measured law?",
+      "choices": [
+        "The AI receives noisy $(\\nu$, E) measurements.",
+        "For a particle in a box, |$\\psi_n$|$^{2}$ depends on the width a.",
+        "At resonance the field satisfies $h\\nu = g\\mu_BB$.",
+        "Fusion probability rises with temperature."
+      ],
+      "answer": 1,
+      "explain": "For a particle in a box, |ψ_n|² depends on the width a.",
+      "reason": "How does Wavefunction Statistics use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wavefunction Statistics requires.",
+      "solution": "The required statement is: For a particle in a box, |$\\psi_n$|$^{2}$ depends on the width a. For a particle in a box, |$\\psi_n$|$^{2}$ depends on the width a."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which detail is true in Wavefunction Statistics?",
+      "choices": [
+        "Hot primary water heats clean secondary water into steam. The two waters never mix — important for safety.",
+        "Heated cathode boils off electrons. They are accelerated toward the anode into a narrow beam.",
+        "Electron absorbs momentum and kinetic energy from the collision.",
+        "V = $\\infty$ — $\\psi$ must be zero at the boundaries."
+      ],
+      "answer": 3,
+      "explain": "V = ∞ — ψ must be zero at the boundaries.",
+      "reason": "Which detail is true in Wavefunction Statistics? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wavefunction Statistics requires.",
+      "solution": "The required statement is: V = $\\infty$ — $\\psi$ must be zero at the boundaries."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Wavefunction Statistics make?",
+      "choices": [
+        "A lightning rod is a sharp, grounded conductor.",
+        "Each time a shell fills, the next electron opens a new shell and the outer pattern starts over — the periods of the table.",
+        "After many detections the histogram converges to |$\\psi_n(x)$|$^{2}$.",
+        "Non-paralyzable model: n = $m/(1+m\\tau)$."
+      ],
+      "answer": 2,
+      "explain": "After many detections the histogram converges to |ψ_n(x)|².",
+      "reason": "The principle of Wavefunction Statistics is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: After many detections the histogram converges to |$\\psi_n(x)$|$^{2}$."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Wavefunction Statistics?",
+      "choices": [
+        "The bottom card follows the field slider.",
+        "3D: fire detections — spheres rain into the bright lobes and build the same pattern.",
+        "2D: energy ladder with coloured transition arrows and emission strip.",
+        "Blue marker = elapsed time on the m-t line."
+      ],
+      "answer": 1,
+      "explain": "3D: fire detections — spheres rain into the bright lobes and build the same pattern.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: 3D: fire detections — spheres rain into the bright lobes and build the same pattern."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "How does Wavefunction Statistics use the measured law?",
+      "choices": [
+        "At fixed temperature, the Planck spectral shape depends on h.",
+        "The AI fits noisy $u(\\lambda)$ data by searching temperature — the inverse blackbody problem.",
+        "The AI scores candidate widths by how well $\\psi_n(x,a)$ explains the hit histogram.",
+        "We give the AI the measured count-vs-angle data (with noise)."
+      ],
+      "answer": 2,
+      "explain": "The AI scores candidate widths by how well ψ_n(x,a) explains the hit histogram.",
+      "reason": "How does Wavefunction Statistics use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wavefunction Statistics requires.",
+      "solution": "The required statement is: The AI scores candidate widths by how well $\\psi_n(x,a)$ explains the hit histogram."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

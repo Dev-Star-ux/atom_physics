@@ -1,0 +1,82 @@
+{
+  "moduleId": "psa_risk_monitor",
+  "title": "Risk monitor — Exercises",
+  "choiceOrder": "shuffled-v1",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Risk of the plant as it is now: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "The allowed outage time is the time that keeps the extra core-damage probability under a chosen limit.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "The allowed outage time is the time that keeps the extra core-damage probability under a chosen limit.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "The allowed outage time is the time that keeps the extra core-damage probability under a chosen limit."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "Risk of the plant as it is now: which statement belongs to this experiment?",
+      "choices": [
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function.",
+        "The allowed outage time is the time that keeps the extra core-damage probability under a chosen limit.",
+        "The plant is safe whenever the reactor is shut down."
+      ],
+      "answer": 2,
+      "explain": "The allowed outage time is the time that keeps the extra core-damage probability under a chosen limit.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "The allowed outage time is the time that keeps the extra core-damage probability under a chosen limit."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "Risk of the plant as it is now: which statement belongs to this experiment?",
+      "choices": [
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters.",
+        "The plant is safe whenever the reactor is shut down.",
+        "The allowed outage time is the time that keeps the extra core-damage probability under a chosen limit."
+      ],
+      "answer": 3,
+      "explain": "The allowed outage time is the time that keeps the extra core-damage probability under a chosen limit.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "The allowed outage time is the time that keeps the extra core-damage probability under a chosen limit."
+    },
+    {
+      "id": "q4",
+      "type": "selection",
+      "prompt": "Risk of the plant as it is now: which statement belongs to this experiment?",
+      "choices": [
+        "The allowed outage time is the time that keeps the extra core-damage probability under a chosen limit.",
+        "The plant is safe whenever the reactor is shut down.",
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function."
+      ],
+      "answer": 0,
+      "explain": "The allowed outage time is the time that keeps the extra core-damage probability under a chosen limit.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "The allowed outage time is the time that keeps the extra core-damage probability under a chosen limit."
+    },
+    {
+      "id": "q5",
+      "type": "selection",
+      "prompt": "Risk of the plant as it is now: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "The allowed outage time is the time that keeps the extra core-damage probability under a chosen limit.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "The allowed outage time is the time that keeps the extra core-damage probability under a chosen limit.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "The allowed outage time is the time that keeps the extra core-damage probability under a chosen limit."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8" /><title>Living PSA — Learn</title>
+<style>body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;color:#1e293b;background:#fff;line-height:1.6}.learn-doc{padding:8px 6px 28px;max-width:700px}h1{font-size:1.4rem;margin:0 0 10px;color:#0f172a}h2{font-size:.95rem;margin:22px 0 8px;color:#0369a1}.step{padding:12px 14px;margin:8px 0;border-left:3px solid #38bdf8;background:#f8fafc;color:#334155}.tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#0369a1;background:#e0f2fe;padding:4px 10px;border-radius:999px;margin-bottom:12px}p{color:#475569}</style>
+</head><body><article class="learn-doc" data-module="living_psa"><div class="tag">Experiment guide</div>
+<h1>A risk model that stays awake</h1>
+<p>This board follows the simple cooling loop in Chen, Zhang and colleagues, Annals of Nuclear Energy 143 (2020) 107406. Two pumps, two heat exchangers, one surge tank. The loop stops if the tank fails, or both pumps fail, or both heat exchangers fail.</p>
+<h2>1. One tree, not a new tree for every arrangement</h2>
+<div class="step">Pump A has four failure modes: running, standby, failing to start, and being out for repair. The plant state turns the modes that cannot happen off. A running pump cannot have a standby failure. A pump that is out for repair is certain to be unavailable.</div>
+<h2>2. Age changes the next 24 hours</h2>
+<div class="step">The chance of failing during a 24 hour mission depends on how long the part has already been working. A young pump and a worn pump are not the same, even when both are running. Repair as good as new sets that age back to zero.</div>
+<h2>3. The 1440 hour story</h2>
+<div class="step"><strong>0 h.</strong> Pump A runs. Pump B rests. The tank leads the ranking, then the pumps, then the heat exchangers.</div>
+<div class="step"><strong>720 h.</strong> The pumps swap. The rested pump takes the run. The heat exchangers move above the pumps.</div>
+<div class="step"><strong>1008 h.</strong> Pump A fails and is isolated. The remaining pump jumps above the tank.</div>
+<div class="step"><strong>1080 h.</strong> Pump A is repaired as new and returns to rest. The tank leads again.</div>
+<h2>4. A late check</h2>
+<div class="step">A model that updates only every 120 hours sees the 1008 h failure at 1080 h, and does not see the repair until 1200 h. For those hours it keeps the risk high after the plant has already put the pump back.</div>
+</article></body></html>

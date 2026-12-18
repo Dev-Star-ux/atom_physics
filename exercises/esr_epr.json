@@ -1,0 +1,214 @@
+{
+  "moduleId": "esr_epr",
+  "title": "ESR / EPR — Electron Spin Resonance — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "EPR resonance condition (isotropic) is:",
+      "choices": [
+        "hf = $\\phi$",
+        "$\\lambda =$ h/p only",
+        "$h\\nu = g\\mu_BB$",
+        "E = $mc^{2}$"
+      ],
+      "answer": 2,
+      "explain": "Microwave quantum matches Zeeman splitting.",
+      "reason": "EPR resonance condition (isotropic) is:. The other choices contradict this law or belong to a different experiment. Only one statement is the one ESR / EPR — Electron Spin Resonance requires.",
+      "solution": "The required statement is: $h\\nu = g\\mu_BB$. Microwave quantum matches Zeeman splitting."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Hyperfine coupling splits EPR lines by spacing A in units of ____.",
+      "answer": "mT",
+      "accept": [
+        "mT",
+        "millitesla",
+        "gauss"
+      ],
+      "explain": "Teaching model uses mT for field splitting.",
+      "reason": "Hyperfine coupling splits EPR lines by spacing A in units of ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is mT. Teaching model uses mT for field splitting."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "One equivalent $I=\\frac{1}{2}$ nucleus gives how many hyperfine lines?",
+      "answer": 2,
+      "tolerance": 0,
+      "unit": "",
+      "explain": "2^n lines with n equivalent I=½ nuclei; n=1 ⇒ 2 lines.",
+      "reason": "One equivalent $I=\\frac{1}{2}$ nucleus gives how many hyperfine lines. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $2^n$ lines with n equivalent $I=\\frac{1}{2}$ nuclei; n=1 ⇒ 2 lines."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. EPR resonance condition (isotropic) is. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: hf = $\\phi$",
+        "The law requires: Microwave quantum matches Zeeman splitting.",
+        "The law requires: E = $mc^{2}$",
+        "The law requires: $\\lambda =$ h/p only"
+      ],
+      "answer": 1,
+      "explain": "Microwave quantum matches Zeeman splitting.",
+      "reason": "Harder follow-up. EPR resonance condition (isotropic) is. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one ESR / EPR — Electron Spin Resonance requires.",
+      "solution": "The law requires: Microwave quantum matches Zeeman splitting."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of ESR / EPR — Electron Spin Resonance?",
+      "choices": [
+        "That electron is accelerated into the first dynode and knocks out several secondary electrons (yield $\\delta$, which rises with inter-dynode voltage).",
+        "The electron does not radiate while on one orbit.",
+        "Unpaired electrons resonate when microwave energy $h\\nu$ matches the Zeeman splitting $g\\mu_BB$.",
+        "In air, $\\alpha$ particles lose energy (dE/dx) and straggle — peaks shift to lower energy and broaden."
+      ],
+      "answer": 2,
+      "explain": "Unpaired electrons resonate when microwave energy hν matches the Zeeman splitting gμ_BB.",
+      "reason": "The principle of ESR / EPR — Electron Spin Resonance is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Unpaired electrons resonate when microwave energy $h\\nu$ matches the Zeeman splitting $g\\mu_BB$."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to ESR / EPR — Electron Spin Resonance?",
+      "choices": [
+        "$q\\cdot(V/d) = m\\cdot g$ → q = $m\\cdot g\\cdot d /$ V $\\cdot$ q = $n\\cdot e$",
+        "i ( )/( t)=- $^22m ^2 x^2+V(x)$",
+        "Q = It n = (Q)/(zF) m = (I t M)/(zF)",
+        "$h\\nu =$ g $\\mu_B$ B $\\cdot \\Delta B_hf =$ A $\\cdot m_I \\cdot 2^{n}$ lines (n equiv. $I=\\frac{1}{2})$"
+      ],
+      "answer": 3,
+      "explain": "hν = g μ_B B · ΔB_hf = A · m_I · 2ⁿ lines (n equiv. I=½)",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one ESR / EPR — Electron Spin Resonance uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $h\\nu =$ g $\\mu_B$ B $\\cdot \\Delta B_hf =$ A $\\cdot m_I \\cdot 2^{n}$ lines (n equiv. $I=\\frac{1}{2})$. $h\\nu =$ g $\\mu_B$ B · $\\Delta B_hf =$ A · $m_I \\cdot 2^{n}$ lines (n equiv. $I=\\frac{1}{2})$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in ESR / EPR — Electron Spin Resonance?",
+      "choices": [
+        "Red arrows: U fission splits to medium A.",
+        "2D: absorption vs B with peak markers.",
+        "Gold marker = live point on the v or F curve.",
+        "Open U-238 → Show decay chain."
+      ],
+      "answer": 1,
+      "explain": "2D: absorption vs B with peak markers.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: 2D: absorption vs B with peak markers."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In ESR / EPR — Electron Spin Resonance, what does “g-factor” change?",
+      "choices": [
+        "More photons per second in Photons / Which-path modes; brighter fringes in Wave mode.",
+        "Faster gas flow means less time in the duct to drift onto a plate.",
+        "Landé g — 2.0023 for free electron; shifts with local environment.",
+        "Spin-lattice recovery — $M_z$ returns to $M_{0}$."
+      ],
+      "answer": 2,
+      "explain": "Landé g — 2.0023 for free electron; shifts with local environment.",
+      "reason": "In ESR / EPR — Electron Spin Resonance, what does “g-factor” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one ESR / EPR — Electron Spin Resonance requires.",
+      "solution": "The required statement is: Landé g — 2.0023 for free electron; shifts with local environment."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does ESR / EPR — Electron Spin Resonance actually require?",
+      "choices": [
+        "The law requires: $V_b$ is a function of the single variable $p\\cdot d$, not p or d individually.",
+        "Microwave quantum matches Zeeman splitting.",
+        "Radiation damping collapses orbits.",
+        "A cool gas removes the same wavelengths it emits."
+      ],
+      "answer": 1,
+      "explain": "Microwave quantum matches Zeeman splitting.",
+      "reason": "Which statement does ESR / EPR — Electron Spin Resonance actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one ESR / EPR — Electron Spin Resonance requires.",
+      "solution": "The required statement is: Microwave quantum matches Zeeman splitting."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches ESR / EPR — Electron Spin Resonance?",
+      "choices": [
+        "Sharp grounded rod: field concentration + preferred strike attachment + safe path to ground; rolling-sphere protection radius.",
+        "Dual 2D|3D EPR lab: Lorentzian/Gauss spectrum vs B, g-factor, hyperfine splitting A, linewidth.",
+        "Build your own experiment: drag sources, nuclei, fields, shields, and detectors — connect them, run locally, and let the AI explain what is happening.",
+        "AI measures h from $V_s$ vs f."
+      ],
+      "answer": 1,
+      "explain": "Dual 2D|3D EPR lab: Lorentzian/Gauss spectrum vs B, g-factor, hyperfine splitting A, linewidth.",
+      "reason": "Which description matches ESR / EPR — Electron Spin Resonance? The other choices contradict this law or belong to a different experiment. Only one statement is the one ESR / EPR — Electron Spin Resonance requires.",
+      "solution": "The required statement is: Dual 2D|3D EPR lab: Lorentzian/Gauss spectrum vs B, g-factor, hyperfine splitting A, linewidth."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does ESR / EPR — Electron Spin Resonance use the measured law?",
+      "choices": [
+        "Only the Planck curve matches the measured short-wavelength roll-off.",
+        "The AI receives noisy product measurements at different widths.",
+        "At resonance the field satisfies $h\\nu = g\\mu_BB$.",
+        "We feed the AI many magnetic-deflection measurements (each a bit noisy)."
+      ],
+      "answer": 2,
+      "explain": "At resonance the field satisfies hν = gμ_BB.",
+      "reason": "How does ESR / EPR — Electron Spin Resonance use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one ESR / EPR — Electron Spin Resonance requires.",
+      "solution": "The required statement is: At resonance the field satisfies $h\\nu = g\\mu_BB$."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in ESR / EPR — Electron Spin Resonance?",
+      "choices": [
+        "Electron ejected when a photon delivers enough energy to overcome the work function.",
+        "Sweep B until resonance — centre field gives g.",
+        "Converts the spinning shaft into electric power for the grid (the MW number you see).",
+        "Each allowed transition appears as a sharp coloured line at its wavelength."
+      ],
+      "answer": 1,
+      "explain": "Sweep B until resonance — centre field gives g.",
+      "reason": "Which detail is true in ESR / EPR — Electron Spin Resonance? The other choices contradict this law or belong to a different experiment. Only one statement is the one ESR / EPR — Electron Spin Resonance requires.",
+      "solution": "The required statement is: Sweep B until resonance — centre field gives g."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of ESR / EPR — Electron Spin Resonance make?",
+      "choices": [
+        "Each bright line is a photon emitted when the electron drops from level $n_{2}$ to $n_{1}$.",
+        "Beta spectra are continuous because the neutrino carries variable energy.",
+        "Hyperfine coupling to nuclei splits each line by A (mT).",
+        "Charge transferred is Q = It."
+      ],
+      "answer": 2,
+      "explain": "Hyperfine coupling to nuclei splits each line by A (mT).",
+      "reason": "The principle of ESR / EPR — Electron Spin Resonance is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Hyperfine coupling to nuclei splits each line by A (mT)."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab ESR / EPR — Electron Spin Resonance?",
+      "choices": [
+        "The newest electron is highlighted.",
+        "Shift is independent of initial wavelength.",
+        "Left: eigenvectors from matrix.",
+        "3D: spin precession in microwave cavity."
+      ],
+      "answer": 3,
+      "explain": "3D: spin precession in microwave cavity.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: 3D: spin precession in microwave cavity."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

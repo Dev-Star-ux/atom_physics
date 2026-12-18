@@ -1,0 +1,213 @@
+{
+  "moduleId": "numerical_methods",
+  "title": "ODE Integrators Compared — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Euler method on harmonic oscillator energy typically:",
+      "choices": [
+        "doubles every step",
+        "drifts upward or downward",
+        "is undefined",
+        "is exactly conserved"
+      ],
+      "answer": 1,
+      "explain": "Non-symplectic ⇒ energy drift.",
+      "reason": "Euler method on harmonic oscillator energy typically:. The other choices contradict this law or belong to a different experiment. Only one statement is the one ODE Integrators Compared requires.",
+      "solution": "The required statement is: drifts upward or downward. Non-symplectic ⇒ energy drift."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Leapfrog / Verlet is ____ (symplectic/non-symplectic).",
+      "answer": "symplectic",
+      "accept": [
+        "symplectic",
+        "symplectic-like"
+      ],
+      "explain": "Better long-term energy behaviour.",
+      "reason": "Leapfrog / Verlet is ____ (symplectic/non-symplectic). The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is symplectic. Better long-term energy behaviour."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If $\\omega=1$ and $\\Delta t=0.1$, one Euler step on x=1,v=0 gives $v\\approx$?",
+      "answer": -0.1,
+      "tolerance": 0.02,
+      "unit": "",
+      "explain": "v+=−ω²x·Δt = −0.1.",
+      "reason": "If $\\omega=1$ and $\\Delta t=0.1$, one Euler step on x=1,v=0 gives $v\\approx$. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $v+=-\\omega^{2}x\\cdot\\Delta t = -0.1.$ The value is -0.1."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Euler method on harmonic oscillator energy typically. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: doubles every step",
+        "The law requires: is exactly conserved",
+        "The law requires: Non-symplectic ⇒ energy drift.",
+        "The law requires: is undefined"
+      ],
+      "answer": 2,
+      "explain": "Non-symplectic ⇒ energy drift.",
+      "reason": "Harder follow-up. Euler method on harmonic oscillator energy typically. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one ODE Integrators Compared requires.",
+      "solution": "The law requires: Non-symplectic ⇒ energy drift."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of ODE Integrators Compared?",
+      "choices": [
+        "A real nuclear lab is a graph of emitters, matter, fields, and sensors.",
+        "Different finite-difference schemes trade accuracy vs stability.",
+        "The electron does not radiate while on one orbit.",
+        "The pattern is the fingerprint of the element."
+      ],
+      "answer": 1,
+      "explain": "Different finite-difference schemes trade accuracy vs stability.",
+      "reason": "The principle of ODE Integrators Compared is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Different finite-difference schemes trade accuracy vs stability."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in ODE Integrators Compared?",
+      "choices": [
+        "Green = photopeak $\\cdot$ orange band = Compton continuum $\\cdot$ pink = backscatter.",
+        "Time plot + phase-space spirals (Euler) vs closed loops (leapfrog).",
+        "Bottom plot is Einstein KE vs f.",
+        "Gold dot = your (m,n) on the curve."
+      ],
+      "answer": 1,
+      "explain": "Time plot + phase-space spirals (Euler) vs closed loops (leapfrog).",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Time plot + phase-space spirals (Euler) vs closed loops (leapfrog)."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In ODE Integrators Compared, what does “Frequency $\\omega$” change?",
+      "choices": [
+        "Initial envelope width $\\Delta x$. Narrower → larger $\\Delta k$.",
+        "Harmonic oscillator angular frequency.",
+        "Incident particle energy (teaching units).",
+        "About 1 tesla is a strong laboratory magnet. The drawing stretches the split so the three colours separate."
+      ],
+      "answer": 1,
+      "explain": "Harmonic oscillator angular frequency.",
+      "reason": "In ODE Integrators Compared, what does “Frequency $\\omega$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one ODE Integrators Compared requires.",
+      "solution": "The required statement is: Harmonic oscillator angular frequency."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does ODE Integrators Compared actually require?",
+      "choices": [
+        "in different 2p orbitals, with parallel spins",
+        "Raising T (since $W/k_BT$ sits in the exponent)",
+        "The curve peaks near $A\\approx56$ — most stable per nucleon.",
+        "Non-symplectic ⇒ energy drift."
+      ],
+      "answer": 3,
+      "explain": "Non-symplectic ⇒ energy drift.",
+      "reason": "Which statement does ODE Integrators Compared actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one ODE Integrators Compared requires.",
+      "solution": "The required statement is: Non-symplectic ⇒ energy drift."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches ODE Integrators Compared?",
+      "choices": [
+        "Offline nuclear-aware periodic table — isotopes, half-lives, spins, binding energies, and decay chains.",
+        "Euler vs leapfrog vs RK4 on harmonic oscillator — energy drift.",
+        "Balmer, Lyman, and Paschen series follow $1/\\lambda = R_H(1/n_{1}^{2} - 1/n_{2}^{2})$.",
+        "Balance a four-arm resistor bridge (R1, R2, R3, Rx) with a galvanometer null to measure an unknown resistance precisely."
+      ],
+      "answer": 1,
+      "explain": "Euler vs leapfrog vs RK4 on harmonic oscillator — energy drift.",
+      "reason": "Which description matches ODE Integrators Compared? The other choices contradict this law or belong to a different experiment. Only one statement is the one ODE Integrators Compared requires.",
+      "solution": "The required statement is: Euler vs leapfrog vs RK4 on harmonic oscillator — energy drift."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of ODE Integrators Compared make?",
+      "choices": [
+        "Any periodic function can be expanded in sin/cos harmonics.",
+        "Symplectic leapfrog preserves energy better than Euler.",
+        "So the $K\\alpha$ frequency follows $\\sqrt{f} \\propto (Z-1)$.",
+        "Einstein's photon model: each photon carries energy $h\\nu$ and can free at most one electron."
+      ],
+      "answer": 1,
+      "explain": "Symplectic leapfrog preserves energy better than Euler.",
+      "reason": "The principle of ODE Integrators Compared is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Symplectic leapfrog preserves energy better than Euler."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "In ODE Integrators Compared, what does “Time step $\\Delta t$” change?",
+      "choices": [
+        "Blackbody temperature in kelvin (Sun $\\approx 5800$ K).",
+        "Oscillation rate of the source.",
+        "Larger steps show Euler energy drift more clearly.",
+        "Target for the generator. In 2D, match the green power line to this yellow demand."
+      ],
+      "answer": 2,
+      "explain": "Larger steps show Euler energy drift more clearly.",
+      "reason": "In ODE Integrators Compared, what does “Time step $\\Delta t$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one ODE Integrators Compared requires.",
+      "solution": "The required statement is: Larger steps show Euler energy drift more clearly."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits ODE Integrators Compared?",
+      "choices": [
+        "One tank is shared. Either pump can cover for the other, so the tank leads until a pump is lost.",
+        "Historical peak ~50° at ~54 V.",
+        "Better long-term energy behaviour.",
+        "The law requires: Photocells and detectors rely on photoemission / photoconduction."
+      ],
+      "answer": 2,
+      "explain": "Better long-term energy behaviour.",
+      "reason": "Which full statement fits ODE Integrators Compared? The other choices contradict this law or belong to a different experiment. Only one statement is the one ODE Integrators Compared requires.",
+      "solution": "The required statement is: Better long-term energy behaviour."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "In ODE Integrators Compared, what does “Initial x” change?",
+      "choices": [
+        "Rotates the Bloch arrow around z — phase until you interfere.",
+        "100-10,000 nuclei. Above ~400, the grid shows a subsample; the count is still fully probabilistic.",
+        "Animation clock (seconds). Physical half-life is shown below — e.g. C-14 is 5,730 years.",
+        "Starting displacement $(v_{0} = 0)$."
+      ],
+      "answer": 3,
+      "explain": "Starting displacement (v₀ = 0).",
+      "reason": "In ODE Integrators Compared, what does “Initial x” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one ODE Integrators Compared requires.",
+      "solution": "The required statement is: Starting displacement $(v_{0} = 0)$."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these is the law used in ODE Integrators Compared?",
+      "choices": [
+        "The law requires: Z = 92 protons. A = 238 or 235 labels isotopes.",
+        "A spark is a brief, transient breakdown event that self-extinguishes once the capacitor/charge source discharges; glow and arc discharges are continuously sustained by the circuit.",
+        "The law requires: Non-symplectic ⇒ energy drift.",
+        "Equal orbitals are filled singly, with the same spin, before any pair is made."
+      ],
+      "answer": 2,
+      "explain": "The law requires: Non-symplectic ⇒ energy drift.",
+      "reason": "Which of these is the law used in ODE Integrators Compared? The other choices contradict this law or belong to a different experiment. Only one statement is the one ODE Integrators Compared requires.",
+      "solution": "The law requires: Non-symplectic ⇒ energy drift."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

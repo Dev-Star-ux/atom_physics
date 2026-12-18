@@ -1,0 +1,230 @@
+{
+  "moduleId": "pet_coincidence",
+  "title": "PET 511 keV Coincidence — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "PET coincidence detects:",
+      "choices": [
+        "radio waves",
+        "alpha pairs",
+        "only single 140 keV $\\gamma$",
+        "two 511 keV $\\gamma$ rays from $e^{+}e^{-}$ annihilation"
+      ],
+      "answer": 3,
+      "explain": "β⁺ annihilates with e⁻ → two back-to-back 511 keV photons.",
+      "reason": "PET coincidence detects:. The other choices contradict this law or belong to a different experiment. Only one statement is the one PET 511 keV Coincidence requires.",
+      "solution": "The required statement is: two 511 keV $\\gamma$ rays from $e^{+}e^{-}$ annihilation. $\\beta^{+}$ annihilates with $e^{-}$ → two back-to-back 511 keV photons."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Random coincidences grow with a wider coincidence ____.",
+      "answer": "window",
+      "accept": [
+        "window",
+        "time window",
+        "τ",
+        "tau"
+      ],
+      "explain": "Randoms ∝ singles² × window width.",
+      "reason": "Random coincidences grow with a wider coincidence ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is window. Randoms $\\propto singles^{2} \\times$ window width."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "A common PET tracer for metabolism imaging is:",
+      "choices": [
+        "Am-241",
+        "Pu-239",
+        "FDG $(^{18}F)$",
+        "$BF_{3}$ gas"
+      ],
+      "answer": 2,
+      "explain": "Fluorodeoxyglucose labeled with ¹⁸F is widely used.",
+      "reason": "A common PET tracer for metabolism imaging is:. The other choices contradict this law or belong to a different experiment. Only one statement is the one PET 511 keV Coincidence requires.",
+      "solution": "The required statement is: FDG $(^{18}F)$. Fluorodeoxyglucose labeled with $^{18}F$ is widely used."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "If true = 800 /s and random = 200 /s (ignore scatter), true fraction % is?",
+      "answer": 80,
+      "tolerance": 2,
+      "unit": "%",
+      "explain": "800/(800+200)=0.8 → 80%.",
+      "reason": "If true = 800 /s and random = 200 /s (ignore scatter), true fraction % is. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. 800/(800+200)=0.8 → 80%."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. PET coincidence detects. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: radio waves",
+        "The law requires: $\\beta^{+}$ annihilates with $e^{-}$ → two back-to-back 511 keV photons.",
+        "The law requires: only single 140 keV $\\gamma$",
+        "The law requires: alpha pairs"
+      ],
+      "answer": 1,
+      "explain": "β⁺ annihilates with e⁻ → two back-to-back 511 keV photons.",
+      "reason": "Harder follow-up. PET coincidence detects. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one PET 511 keV Coincidence requires.",
+      "solution": "The law requires: $\\beta^{+}$ annihilates with $e^{-}$ → two back-to-back 511 keV photons."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of PET 511 keV Coincidence?",
+      "choices": [
+        "When an electron's kinetic energy reaches the first excitation energy $E_{0}$, inelastic collisions drain energy and fewer electrons arrive — a dip in current.",
+        "A rare sharp kink is a close encounter with a tiny nucleus.",
+        "A positron annihilates with an electron producing two 511 keV photons ~180° apart.",
+        "Same idea as Lab Canvas shielding."
+      ],
+      "answer": 2,
+      "explain": "A positron annihilates with an electron producing two 511 keV photons ~180° apart.",
+      "reason": "The principle of PET 511 keV Coincidence is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A positron annihilates with an electron producing two 511 keV photons ~180° apart."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in PET 511 keV Coincidence?",
+      "choices": [
+        "Right = quantum (circuit, Bloch, amplitudes, cryostat, histogram).",
+        "Bars: true / scatter / random rates vs activity and window.",
+        "Bottom plot is Einstein KE vs f.",
+        "Energy view: flat bars vs proportional rising bars."
+      ],
+      "answer": 1,
+      "explain": "Bars: true / scatter / random rates vs activity and window.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Bars: true / scatter / random rates vs activity and window."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In PET 511 keV Coincidence, what does “Activity” change?",
+      "choices": [
+        "Larger orbit → slower period (Kepler-like).",
+        "Higher activity raises trues and (faster) randoms.",
+        "More air → more energy loss and straggling (teaching model).",
+        "Sets a single energy eigenstate (clears other amplitudes)."
+      ],
+      "answer": 1,
+      "explain": "Higher activity raises trues and (faster) randoms.",
+      "reason": "In PET 511 keV Coincidence, what does “Activity” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one PET 511 keV Coincidence requires.",
+      "solution": "The required statement is: Higher activity raises trues and (faster) randoms."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does PET 511 keV Coincidence actually require?",
+      "choices": [
+        "The law requires: L = $n\\hbar = nh/(2\\pi)$.",
+        "Steam generator: heat exchanger; fluids do not mix.",
+        "two 511 keV $\\gamma$ rays from $e^{+}e^{-}$ annihilation",
+        "The law requires: Control rods are neutron absorbers; more insertion → lower reactivity → lower power."
+      ],
+      "answer": 2,
+      "explain": "two 511 keV γ rays from e⁺e⁻ annihilation",
+      "reason": "Which statement does PET 511 keV Coincidence actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one PET 511 keV Coincidence requires.",
+      "solution": "The required statement is: two 511 keV $\\gamma$ rays from $e^{+}e^{-}$ annihilation."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches PET 511 keV Coincidence?",
+      "choices": [
+        "Clear status row; AI recovers a gate angle.",
+        "Source → shield → detector: $\\alpha/\\beta/\\gamma/n$ attenuation by lead, concrete, water, borated poly; live $I/I_{0}$ curve.",
+        "Deflect an electron beam with electric and magnetic fields, and let an AI measure the electron's charge-to-mass ratio e/m.",
+        "$\\beta^{+}$ annihilation → two back-to-back 511 keV $\\gamma$; true vs scatter vs random coincidences; link to FDG imaging."
+      ],
+      "answer": 3,
+      "explain": "β⁺ annihilation → two back-to-back 511 keV γ; true vs scatter vs random coincidences; link to FDG imaging.",
+      "reason": "Which description matches PET 511 keV Coincidence? The other choices contradict this law or belong to a different experiment. Only one statement is the one PET 511 keV Coincidence requires.",
+      "solution": "The required statement is: $\\beta^{+}$ annihilation → two back-to-back 511 keV $\\gamma$; true vs scatter vs random coincidences; link to FDG imaging."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of PET 511 keV Coincidence make?",
+      "choices": [
+        "This plotter mirrors MatterWaveX: choose particle, velocity or kinetic energy, non-relativistic or relativistic.",
+        "An orbital holds at most two electrons, and those two must have opposite spins.",
+        "PET accepts events when both detectors fire within a coincidence window.",
+        "Neutrons are neutral and leave little direct ionization."
+      ],
+      "answer": 2,
+      "explain": "PET accepts events when both detectors fire within a coincidence window.",
+      "reason": "The principle of PET 511 keV Coincidence is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: PET accepts events when both detectors fire within a coincidence window."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "In PET 511 keV Coincidence, what does “Coincidence window” change?",
+      "choices": [
+        "DEP force scales with the cube of particle radius.",
+        "Hotter filament → bluer peak in the rainbow.",
+        "Wider $\\tau$ accepts more randoms.",
+        "Electric field between the plates — deflects the beam up."
+      ],
+      "answer": 2,
+      "explain": "Wider τ accepts more randoms.",
+      "reason": "In PET 511 keV Coincidence, what does “Coincidence window” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one PET 511 keV Coincidence requires.",
+      "solution": "The required statement is: Wider $\\tau$ accepts more randoms."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits PET 511 keV Coincidence?",
+      "choices": [
+        "The law requires: Rutherford-Bohr era “solar system” picture of the atom.",
+        "$\\beta^{+}$ annihilates with $e^{-}$ → two back-to-back 511 keV photons.",
+        "589.0 nm and 589.6 nm. The split is inside the atom.",
+        "The law requires: Chain terminates at lead-206 after many $\\alpha$ and $\\beta$ steps."
+      ],
+      "answer": 1,
+      "explain": "β⁺ annihilates with e⁻ → two back-to-back 511 keV photons.",
+      "reason": "Which full statement fits PET 511 keV Coincidence? The other choices contradict this law or belong to a different experiment. Only one statement is the one PET 511 keV Coincidence requires.",
+      "solution": "The required statement is: $\\beta^{+}$ annihilates with $e^{-}$ → two back-to-back 511 keV photons."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these does the principle of PET 511 keV Coincidence require?",
+      "choices": [
+        "Each time a shell fills, the next electron opens a new shell and the outer pattern starts over — the periods of the table.",
+        "The Fourier transform maps time ↔ frequency.",
+        "Paschen’s law says the breakdown voltage $V_b$ depends only on the product $p\\cdot d (pressure \\times$ gap).",
+        "True coincidences map the line of response; scatter and randoms add noise."
+      ],
+      "answer": 3,
+      "explain": "True coincidences map the line of response; scatter and randoms add noise.",
+      "reason": "The principle of PET 511 keV Coincidence is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: True coincidences map the line of response; scatter and randoms add noise."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In PET 511 keV Coincidence, what does “Geometric acceptance” change?",
+      "choices": [
+        "Gain compounds as G = $\\delta^{n} (scene$ shows a representative cascade).",
+        "Teaching stand-in for solid-angle / ring coverage.",
+        "The uniform field approaching the cage from outside.",
+        "How fast the packet spreads while propagating."
+      ],
+      "answer": 1,
+      "explain": "Teaching stand-in for solid-angle / ring coverage.",
+      "reason": "In PET 511 keV Coincidence, what does “Geometric acceptance” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one PET 511 keV Coincidence requires.",
+      "solution": "The required statement is: Teaching stand-in for solid-angle / ring coverage."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

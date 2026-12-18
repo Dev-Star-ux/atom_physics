@@ -1,0 +1,233 @@
+{
+  "moduleId": "pauli_periodicity",
+  "title": "Pauli Principle and Periodicity — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "The Pauli principle says an orbital can hold",
+      "choices": [
+        "any number of electrons with the same spin",
+        "two electrons only if their spins are opposite",
+        "one electron, and never a second",
+        "two electrons only if their spins are the same"
+      ],
+      "answer": 1,
+      "explain": "One orbital holds at most two electrons, and those two must have opposite spins.",
+      "reason": "The Pauli principle says an orbital can hold. The other choices contradict this law or belong to a different experiment. Only one statement is the one Pauli Principle and Periodicity requires.",
+      "solution": "The required statement is: two electrons only if their spins are opposite. One orbital holds at most two electrons, and those two must have opposite spins."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "Hund's rule for the carbon $2p^{2}$ subshell puts the two electrons",
+      "choices": [
+        "in the same orbital with the same spin",
+        "in different 2p orbitals, with parallel spins",
+        "both in 2s",
+        "paired in the first 2p orbital"
+      ],
+      "answer": 1,
+      "explain": "Equal orbitals are filled singly, with the same spin, before any pair is made.",
+      "reason": "Hund's rule for the carbon $2p^{2}$ subshell puts the two electrons. The other choices contradict this law or belong to a different experiment. Only one statement is the one Pauli Principle and Periodicity requires.",
+      "solution": "The required statement is: in different 2p orbitals, with parallel spins. Equal orbitals are filled singly, with the same spin, before any pair is made."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "Sodium sits under lithium because both atoms",
+      "choices": [
+        "have a full 2p shell",
+        "are noble gases",
+        "have one outer electron",
+        "have the same number of neutrons"
+      ],
+      "answer": 2,
+      "explain": "The outer shell repeats down a group. Li and Na are both one electron past a noble gas.",
+      "reason": "Sodium sits under lithium because both atoms. The other choices contradict this law or belong to a different experiment. Only one statement is the one Pauli Principle and Periodicity requires.",
+      "solution": "The required statement is: have one outer electron. The outer shell repeats down a group. Li and Na are both one electron past a noble gas."
+    },
+    {
+      "id": "q4",
+      "type": "blank",
+      "prompt": "A closed shell (He, Ne, Ar, Kr) means the next electron starts a new ____.",
+      "answer": "period",
+      "accept": [
+        "period",
+        "shell",
+        "row"
+      ],
+      "explain": "After a noble gas, the next electron opens the next period of the table.",
+      "reason": "A closed shell (He, Ne, Ar, Kr) means the next electron starts a new ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is period. After a noble gas, the next electron opens the next period of the table."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. The Pauli principle says an orbital can hold. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: one electron, and never a second",
+        "The law requires: One orbital holds at most two electrons, and those two must have opposite spins.",
+        "The law requires: two electrons only if their spins are the same",
+        "The law requires: any number of electrons with the same spin"
+      ],
+      "answer": 1,
+      "explain": "One orbital holds at most two electrons, and those two must have opposite spins.",
+      "reason": "Harder follow-up. The Pauli principle says an orbital can hold. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Pauli Principle and Periodicity requires.",
+      "solution": "The law requires: One orbital holds at most two electrons, and those two must have opposite spins."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Pauli Principle and Periodicity of Atoms?",
+      "choices": [
+        "Electrons at eV energies have atomic-sized $\\lambda$ — the basis of diffraction and electron microscopy.",
+        "Light is neither purely wave nor purely particle.",
+        "Thomson tuned the two forces to cancel — a straight beam means the electric and magnetic pushes are equal, which fixes the speed.",
+        "An orbital holds at most two electrons, and those two must have opposite spins."
+      ],
+      "answer": 3,
+      "explain": "An orbital holds at most two electrons, and those two must have opposite spins.",
+      "reason": "The principle of Pauli Principle and Periodicity is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: An orbital holds at most two electrons, and those two must have opposite spins."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Pauli Principle and Periodicity of Atoms?",
+      "choices": [
+        "Which-path: red detectors → two clumps, no fringes.",
+        "Step through atomic number, or click a cell in the table.",
+        "Look for gold-marked U / Pu / Th / Ra (decay series).",
+        "Shift is independent of initial wavelength."
+      ],
+      "answer": 1,
+      "explain": "Step through atomic number, or click a cell in the table.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Step through atomic number, or click a cell in the table."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Pauli Principle and Periodicity of Atoms, what does “Atomic number Z” change?",
+      "choices": [
+        "Electron energy rises with V. Dips appear when KE crosses $n\\cdot E_{0}$.",
+        "Strength of the oscillating point source.",
+        "How fast the packet spreads while propagating.",
+        "Z is the number of electrons in the neutral atom. Hydrogen is 1. Krypton is 36."
+      ],
+      "answer": 3,
+      "explain": "Z is the number of electrons in the neutral atom. Hydrogen is 1. Krypton is 36.",
+      "reason": "In Pauli Principle and Periodicity of Atoms, what does “Atomic number Z” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Pauli Principle and Periodicity requires.",
+      "solution": "The required statement is: Z is the number of electrons in the neutral atom. Hydrogen is 1. Krypton is 36."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Pauli Principle and Periodicity of Atoms actually require?",
+      "choices": [
+        "589.0 nm and 589.6 nm. The split is inside the atom.",
+        "two electrons only if their spins are opposite",
+        "$\\Delta V = 800$ V - 120 V = 680 V, the potential difference that drives toner onto the discharged pixels.",
+        "t = $(1e6)(10e-9)\\cdot ln(600/300) = (1e-2)\\cdot ln(2) \\approx 0.01\\cdot0.693 = 0.00693$ s = 6.93 ms. (Note: $R\\cdot C = 1e-2$ s, so t $\\approx 6.93$ ms.)"
+      ],
+      "answer": 1,
+      "explain": "two electrons only if their spins are opposite",
+      "reason": "Which statement does Pauli Principle and Periodicity of Atoms actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Pauli Principle and Periodicity requires.",
+      "solution": "The required statement is: two electrons only if their spins are opposite."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Pauli Principle and Periodicity of Atoms?",
+      "choices": [
+        "Current dips at $E_{0}, 2E_{0}, 3E_{0}$ prove atomic energy levels are quantized — let an AI discover $E_{0}$.",
+        "Add electrons one at a time.",
+        "Look closer and it is two lines, a fraction of a nanometre apart.",
+        "Overlay MCA spectra for the same $\\gamma$ source — sharp HPGe peaks (~0.2%) vs broad NaI (~7%), FWHM and R = FWHM/E."
+      ],
+      "answer": 1,
+      "explain": "Add electrons one at a time.",
+      "reason": "Which description matches Pauli Principle and Periodicity of Atoms? The other choices contradict this law or belong to a different experiment. Only one statement is the one Pauli Principle and Periodicity requires.",
+      "solution": "The required statement is: Add electrons one at a time."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Pauli Principle and Periodicity of Atoms make?",
+      "choices": [
+        "The energy diagram and spectrum strip are linked.",
+        "That is the Pauli principle.",
+        "A real nuclear lab is a graph of emitters, matter, fields, and sensors.",
+        "Full absorption → photopeak."
+      ],
+      "answer": 1,
+      "explain": "That is the Pauli principle.",
+      "reason": "The principle of Pauli Principle and Periodicity is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: That is the Pauli principle."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Pauli Principle and Periodicity of Atoms?",
+      "choices": [
+        "The top strip is what a simple spectroscope shows.",
+        "The newest electron is highlighted.",
+        "Purple lines = annihilation $\\gamma$ pair.",
+        "3D: tube view of the same physics."
+      ],
+      "answer": 1,
+      "explain": "The newest electron is highlighted.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: The newest electron is highlighted."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Pauli Principle and Periodicity of Atoms?",
+      "choices": [
+        "The law requires: N across, Z vertical — each cell is one (Z, N) nuclide.",
+        "Destructive interference ⇒ zero.",
+        "One orbital holds at most two electrons, and those two must have opposite spins.",
+        "The law requires: Flux $\\propto 1/r^{2}$ → rate $\\propto 1/r^{2}$."
+      ],
+      "answer": 2,
+      "explain": "One orbital holds at most two electrons, and those two must have opposite spins.",
+      "reason": "Which full statement fits Pauli Principle and Periodicity of Atoms? The other choices contradict this law or belong to a different experiment. Only one statement is the one Pauli Principle and Periodicity requires.",
+      "solution": "The required statement is: One orbital holds at most two electrons, and those two must have opposite spins."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which picture fits Pauli Principle and Periodicity of Atoms?",
+      "choices": [
+        "One photon can eject one photoelectron — let an AI discover hc.",
+        "Balmer, Lyman, and Paschen series follow $1/\\lambda = R_H(1/n_{1}^{2} - 1/n_{2}^{2})$.",
+        "Watch Hund's rule spread them with parallel spins, the Pauli principle pair the rest with opposite spins, and the same outer shell repeat down the periodic table.",
+        "FDTD simulation of $\\partial^{2}u/\\partial t^{2}=c^{2}\\nabla^{2}u$ — sources, barriers, slits."
+      ],
+      "answer": 2,
+      "explain": "Watch Hund's rule spread them with parallel spins, the Pauli principle pair the rest with opposite spins, and the same outer shell repeat down the periodic table.",
+      "reason": "Which picture fits Pauli Principle and Periodicity of Atoms? The other choices contradict this law or belong to a different experiment. Only one statement is the one Pauli Principle and Periodicity requires.",
+      "solution": "The required statement is: Watch Hund's rule spread them with parallel spins, the Pauli principle pair the rest with opposite spins, and the same outer shell repeat down the periodic table."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Pauli Principle and Periodicity of Atoms require?",
+      "choices": [
+        "High-viscosity polymer solutions resist breakup; the jet whips and stretches into a nanofiber (electrospinning).",
+        "Hard walls at the edges keep the particle in 0 < x < 1.",
+        "In a subshell of equal orbitals (the three 2p boxes, or the five 3d boxes), electrons occupy different orbitals with the same spin before any orbital gets a pair.",
+        "An ESP cleans gas in three steps."
+      ],
+      "answer": 2,
+      "explain": "In a subshell of equal orbitals (the three 2p boxes, or the five 3d boxes), electrons occupy different orbitals with the same spin before any orbital gets a pair.",
+      "reason": "The principle of Pauli Principle and Periodicity is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: In a subshell of equal orbitals (the three 2p boxes, or the five 3d boxes), electrons occupy different orbitals with the same spin before any orbital gets a pair."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

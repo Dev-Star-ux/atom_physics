@@ -1,0 +1,214 @@
+{
+  "moduleId": "quantum_tunneling",
+  "title": "Barrier Tunneling — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Tunneling transmission through a high wide barrier typically:",
+      "choices": [
+        "increases with width",
+        "is independent of E",
+        "decreases exponentially with width",
+        "always equals 1"
+      ],
+      "answer": 2,
+      "explain": "T∝e^{-2κa} for E<V₀.",
+      "reason": "Tunneling transmission through a high wide barrier typically:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Barrier Tunneling requires.",
+      "solution": "The required statement is: decreases exponentially with width. $T\\propto e^{-2\\kappa a}$ for E<$V_{0}$."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "When E < $V_{0}$ inside a barrier, $\\psi$ ____ exponentially.",
+      "answer": "decays",
+      "accept": [
+        "decays",
+        "decreases",
+        "falls off"
+      ],
+      "explain": "Evanescent wave in classically forbidden region.",
+      "reason": "When E < $V_{0}$ inside a barrier, $\\psi$ ____ exponentially. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is decays. Evanescent wave in classically forbidden region."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If T drops by factor $e^{-2}$ when width doubles (teaching), T(a=2)/T(a=1) $\\approx$?",
+      "answer": 0.135,
+      "tolerance": 0.02,
+      "unit": "",
+      "explain": "e^{-2}≈0.135.",
+      "reason": "If T drops by factor $e^{-2}$ when width doubles (teaching), T(a=2)/T(a=1) $\\approx$. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $e^{-2}\\approx0.135.$"
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Tunneling transmission through a high wide barrier typically. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: increases with width",
+        "The law requires: is independent of E",
+        "The law requires: always equals 1",
+        "The law requires: $T\\propto e^{-2\\kappa a}$ for E<$V_{0}$."
+      ],
+      "answer": 3,
+      "explain": "T∝e^{-2κa} for E<V₀.",
+      "reason": "Harder follow-up. Tunneling transmission through a high wide barrier typically. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Barrier Tunneling requires.",
+      "solution": "The law requires: $T\\propto e^{-2\\kappa a}$ for E<$V_{0}$."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Barrier Tunneling?",
+      "choices": [
+        "The Planck spectrum matches experiment; as h → 0 it collapses to the divergent Rayleigh-Jeans curve.",
+        "The free-induction decay (FID) is what NMR detects — MRI images encode spatial variation of these rates.",
+        "Classically forbidden regions allow small but nonzero $\\psi$ inside barriers.",
+        "Power P = VI is still large because I is large."
+      ],
+      "answer": 2,
+      "explain": "Classically forbidden regions allow small but nonzero ψ inside barriers.",
+      "reason": "The principle of Barrier Tunneling is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Classically forbidden regions allow small but nonzero $\\psi$ inside barriers."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Barrier Tunneling?",
+      "choices": [
+        "Below the nozzle: droplet fan (spray) or whipping fiber (spin).",
+        "The dashed curve is a check every 120 hours.",
+        "The sentence under the cards gives the real size.",
+        "Left: $\\psi$ oscillates in wells, decays in barrier."
+      ],
+      "answer": 3,
+      "explain": "Left: ψ oscillates in wells, decays in barrier.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Left: $\\psi$ oscillates in wells, decays in barrier."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Barrier Tunneling, what does “Energy E” change?",
+      "choices": [
+        "100-10,000 nuclei. Above ~400, the grid shows a subsample; the count is still fully probabilistic.",
+        "Incident particle energy (teaching units).",
+        "About 1 tesla is a strong laboratory magnet. The drawing stretches the split so the three colours separate.",
+        "Energy eigenstate $\\psi_{n}$ of the harmonic oscillator."
+      ],
+      "answer": 1,
+      "explain": "Incident particle energy (teaching units).",
+      "reason": "In Barrier Tunneling, what does “Energy E” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Barrier Tunneling requires.",
+      "solution": "The required statement is: Incident particle energy (teaching units)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Barrier Tunneling actually require?",
+      "choices": [
+        "Thomson measured e/m $\\approx 1.76\\times10^{11}$ C/kg.",
+        "The law requires: Rutherford-Bohr era “solar system” picture of the atom.",
+        "decreases exponentially with width",
+        "energy is shared with a neutrino"
+      ],
+      "answer": 2,
+      "explain": "decreases exponentially with width",
+      "reason": "Which statement does Barrier Tunneling actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Barrier Tunneling requires.",
+      "solution": "The required statement is: decreases exponentially with width."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Barrier Tunneling?",
+      "choices": [
+        "Their charges are all multiples of one quantum — let an AI discover the elementary charge e.",
+        "Rectangular barrier — $\\psi(x)$ and transmission T(E).",
+        "AI recovers g from resonance field $B_{0}$.",
+        "Fast fission neutrons slow in graphite or water; thermal cross-section on U-235 peaks near 0.025 eV."
+      ],
+      "answer": 1,
+      "explain": "Rectangular barrier — ψ(x) and transmission T(E).",
+      "reason": "Which description matches Barrier Tunneling? The other choices contradict this law or belong to a different experiment. Only one statement is the one Barrier Tunneling requires.",
+      "solution": "The required statement is: Rectangular barrier — $\\psi(x)$ and transmission T(E)."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Barrier Tunneling make?",
+      "choices": [
+        "Rutherford's nuclear model places electrons in classical orbits, but electrodynamics predicts radiative collapse, continuous emission spectra, and no preferred orbit size — all…",
+        "A classroom diffusion cloud chamber has a cold black plate and alcohol vapour.",
+        "Endothermic channels need enough beam energy to pass threshold.",
+        "Transmission drops exponentially with barrier width."
+      ],
+      "answer": 3,
+      "explain": "Transmission drops exponentially with barrier width.",
+      "reason": "The principle of Barrier Tunneling is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Transmission drops exponentially with barrier width."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "In Barrier Tunneling, what does “Barrier height $V_{0}$” change?",
+      "choices": [
+        "Heavier nuclei scatter more often.",
+        "Rectangular barrier potential height.",
+        "Depolarizing-style shrink of the Bloch vector — fragile quantum states.",
+        "Higher activity raises trues and (faster) randoms."
+      ],
+      "answer": 1,
+      "explain": "Rectangular barrier potential height.",
+      "reason": "In Barrier Tunneling, what does “Barrier height $V_{0}$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Barrier Tunneling requires.",
+      "solution": "The required statement is: Rectangular barrier potential height."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Barrier Tunneling?",
+      "choices": [
+        "The negative glow (bright, near cathode) and positive column (long, dim, extends to anode) are luminous regions; dark spaces (Crookes, Faraday) are where electrons accelerate…",
+        "Evanescent wave in classically forbidden region.",
+        "It absorbs incident photons and ejects photoelectrons via the photoelectric effect",
+        "Mobile free charges move to the surface and rearrange until the net field inside the conductor (and any cavity it encloses) is zero — that is what 'electrostatic equilibrium'…"
+      ],
+      "answer": 1,
+      "explain": "Evanescent wave in classically forbidden region.",
+      "reason": "Which full statement fits Barrier Tunneling? The other choices contradict this law or belong to a different experiment. Only one statement is the one Barrier Tunneling requires.",
+      "solution": "The required statement is: Evanescent wave in classically forbidden region."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "In Barrier Tunneling, what does “Barrier width a” change?",
+      "choices": [
+        "Hotter → brighter, peak shifts to shorter $\\lambda$.",
+        "Height of the rod tip above the structure's peak.",
+        "Filter the handbook or jump to a section.",
+        "Width of the classically forbidden region."
+      ],
+      "answer": 3,
+      "explain": "Width of the classically forbidden region.",
+      "reason": "In Barrier Tunneling, what does “Barrier width a” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Barrier Tunneling requires.",
+      "solution": "The required statement is: Width of the classically forbidden region."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Barrier Tunneling?",
+      "choices": [
+        "Thomson measured e/m $\\approx 1.76\\times10^{11}$ C/kg.",
+        "reduce leakage current / noise for good resolution",
+        "The law requires: $T\\propto e^-2\\kappa a$ for E<$V_{0}$.",
+        "$R_p = sqrt(r_s^{2} - (r_s - h)^{2})$ grows monotonically with h for h $\\le r_s$, then simplifies to $R_p \\approx r_s$ once h $\\ge r_s$."
+      ],
+      "answer": 2,
+      "explain": "The law requires: T∝e^-2κa for E<V₀.",
+      "reason": "Which of these is the law used in Barrier Tunneling? The other choices contradict this law or belong to a different experiment. Only one statement is the one Barrier Tunneling requires.",
+      "solution": "The law requires: $T\\propto e^-2\\kappa a$ for E<$V_{0}$."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

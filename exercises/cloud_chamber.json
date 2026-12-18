@@ -1,0 +1,215 @@
+{
+  "moduleId": "cloud_chamber",
+  "title": "Cloud Chamber — Alpha Tracks — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "A cloud chamber makes ionizing tracks visible as:",
+      "choices": [
+        "sound waves",
+        "X-ray shadows",
+        "condensation trails",
+        "magnetic domains"
+      ],
+      "answer": 2,
+      "explain": "Supersaturated vapor condenses along ion trails.",
+      "reason": "A cloud chamber makes ionizing tracks visible as:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Cloud Chamber — Alpha Tracks requires.",
+      "solution": "The required statement is: condensation trails. Supersaturated vapor condenses along ion trails."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Charged particles leave ____ trails in a cloud chamber.",
+      "answer": "ionization",
+      "accept": [
+        "ionization",
+        "ion",
+        "ionising",
+        "ionizing"
+      ],
+      "explain": "Ions seed droplet formation.",
+      "reason": "Charged particles leave ____ trails in a cloud chamber. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is ionization. Ions seed droplet formation."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If a particle creates 1000 ion pairs/cm and travels 5 cm, how many ion pairs (order of magnitude count)?",
+      "answer": 5000,
+      "tolerance": 1,
+      "unit": "",
+      "explain": "1000 × 5 = 5000.",
+      "reason": "If a particle creates 1000 ion pairs/cm and travels 5 cm, how many ion pairs (order of magnitude count). Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. 1000 $\\times 5 = 5000.$"
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. A cloud chamber makes ionizing tracks visible as. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: sound waves",
+        "The law requires: Supersaturated vapor condenses along ion trails.",
+        "The law requires: X-ray shadows",
+        "The law requires: magnetic domains"
+      ],
+      "answer": 1,
+      "explain": "Supersaturated vapor condenses along ion trails.",
+      "reason": "Harder follow-up. A cloud chamber makes ionizing tracks visible as. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Cloud Chamber — Alpha Tracks requires.",
+      "solution": "The law requires: Supersaturated vapor condenses along ion trails."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Cloud Chamber — Alpha Tracks?",
+      "choices": [
+        "If those neutrons cause more fissions, you get a chain reaction.",
+        "A classroom diffusion cloud chamber has a cold black plate and alcohol vapour.",
+        "Sturm-Liouville problems yield orthogonal eigenmodes on strings.",
+        "They label atomic orbital angular patterns."
+      ],
+      "answer": 1,
+      "explain": "A classroom diffusion cloud chamber has a cold black plate and alcohol vapour.",
+      "reason": "The principle of Cloud Chamber — Alpha Tracks is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A classroom diffusion cloud chamber has a cold black plate and alcohol vapour."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Cloud Chamber — Alpha Tracks?",
+      "choices": [
+        "$u(\\lambda,T) = 8\\pi hc/\\lambda^{5} \\cdot 1/(e^hc/\\lambda kT-1) \\cdot \\lambda_max$ T = b",
+        "deviation $\\propto n(\\lambda) \\cdot$ continuous vs emission lines",
+        "Rutherford scatter: rare close hits bend +2 $\\alpha$ away from +Z nucleus",
+        "$u(\\lambda,T) = 8\\pi hc/\\lambda^{5} \\cdot 1/(e^hc/\\lambda kT-1)$"
+      ],
+      "answer": 2,
+      "explain": "Rutherford scatter: rare close hits bend +2 α away from +Z nucleus",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Cloud Chamber — Alpha Tracks uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: Rutherford scatter: rare close hits bend +2 $\\alpha$ away from +Z nucleus."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Cloud Chamber — Alpha Tracks?",
+      "choices": [
+        "Switch Electron → Fullerene $C_{60}$ — $\\lambda$ collapses.",
+        "Watch continuous white trails.",
+        "Switch to Hydrogen — only bright lines remain.",
+        "Raise density or target size → more collisions, lower transmission."
+      ],
+      "answer": 1,
+      "explain": "Watch continuous white trails.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Watch continuous white trails."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Cloud Chamber — Alpha Tracks, what does “Alpha energy” change?",
+      "choices": [
+        "Width of the classically forbidden region.",
+        "Higher energy → longer tracks, fewer scatters.",
+        "Angle between incident beam and the crystal planes.",
+        "Harmonic oscillator angular frequency."
+      ],
+      "answer": 1,
+      "explain": "Higher energy → longer tracks, fewer scatters.",
+      "reason": "In Cloud Chamber — Alpha Tracks, what does “Alpha energy” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Cloud Chamber — Alpha Tracks requires.",
+      "solution": "The required statement is: Higher energy → longer tracks, fewer scatters."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Cloud Chamber — Alpha Tracks actually require?",
+      "choices": [
+        "The law requires: Energy comes in quanta hf.",
+        "Supersaturated vapor condenses along ion trails.",
+        "A sphere of radius equal to the striking distance rolled over the structure and ground; anywhere it can't touch without first touching the rod tip is protected",
+        "Only $+\\frac{1}{2}$ and $-\\frac{1}{2}$. Nothing lands between the piles."
+      ],
+      "answer": 1,
+      "explain": "Supersaturated vapor condenses along ion trails.",
+      "reason": "Which statement does Cloud Chamber — Alpha Tracks actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Cloud Chamber — Alpha Tracks requires.",
+      "solution": "The required statement is: Supersaturated vapor condenses along ion trails."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Cloud Chamber — Alpha Tracks?",
+      "choices": [
+        "A cooling loop with two pumps, two heat exchangers, and one tank.",
+        "Add rotating phasors $e^i\\phi$; see resultant wave.",
+        "PhET-style 2D + 3D dual lab: plum pudding vs nuclear atom, $\\alpha$ trajectories, $\\theta$ histogram; 3D beam with click tips; AI deduces Z from $N(\\theta)$.",
+        "Look into a diffusion cloud chamber: white condensation trails show $\\alpha$ particles."
+      ],
+      "answer": 3,
+      "explain": "Look into a diffusion cloud chamber: white condensation trails show α particles.",
+      "reason": "Which description matches Cloud Chamber — Alpha Tracks? The other choices contradict this law or belong to a different experiment. Only one statement is the one Cloud Chamber — Alpha Tracks requires.",
+      "solution": "The required statement is: Look into a diffusion cloud chamber: white condensation trails show $\\alpha$ particles."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Cloud Chamber — Alpha Tracks use the measured law?",
+      "choices": [
+        "Fringe spacing $\\Delta y = \\lambda L/d$ links wavelength, distance, and slit separation.",
+        "The AI receives noisy path-difference measurements at various (n, $\\lambda, \\theta)$.",
+        "Backscatter probability grows with nuclear charge Z.",
+        "The AI tries temperatures and minimises relative error vs noisy $u(\\lambda)$ measurements."
+      ],
+      "answer": 2,
+      "explain": "Backscatter probability grows with nuclear charge Z.",
+      "reason": "How does Cloud Chamber — Alpha Tracks use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Cloud Chamber — Alpha Tracks requires.",
+      "solution": "The required statement is: Backscatter probability grows with nuclear charge Z."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Cloud Chamber — Alpha Tracks?",
+      "choices": [
+        "Photons carry energy to the solar cell; intensity sets carrier rate.",
+        "Black base cooled so alcohol vapour becomes supersaturated. White trails of droplets form on ions left by alphas.",
+        "Monochromatic beam of wavelength $\\lambda$. Comparable to d so diffraction is visible.",
+        "A charged atom moving through the instrument. Colour shows mass — lighter = cyan, heavier = pink."
+      ],
+      "answer": 1,
+      "explain": "Black base cooled so alcohol vapour becomes supersaturated. White trails of droplets form on ions left by alphas.",
+      "reason": "Which detail is true in Cloud Chamber — Alpha Tracks? The other choices contradict this law or belong to a different experiment. Only one statement is the one Cloud Chamber — Alpha Tracks requires.",
+      "solution": "The required statement is: Black base cooled so alcohol vapour becomes supersaturated. White trails of droplets form on ions left by alphas."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Cloud Chamber — Alpha Tracks make?",
+      "choices": [
+        "This handbook opens with conservation laws, atomic models, duality, quantum postulates, and nuclear ideas — then lists the working formulas.",
+        "A tiny oil drop carrying a few extra electrons hangs between two charged plates.",
+        "Ionising alphas leave white droplet trails.",
+        "The extra path from the deeper plane is 2d sin $\\theta$."
+      ],
+      "answer": 2,
+      "explain": "Ionising alphas leave white droplet trails.",
+      "reason": "The principle of Cloud Chamber — Alpha Tracks is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Ionising alphas leave white droplet trails."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Cloud Chamber — Alpha Tracks?",
+      "choices": [
+        "Below binding energy: photons arrive but no electrons.",
+        "Fire a batch of ~40 — expect a few bright gold/red bends.",
+        "Raise frequency past threshold — electrons appear instantly.",
+        "Radiation ON: electrons spiral inward, emitting light — atom collapses in ~$10^{-11}$ s classically."
+      ],
+      "answer": 1,
+      "explain": "Fire a batch of ~40 — expect a few bright gold/red bends.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Fire a batch of ~40 — expect a few bright gold/red bends."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

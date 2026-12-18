@@ -1,0 +1,212 @@
+{
+  "moduleId": "uncertainty_et",
+  "title": "ΔE Δt ≥ ħ/2 — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Energy-time uncertainty roughly says short-lived states have:",
+      "choices": [
+        "infinite lifetime",
+        "zero energy",
+        "no spectrum",
+        "broad energy width"
+      ],
+      "answer": 3,
+      "explain": "ΔE Δt ≳ ħ/2.",
+      "reason": "Energy-time uncertainty roughly says short-lived states have:. The other choices contradict this law or belong to a different experiment. Only one statement is the one $\\Delta E \\Delta t \\ge \\hbar/2$ requires.",
+      "solution": "The required statement is: broad energy width. $\\Delta E \\Delta t$ ≳ $\\hbar/2.$"
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "$\\Delta E \\Delta t \\ge \\hbar/$____.",
+      "answer": "2",
+      "accept": [
+        "2"
+      ],
+      "explain": "Same ħ/2 form as xp.",
+      "reason": "$\\Delta E \\Delta t \\ge \\hbar/$____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is 2. Same $\\hbar/2$ form as xp."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If lifetime $\\Delta t$ halves, minimum $\\Delta E$ becomes what factor?",
+      "answer": 2,
+      "tolerance": 0.01,
+      "unit": "×",
+      "explain": "ΔE ∝ 1/Δt.",
+      "reason": "If lifetime $\\Delta t$ halves, minimum $\\Delta E$ becomes what factor. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $\\Delta E \\propto 1/\\Delta t$. The value is 2 $\\times$."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Energy-time uncertainty roughly says short-lived states have. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: infinite lifetime",
+        "The law requires: $\\Delta E \\Delta t$ ≳ $\\hbar/2.$",
+        "The law requires: zero energy",
+        "The law requires: no spectrum"
+      ],
+      "answer": 1,
+      "explain": "ΔE Δt ≳ ħ/2.",
+      "reason": "Harder follow-up. Energy-time uncertainty roughly says short-lived states have. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one $\\Delta E \\Delta t \\ge \\hbar/2$ requires.",
+      "solution": "The law requires: $\\Delta E \\Delta t$ ≳ $\\hbar/2.$. $\\Delta E \\Delta t$ ≳ $\\hbar/2.$"
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of $\\Delta E \\Delta t \\ge \\hbar/2$?",
+      "choices": [
+        "Where the colour vanishes is a node.",
+        "$Y_{l}$ᵐ are eigenfunctions of $L^{2}$ and $L_z$ on the sphere.",
+        "A short-lived excited state (lifetime $\\tau \\approx \\Delta t)$ cannot have a sharp energy.",
+        "Below threshold frequency nothing happens no matter how bright the light — brightness only adds more photons."
+      ],
+      "answer": 2,
+      "explain": "A short-lived excited state (lifetime τ ≈ Δt) cannot have a sharp energy.",
+      "reason": "The principle of $\\Delta E \\Delta t \\ge \\hbar/2$ is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A short-lived excited state (lifetime $\\tau \\approx \\Delta t)$ cannot have a sharp energy."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in $\\Delta E \\Delta t \\ge \\hbar/2$?",
+      "choices": [
+        "Larger scattering angle → bigger $\\Delta\\lambda$.",
+        "Shorten $\\tau$: the decay curve dies faster and the Lorentzian spectrum gets wider.",
+        "The newest electron is highlighted.",
+        "Open “Match detector to particle”."
+      ],
+      "answer": 1,
+      "explain": "Shorten τ: the decay curve dies faster and the Lorentzian spectrum gets wider.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Shorten $\\tau$: the decay curve dies faster and the Lorentzian spectrum gets wider."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In $\\Delta E \\Delta t \\ge \\hbar/2$, what does “State lifetime $\\tau$” change?",
+      "choices": [
+        "Z is the number of electrons in the neutral atom. Hydrogen is 1. Krypton is 36.",
+        "Phase velocity of each harmonic component.",
+        "Spin-lattice recovery — $M_z$ returns to $M_{0}$.",
+        "Excited-state lifetime in femtoseconds. Shorter $\\tau$ → larger $\\Delta E$."
+      ],
+      "answer": 3,
+      "explain": "Excited-state lifetime in femtoseconds. Shorter τ → larger ΔE.",
+      "reason": "In $\\Delta E \\Delta t \\ge \\hbar/2$, what does “State lifetime $\\tau$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one $\\Delta E \\Delta t \\ge \\hbar/2$ requires.",
+      "solution": "The required statement is: Excited-state lifetime in femtoseconds. Shorter $\\tau$ → larger $\\Delta E$."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does $\\Delta E \\Delta t \\ge \\hbar/2$ actually require?",
+      "choices": [
+        "$\\alpha$ removes 2p+2n: A → A-4, Z → Z-2 → $^{234}Th$.",
+        "cathode rays / discharge tubes",
+        "The law requires: Control rods are neutron absorbers; more insertion → lower reactivity → lower power.",
+        "The law requires: $\\Delta E \\Delta t$ ≳ $\\hbar/2.$"
+      ],
+      "answer": 3,
+      "explain": "The law requires: ΔE Δt ≳ ħ/2.",
+      "reason": "Which statement does $\\Delta E \\Delta t \\ge \\hbar/2$ actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one $\\Delta E \\Delta t \\ge \\hbar/2$ requires.",
+      "solution": "The law requires: $\\Delta E \\Delta t$ ≳ $\\hbar/2.$."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches $\\Delta E \\Delta t \\ge \\hbar/2$?",
+      "choices": [
+        "Rectangular barrier — $\\psi(x)$ and transmission T(E).",
+        "Polytechnique-style $\\psi(x)$ and $\\phi(p)$: phase-coloured packet, |$\\psi$|$^{2}$, and Born-rule detections.",
+        "Short-lived excited states have broad spectral lines.",
+        "Count rate vs distance (inverse square) and lead shielding — Poisson ticks on a teaching GM tube model."
+      ],
+      "answer": 2,
+      "explain": "Short-lived excited states have broad spectral lines.",
+      "reason": "Which description matches $\\Delta E \\Delta t \\ge \\hbar/2$? The other choices contradict this law or belong to a different experiment. Only one statement is the one $\\Delta E \\Delta t \\ge \\hbar/2$ requires.",
+      "solution": "The required statement is: Short-lived excited states have broad spectral lines."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "How does $\\Delta E \\Delta t \\ge \\hbar/2$ use the measured law?",
+      "choices": [
+        "The Rydberg formula links wavelength to the level numbers — $R_H$ is the only scale factor.",
+        "Energy-time uncertainty links lifetime and linewidth: $\\Delta E \\approx \\hbar/2\\tau$.",
+        "Each diffraction peak links electron wavelength (from V) to scattering angle via Bragg's law.",
+        "Fusion probability rises with temperature."
+      ],
+      "answer": 1,
+      "explain": "Energy–time uncertainty links lifetime and linewidth: ΔE ≈ ħ/2τ.",
+      "reason": "How does $\\Delta E \\Delta t \\ge \\hbar/2$ use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one $\\Delta E \\Delta t \\ge \\hbar/2$ requires.",
+      "solution": "The required statement is: Energy-time uncertainty links lifetime and linewidth: $\\Delta E \\approx \\hbar/2\\tau$."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which detail is true in $\\Delta E \\Delta t \\ge \\hbar/2$?",
+      "choices": [
+        "Monochromatic beam of wavelength $\\lambda$. Comparable to d so diffraction is visible.",
+        "Collects photoelectrons. A stopping voltage can turn them back before they arrive.",
+        "Short-lived pulse in time has broad energy spread Delta E.",
+        "Confines $h\\nu$ photons that drive spin transitions."
+      ],
+      "answer": 2,
+      "explain": "Short-lived pulse in time has broad energy spread Delta E.",
+      "reason": "Which detail is true in $\\Delta E \\Delta t \\ge \\hbar/2$? The other choices contradict this law or belong to a different experiment. Only one statement is the one $\\Delta E \\Delta t \\ge \\hbar/2$ requires.",
+      "solution": "The required statement is: Short-lived pulse in time has broad energy spread Delta E."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which claim does the principle of $\\Delta E \\Delta t \\ge \\hbar/2$ make?",
+      "choices": [
+        "A beam particle travels in a straight line until it strikes one.",
+        "The natural linewidth $\\Gamma \\approx \\hbar/\\tau (or \\Delta E \\approx \\hbar/2\\tau)$ widens as $\\tau$ shortens — the energy-time uncertainty relation.",
+        "Fringe spacing $\\Delta y = \\lambda L/d$ — change $\\lambda$, d, or L and watch the I(y) plot.",
+        "Each bright line is a photon emitted when the electron drops from level $n_{2}$ to $n_{1}$."
+      ],
+      "answer": 1,
+      "explain": "The natural linewidth Γ ≈ ħ/τ (or ΔE ≈ ħ/2τ) widens as τ shortens — the energy–time uncertainty relation.",
+      "reason": "The principle of $\\Delta E \\Delta t \\ge \\hbar/2$ is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The natural linewidth $\\Gamma \\approx \\hbar/\\tau (or \\Delta E \\approx \\hbar/2\\tau)$ widens as $\\tau$ shortens — the energy-time uncertainty relation."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which picture fits $\\Delta E \\Delta t \\ge \\hbar/2$?",
+      "choices": [
+        "X-rays scatter off electrons with a wavelength shift $\\Delta\\lambda = \\lambda_C(1-cos \\theta)$.",
+        "Toggle classical radiation to watch the spiral collapse.",
+        "Watch decay and linewidth track the energy-time uncertainty relation — let an AI discover $\\hbar$.",
+        "Why a Geiger counter cannot measure energy, how dead time loses counts at high rate, and the HV plateau."
+      ],
+      "answer": 2,
+      "explain": "Watch decay and linewidth track the energy–time uncertainty relation — let an AI discover ħ.",
+      "reason": "Which picture fits $\\Delta E \\Delta t \\ge \\hbar/2$? The other choices contradict this law or belong to a different experiment. Only one statement is the one $\\Delta E \\Delta t \\ge \\hbar/2$ requires.",
+      "solution": "The required statement is: Watch decay and linewidth track the energy-time uncertainty relation — let an AI discover $\\hbar$."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "How does $\\Delta E \\Delta t \\ge \\hbar/2$ use the measured law?",
+      "choices": [
+        "PMT gain grows as $\\delta$ raised to the number of dynodes.",
+        "The AI fits noisy $u(\\lambda)$ data by searching temperature — the inverse blackbody problem.",
+        "The AI scores candidate a values against noisy $E_n$ measurements.",
+        "The AI scores a candidate $\\hbar$ by how well it predicts every measured $\\Delta E$ from $\\tau$."
+      ],
+      "answer": 3,
+      "explain": "The AI scores a candidate ħ by how well it predicts every measured ΔE from τ.",
+      "reason": "How does $\\Delta E \\Delta t \\ge \\hbar/2$ use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one $\\Delta E \\Delta t \\ge \\hbar/2$ requires.",
+      "solution": "The required statement is: The AI scores a candidate $\\hbar$ by how well it predicts every measured $\\Delta E$ from $\\tau$."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

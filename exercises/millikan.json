@@ -1,0 +1,214 @@
+{
+  "moduleId": "millikan",
+  "title": "Millikan Oil Drop — the Elementary Charge — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Millikan’s oil-drop experiment measured:",
+      "choices": [
+        "e/m",
+        "e (elementary charge)",
+        "Planck’s h",
+        "Avogadro’s number only"
+      ],
+      "answer": 1,
+      "explain": "Balancing gravity and electric force on charged drops yields e.",
+      "reason": "Millikan’s oil-drop experiment measured:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Millikan Oil Drop — the Elementary Charge requires.",
+      "solution": "The required statement is: e (elementary charge). Balancing gravity and electric force on charged drops yields e."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "At balance, qE = ____ (weight of the drop).",
+      "answer": "mg",
+      "accept": [
+        "mg",
+        "m g",
+        "weight"
+      ],
+      "explain": "Electric force upward equals gravitational force downward.",
+      "reason": "At balance, qE = ____ (weight of the drop). The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is mg. Electric force upward equals gravitational force downward."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If q = 2e and e = $1.6\\times10^{-19}$ C, what is q in C?",
+      "answer": 3.2e-19,
+      "tolerance": 1e-21,
+      "unit": "C",
+      "explain": "q = 2 × 1.6×10⁻¹⁹ = 3.2×10⁻¹⁹ C.",
+      "reason": "If q = 2e and e = $1.6\\times10^{-19}$ C, what is q in C. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. q = 2 $\\times 1.6\\times10^{-19} = 3.2\\times10^{-19}$ C. The value is 3.2e-19 C."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Millikan’s oil-drop experiment measured. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: e/m",
+        "The law requires: Avogadro’s number only",
+        "The law requires: Planck’s h",
+        "The law requires: Balancing gravity and electric force on charged drops yields e."
+      ],
+      "answer": 3,
+      "explain": "Balancing gravity and electric force on charged drops yields e.",
+      "reason": "Harder follow-up. Millikan’s oil-drop experiment measured. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Millikan Oil Drop — the Elementary Charge requires.",
+      "solution": "The law requires: Balancing gravity and electric force on charged drops yields e."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Millikan Oil Drop — the Elementary Charge?",
+      "choices": [
+        "U-238 decays through a long chain of $\\alpha$ and $\\beta$ steps.",
+        "A tiny oil drop carrying a few extra electrons hangs between two charged plates.",
+        "A PMT: one photon frees one electron at the photocathode; each dynode emits $\\delta$ secondary electrons, so gain $\\approx \\delta^N$.",
+        "Energy resolution R = FWHM/E."
+      ],
+      "answer": 1,
+      "explain": "A tiny oil drop carrying a few extra electrons hangs between two charged plates.",
+      "reason": "The principle of Millikan Oil Drop — the Elementary Charge is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A tiny oil drop carrying a few extra electrons hangs between two charged plates."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Millikan Oil Drop — the Elementary Charge?",
+      "choices": [
+        "Q = It n = (Q)/(zF) m = (I t M)/(zF)",
+        "$q\\cdot(V/d) = m\\cdot g$ → q = $m\\cdot g\\cdot d /$ V $\\cdot$ q = $n\\cdot e$",
+        "PMT gain $\\approx \\delta^N \\cdot$ Solar: I $\\propto$ light intensity",
+        "$q_R = 8 _0 R^3 (Rayleigh$ limit)"
+      ],
+      "answer": 1,
+      "explain": "q·(V/d) = m·g → q = m·g·d / V · q = n·e",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Millikan Oil Drop — the Elementary Charge uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $q\\cdot(V/d) = m\\cdot g$ → q = $m\\cdot g\\cdot d /$ V $\\cdot$ q = $n\\cdot e$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Millikan Oil Drop — the Elementary Charge?",
+      "choices": [
+        "Raise momentum excess → product climbs above $\\hbar/2.$",
+        "At V $\\approx 54$ V the first peak is near $\\theta \\approx 50$° (Ni D $\\approx 218$ pm).",
+        "3D: tube view of the same physics.",
+        "Plot every drop's charge: they line up on evenly-spaced rungs."
+      ],
+      "answer": 3,
+      "explain": "Plot every drop's charge: they line up on evenly-spaced rungs.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Plot every drop's charge: they line up on evenly-spaced rungs."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Millikan Oil Drop — the Elementary Charge, what does “Plate voltage” change?",
+      "choices": [
+        "Higher frequency → shorter wavelength → tighter fringes.",
+        "$\\approx -1.6$ is thermal (~0.025 eV). Positive → keV-MeV (fast).",
+        "Electric field strength. Balances gravity when tuned to a drop's charge.",
+        "Only meaningful while superconducting — sets the levitation gap."
+      ],
+      "answer": 2,
+      "explain": "Electric field strength. Balances gravity when tuned to a drop's charge.",
+      "reason": "In Millikan Oil Drop — the Elementary Charge, what does “Plate voltage” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Millikan Oil Drop — the Elementary Charge requires.",
+      "solution": "The required statement is: Electric field strength. Balances gravity when tuned to a drop's charge."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Millikan Oil Drop — the Elementary Charge actually require?",
+      "choices": [
+        "wA/Q = $0.08\\times4/0.5 = 0.64$; $\\eta = 1 -$ e^$(-0.64) \\approx 1 - 0.527 \\approx 0.473.$",
+        "The law requires: 1 → 1/2 → 1/4.",
+        "Charge → expose → develop → transfer → fuse",
+        "Balancing gravity and electric force on charged drops yields e."
+      ],
+      "answer": 3,
+      "explain": "Balancing gravity and electric force on charged drops yields e.",
+      "reason": "Which statement does Millikan Oil Drop — the Elementary Charge actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Millikan Oil Drop — the Elementary Charge requires.",
+      "solution": "The required statement is: Balancing gravity and electric force on charged drops yields e."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Millikan Oil Drop — the Elementary Charge?",
+      "choices": [
+        "Deflect an electron beam with electric and magnetic fields, and let an AI measure the electron's charge-to-mass ratio e/m.",
+        "Charged oil drops float between capacitor plates.",
+        "Build complex waves from harmonics — square, saw, triangle; Gibbs ringing.",
+        "Each collision removes a particle; the AI estimates the cross-section $\\sigma$ from transmission measurements."
+      ],
+      "answer": 1,
+      "explain": "Charged oil drops float between capacitor plates.",
+      "reason": "Which description matches Millikan Oil Drop — the Elementary Charge? The other choices contradict this law or belong to a different experiment. Only one statement is the one Millikan Oil Drop — the Elementary Charge requires.",
+      "solution": "The required statement is: Charged oil drops float between capacitor plates."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Millikan Oil Drop — the Elementary Charge use the measured law?",
+      "choices": [
+        "PMT gain grows as $\\delta$ raised to the number of dynodes.",
+        "On the experimental side, $KE_max = h\\nu -$ W is a straight line in frequency.",
+        "Every drop's charge should be a whole-number multiple of one quantum e — but we don't know e.",
+        "The AI sees noisy k at many enrichments and searches for the % that best gives k=1."
+      ],
+      "answer": 2,
+      "explain": "Every drop's charge should be a whole-number multiple of one quantum e — but we don't know e.",
+      "reason": "How does Millikan Oil Drop — the Elementary Charge use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Millikan Oil Drop — the Elementary Charge requires.",
+      "solution": "The required statement is: Every drop's charge should be a whole-number multiple of one quantum e — but we don't know e."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Millikan Oil Drop — the Elementary Charge?",
+      "choices": [
+        "Converts the spinning shaft into electric power for the grid (the MW number you see).",
+        "Parallel atomic planes separated by d. Specular reflection plus interference produces Bragg peaks — wave nature of X-rays.",
+        "Gates are shaped pulses on the qubit.",
+        "Top capacitor plate. Positive charge pulls electrons on the drops upward when voltage is high enough."
+      ],
+      "answer": 3,
+      "explain": "Top capacitor plate. Positive charge pulls electrons on the drops upward when voltage is high enough.",
+      "reason": "Which detail is true in Millikan Oil Drop — the Elementary Charge? The other choices contradict this law or belong to a different experiment. Only one statement is the one Millikan Oil Drop — the Elementary Charge requires.",
+      "solution": "The required statement is: Top capacitor plate. Positive charge pulls electrons on the drops upward when voltage is high enough."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Millikan Oil Drop — the Elementary Charge make?",
+      "choices": [
+        "Minimising $\\langle\\psi$|H|$\\psi\\rangle$ improves the estimate.",
+        "Raising the plate voltage increases the upward electric force; when it exactly balances gravity the drop floats.",
+        "The line marches to shorter wavelength as Z grows.",
+        "Always run $\\alpha$ spectroscopy in vacuum (or with a tiny source-detector gap)."
+      ],
+      "answer": 1,
+      "explain": "Raising the plate voltage increases the upward electric force; when it exactly balances gravity the drop floats.",
+      "reason": "The principle of Millikan Oil Drop — the Elementary Charge is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Raising the plate voltage increases the upward electric force; when it exactly balances gravity the drop floats."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In Millikan Oil Drop — the Elementary Charge, what does “Measurement noise” change?",
+      "choices": [
+        "Phase velocity of each harmonic component.",
+        "Heavier nuclei scatter more often.",
+        "Scatter added to each measured charge.",
+        "Hotter → brighter, peak shifts to shorter $\\lambda$."
+      ],
+      "answer": 2,
+      "explain": "Scatter added to each measured charge.",
+      "reason": "In Millikan Oil Drop — the Elementary Charge, what does “Measurement noise” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Millikan Oil Drop — the Elementary Charge requires.",
+      "solution": "The required statement is: Scatter added to each measured charge."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

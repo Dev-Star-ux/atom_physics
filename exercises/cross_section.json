@@ -1,0 +1,215 @@
+{
+  "moduleId": "cross_section",
+  "title": "Effective Cross-section — Mean Free Path — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "A scattering cross-section has dimensions of:",
+      "choices": [
+        "energy",
+        "volume",
+        "area",
+        "force"
+      ],
+      "answer": 2,
+      "explain": "σ is an effective area for scattering.",
+      "reason": "A scattering cross-section has dimensions of:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Effective Cross-section — Mean Free Path requires.",
+      "solution": "The required statement is: area. $\\sigma$ is an effective area for scattering."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "The geometric cross-section of a hard sphere of radius R is $\\sigma =$ ____.",
+      "answer": "πR²",
+      "accept": [
+        "πR^2",
+        "pi R^2",
+        "πR²",
+        "pi*R^2"
+      ],
+      "explain": "Target presents area πR².",
+      "reason": "The geometric cross-section of a hard sphere of radius R is $\\sigma =$ ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is $\\pi R^{2}$. Target presents area $\\pi R^{2}$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If R = 2 (same units), what is $\\pi R^{2}$? Use $\\pi \\approx 3.14.$",
+      "answer": 12.56,
+      "tolerance": 0.1,
+      "unit": "",
+      "explain": "π×4 ≈ 12.56.",
+      "reason": "If R = 2 (same units), what is $\\pi R^{2}$? Use $\\pi \\approx 3.14.$. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $\\pi\\times4 \\approx 12.56.$"
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. A scattering cross-section has dimensions of. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: energy",
+        "The law requires: volume",
+        "The law requires: $\\sigma$ is an effective area for scattering.",
+        "The law requires: force"
+      ],
+      "answer": 2,
+      "explain": "σ is an effective area for scattering.",
+      "reason": "Harder follow-up. A scattering cross-section has dimensions of. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Effective Cross-section — Mean Free Path requires.",
+      "solution": "The law requires: $\\sigma$ is an effective area for scattering."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Effective Cross-section — Mean Free Path?",
+      "choices": [
+        "Unobserved photons through a double slit build an interference pattern (wave).",
+        "Target atoms present an effective cross-section $\\sigma$.",
+        "Electroosmosis (EO): the field drags the wall’s electric double layer, so the fluid itself plugs along (same formula with wall $\\zeta)$ and carries particles with it.",
+        "Moderators slow them by elastic collisions."
+      ],
+      "answer": 1,
+      "explain": "Target atoms present an effective cross-section σ.",
+      "reason": "The principle of Effective Cross-section — Mean Free Path is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Target atoms present an effective cross-section $\\sigma$."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Effective Cross-section — Mean Free Path?",
+      "choices": [
+        "$\\omega \\propto r^-3/2 (Kepler-like) \\cdot$ radiating electron loses energy → spiral",
+        "$\\sigma_fission$ ↑ as E → 0.025 eV $\\cdot$ N collisions ~ $ln(E/E_th)/\\xi$",
+        "$h\\nu =$ g $\\mu_B$ B $\\cdot \\Delta B_hf =$ A $\\cdot m_I \\cdot 2^{n}$ lines (n equiv. $I=\\frac{1}{2})$",
+        "$\\lambda = 1 / (n\\cdot\\sigma) \\cdot$ T = $exp(-L / \\lambda)$"
+      ],
+      "answer": 3,
+      "explain": "λ = 1 / (n·σ) · T = exp(−L / λ)",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Effective Cross-section — Mean Free Path uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $\\lambda = 1 / (n\\cdot\\sigma) \\cdot$ T = $exp(-L / \\lambda)$. $\\lambda = 1 / (n\\cdot\\sigma) \\cdot$ T = exp(−L / $\\lambda)$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Effective Cross-section — Mean Free Path?",
+      "choices": [
+        "The bottom strip is the same line opened up.",
+        "A gold flash marks the nucleus at the kink.",
+        "Bottom: harmonic amplitudes.",
+        "Raise density or target size → more collisions, lower transmission."
+      ],
+      "answer": 3,
+      "explain": "Raise density or target size → more collisions, lower transmission.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Raise density or target size → more collisions, lower transmission."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Effective Cross-section — Mean Free Path, what does “Target density” change?",
+      "choices": [
+        "Change energy to open or close endothermic channels. Use presets for thermal → 14 MeV.",
+        "Magnetic field from the coils — deflects the beam down.",
+        "Number of target spheres in the slab.",
+        "More ions = easier to see the mass separation."
+      ],
+      "answer": 2,
+      "explain": "Number of target spheres in the slab.",
+      "reason": "In Effective Cross-section — Mean Free Path, what does “Target density” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Effective Cross-section — Mean Free Path requires.",
+      "solution": "The required statement is: Number of target spheres in the slab."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Effective Cross-section — Mean Free Path actually require?",
+      "choices": [
+        "Evanescent wave in classically forbidden region.",
+        "$\\sigma$ is an effective area for scattering.",
+        "the same line with the magnet off",
+        "The law requires: Semiconductor HPGe peaks are far sharper than scintillator NaI peaks."
+      ],
+      "answer": 1,
+      "explain": "σ is an effective area for scattering.",
+      "reason": "Which statement does Effective Cross-section — Mean Free Path actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Effective Cross-section — Mean Free Path requires.",
+      "solution": "The required statement is: $\\sigma$ is an effective area for scattering."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Effective Cross-section — Mean Free Path?",
+      "choices": [
+        "The square root of that frequency is a straight line in atomic number.",
+        "High-current, low-voltage, thermally-sustained arc between two electrodes: negative differential resistance, live falling V-I characteristic.",
+        "Fire a particle beam through a target slab.",
+        "Silver atoms fly through an uneven magnet."
+      ],
+      "answer": 2,
+      "explain": "Fire a particle beam through a target slab.",
+      "reason": "Which description matches Effective Cross-section — Mean Free Path? The other choices contradict this law or belong to a different experiment. Only one statement is the one Effective Cross-section — Mean Free Path requires.",
+      "solution": "The required statement is: Fire a particle beam through a target slab."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Effective Cross-section — Mean Free Path use the measured law?",
+      "choices": [
+        "The AI knows the ideal fingerprint of each candidate element.",
+        "Each density gives a measured transmission fraction.",
+        "The AI receives noisy amplitude samples vs time.",
+        "Given fixed microwave frequency $\\nu$, measuring $B_{0}$ determines g."
+      ],
+      "answer": 1,
+      "explain": "Each density gives a measured transmission fraction.",
+      "reason": "How does Effective Cross-section — Mean Free Path use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Effective Cross-section — Mean Free Path requires.",
+      "solution": "The required statement is: Each density gives a measured transmission fraction."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Effective Cross-section — Mean Free Path?",
+      "choices": [
+        "Negative plate completes the capacitor gap that deflects the beam.",
+        "Counts where ions land. The bar heights build the mass spectrum fingerprint.",
+        "Region filled with scattering targets. Beam particles collide or pass through.",
+        "Coherent source. Frequency sets $\\lambda$ and photon energy E = $h\\nu$."
+      ],
+      "answer": 2,
+      "explain": "Region filled with scattering targets. Beam particles collide or pass through.",
+      "reason": "Which detail is true in Effective Cross-section — Mean Free Path? The other choices contradict this law or belong to a different experiment. Only one statement is the one Effective Cross-section — Mean Free Path requires.",
+      "solution": "The required statement is: Region filled with scattering targets. Beam particles collide or pass through."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Effective Cross-section — Mean Free Path make?",
+      "choices": [
+        "2D is the Wavefiz-style plot; 3D is a chamber — glowing lobes mark likely regions, amber hits fall and stack on the detector.",
+        "After n stages the gain is G = $\\delta^{n}$, so a single photon can become a large anode pulse — $I_out = I_cathode \\cdot$ G.",
+        "A beam particle travels in a straight line until it strikes one.",
+        "On Earth we need huge temperatures because both nuclei are positively charged and repel until they get extremely close."
+      ],
+      "answer": 2,
+      "explain": "A beam particle travels in a straight line until it strikes one.",
+      "reason": "The principle of Effective Cross-section — Mean Free Path is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A beam particle travels in a straight line until it strikes one."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Effective Cross-section — Mean Free Path?",
+      "choices": [
+        "The last picture is those copies, between two mirrors, leaving as one beam.",
+        "Compare measured $\\lambda$ with theory.",
+        "Every element from aluminium to zinc is on the board at once.",
+        "Try $\\lambda=100$ pm, d=200 pm, $\\theta=30$° (n=2)."
+      ],
+      "answer": 1,
+      "explain": "Compare measured λ with theory.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Compare measured $\\lambda$ with theory."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

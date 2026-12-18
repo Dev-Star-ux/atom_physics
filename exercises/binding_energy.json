@@ -1,0 +1,214 @@
+{
+  "moduleId": "binding_energy",
+  "title": "Binding Energy per Nucleon — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Binding energy per nucleon B/A is highest near:",
+      "choices": [
+        "hydrogen-1",
+        "uranium-238",
+        "helium-3 only",
+        "iron-56 (medium A)"
+      ],
+      "answer": 3,
+      "explain": "The curve peaks near A≈56 — most stable per nucleon.",
+      "reason": "Binding energy per nucleon B/A is highest near:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Binding Energy per Nucleon requires.",
+      "solution": "The required statement is: iron-56 (medium A). The curve peaks near $A\\approx56$ — most stable per nucleon."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Both fission of heavy nuclei and fusion of light nuclei move toward ____ B/A.",
+      "answer": "higher",
+      "accept": [
+        "higher",
+        "greater",
+        "more"
+      ],
+      "explain": "Products are closer to the iron peak.",
+      "reason": "Both fission of heavy nuclei and fusion of light nuclei move toward ____ B/A. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is higher. Products are closer to the iron peak."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If B/A rises from 7.0 to 8.0 MeV for A=100 nucleons, approximate $\\Delta B$ in MeV?",
+      "answer": 100,
+      "tolerance": 1,
+      "unit": "MeV",
+      "explain": "ΔB ≈ (8−7)×100 = 100 MeV (teaching order).",
+      "reason": "If B/A rises from 7.0 to 8.0 MeV for A=100 nucleons, approximate $\\Delta B$ in MeV. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $\\Delta B \\approx (8-7)\\times100 = 100$ MeV (teaching order)."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Binding energy per nucleon B/A is highest near. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: uranium-238",
+        "The law requires: helium-3 only",
+        "The law requires: hydrogen-1",
+        "The law requires: The curve peaks near $A\\approx56$ — most stable per nucleon."
+      ],
+      "answer": 3,
+      "explain": "The curve peaks near A≈56 — most stable per nucleon.",
+      "reason": "Harder follow-up. Binding energy per nucleon B/A is highest near. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Binding Energy per Nucleon requires.",
+      "solution": "The law requires: The curve peaks near $A\\approx56$ — most stable per nucleon."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Binding Energy per Nucleon?",
+      "choices": [
+        "Transmission drops exponentially with barrier width.",
+        "The binding energy per nucleon B/A peaks near iron-56.",
+        "If those neutrons cause more fissions, you get a chain reaction.",
+        "An RF pulse tips M into the transverse plane; it precesses at the Larmor frequency and decays by T2 while $M_z$ recovers with T1."
+      ],
+      "answer": 1,
+      "explain": "The binding energy per nucleon B/A peaks near iron-56.",
+      "reason": "The principle of Binding Energy per Nucleon is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The binding energy per nucleon B/A peaks near iron-56."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Binding Energy per Nucleon?",
+      "choices": [
+        "Wave: I $\\propto cos^{2}(\\delta) \\cdot$ Particle: E = $h\\nu \\cdot$ Observe path → no fringes",
+        "|$\\psi\\rangle = \\alpha$|$0\\rangle + \\beta$|$1\\rangle \\cdot$ P(0)=|$\\alpha$|$^{2} \\cdot$ H|$0\\rangle =$ |$+\\rangle$",
+        "KE = $e\\cdot V \\cdot$ dips at V = $n\\cdot E_{0}/e$",
+        "B/A(A) peak $\\approx 8.8$ MeV at Fe $\\cdot \\Delta E$ from moving up the curve"
+      ],
+      "answer": 3,
+      "explain": "B/A(A) peak ≈ 8.8 MeV at Fe · ΔE from moving up the curve",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Binding Energy per Nucleon uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: B/A(A) peak $\\approx 8.8$ MeV at Fe $\\cdot \\Delta E$ from moving up the curve."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Binding Energy per Nucleon?",
+      "choices": [
+        "2D: cyan $Re(\\psi)$ above purple |$\\psi$|$^{2}$.",
+        "Red arrows: U fission splits to medium A.",
+        "The bottom card follows the field slider.",
+        "Circles: individual phasors."
+      ],
+      "answer": 1,
+      "explain": "Red arrows: U fission splits to medium A.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Red arrows: U fission splits to medium A."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Binding Energy per Nucleon actually require?",
+      "choices": [
+        "The law requires: $\\Delta t\\cdot\\Delta\\omega$ uncertainty.",
+        "The curve peaks near $A\\approx56$ — most stable per nucleon.",
+        "The law requires: $E_{n}=(n+\\frac{1}{2})\\hbar\\omega$.",
+        "The law requires: Balancing gravity and electric force on charged drops yields e."
+      ],
+      "answer": 1,
+      "explain": "The curve peaks near A≈56 — most stable per nucleon.",
+      "reason": "Which statement does Binding Energy per Nucleon actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Binding Energy per Nucleon requires.",
+      "solution": "The required statement is: The curve peaks near $A\\approx56$ — most stable per nucleon."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Binding Energy per Nucleon?",
+      "choices": [
+        "lookang-style double slit: wave fringes, photon hits that build interference, or which-path detectors that destroy it.",
+        "B/A vs mass number: one plot explains fission and fusion — climb toward iron-56, with animated highlights and energy bars.",
+        "Legendre $P_{l}(x)$ and Bessel $J_{n}(x)$ — orthogonality on intervals.",
+        "Each element emits a characteristic $K\\alpha$ X-ray."
+      ],
+      "answer": 1,
+      "explain": "B/A vs mass number: one plot explains fission and fusion — climb toward iron-56, with animated highlights and energy bars.",
+      "reason": "Which description matches Binding Energy per Nucleon? The other choices contradict this law or belong to a different experiment. Only one statement is the one Binding Energy per Nucleon requires.",
+      "solution": "The required statement is: B/A vs mass number: one plot explains fission and fusion — climb toward iron-56, with animated highlights and energy bars."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Binding Energy per Nucleon make?",
+      "choices": [
+        "The sample is ionised and accelerated to the same energy, then a magnetic field bends each ion into a semicircle.",
+        "The chance of failing in the next 24 hours grows as a part gets older.",
+        "The free-induction decay (FID) is what NMR detects — MRI images encode spatial variation of these rates.",
+        "Light nuclei can fuse upward; heavy nuclei can fission into more tightly bound fragments — both release energy."
+      ],
+      "answer": 3,
+      "explain": "Light nuclei can fuse upward; heavy nuclei can fission into more tightly bound fragments — both release energy.",
+      "reason": "The principle of Binding Energy per Nucleon is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Light nuclei can fuse upward; heavy nuclei can fission into more tightly bound fragments — both release energy."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Binding Energy per Nucleon?",
+      "choices": [
+        "Green bars = this random sample; blue curve = ideal law.",
+        "Green: D+T fusion moves up from light A.",
+        "Plotted functions; product shows orthogonality when distinct.",
+        "Activity plot shows approach to secular equilibrium."
+      ],
+      "answer": 1,
+      "explain": "Green: D+T fusion moves up from light A.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Green: D+T fusion moves up from light A."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Binding Energy per Nucleon?",
+      "choices": [
+        "Neutrons are neutral; capture produces ionizing charged particles.",
+        "Products are closer to the iron peak.",
+        "Because each stage multiplies the electron count by a factor $\\delta$, so G = $\\delta^n$ compounds stage after stage",
+        "The law requires: Avalanche saturates — GM counts events, it does not measure energy."
+      ],
+      "answer": 1,
+      "explain": "Products are closer to the iron peak.",
+      "reason": "Which full statement fits Binding Energy per Nucleon? The other choices contradict this law or belong to a different experiment. Only one statement is the one Binding Energy per Nucleon requires.",
+      "solution": "The required statement is: Products are closer to the iron peak."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Binding Energy per Nucleon?",
+      "choices": [
+        "The negative glow (bright, near cathode) and positive column (long, dim, extends to anode) are luminous regions; dark spaces (Crookes, Faraday) are where electrons accelerate…",
+        "$\\Delta B \\approx (8-7)\\times100 = 100$ MeV (teaching order).",
+        "The law requires: P(x) = |$\\psi(x)$|$^{2}$.",
+        "Charge → expose → develop → transfer → fuse"
+      ],
+      "answer": 1,
+      "explain": "ΔB ≈ (8−7)×100 = 100 MeV (teaching order).",
+      "reason": "Which of these is the law used in Binding Energy per Nucleon? The other choices contradict this law or belong to a different experiment. Only one statement is the one Binding Energy per Nucleon requires.",
+      "solution": "The required statement is: $\\Delta B \\approx (8-7)\\times100 = 100$ MeV (teaching order)."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which statement does Binding Energy per Nucleon actually require?",
+      "choices": [
+        "Heating the cathode lets the high-energy tail of the electron thermal distribution climb over the work function barrier W and leave the surface.",
+        "The law requires: The curve peaks near $A\\approx56$ — most stable per nucleon.",
+        "Decreases — the arc has a negative differential resistance, dV/dI < 0",
+        "fission cross-section peaks at low energy"
+      ],
+      "answer": 1,
+      "explain": "The law requires: The curve peaks near A≈56 — most stable per nucleon.",
+      "reason": "Which statement does Binding Energy per Nucleon actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Binding Energy per Nucleon requires.",
+      "solution": "The law requires: The curve peaks near $A\\approx56$ — most stable per nucleon."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

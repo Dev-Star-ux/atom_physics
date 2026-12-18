@@ -1,0 +1,228 @@
+{
+  "moduleId": "hpge_vs_nai",
+  "title": "HPGe vs NaI Resolution — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Compared with NaI(Tl), HPGe energy resolution at 662 keV is typically:",
+      "choices": [
+        "exactly the same",
+        "only better for alphas",
+        "much worse",
+        "much better (~0.2% vs ~7%)"
+      ],
+      "answer": 3,
+      "explain": "Semiconductor HPGe peaks are far sharper than scintillator NaI peaks.",
+      "reason": "Compared with NaI(Tl), HPGe energy resolution at 662 keV is typically:. The other choices contradict this law or belong to a different experiment. Only one statement is the one HPGe vs NaI Resolution requires.",
+      "solution": "The required statement is: much better (~0.2% vs ~7%). Semiconductor HPGe peaks are far sharper than scintillator NaI peaks."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Resolution R is defined as FWHM / ____.",
+      "answer": "E",
+      "accept": [
+        "E",
+        "energy"
+      ],
+      "explain": "R = FWHM/E, often quoted in percent.",
+      "reason": "Resolution R is defined as FWHM / ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is E. R = FWHM/E, often quoted in percent."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "HPGe detectors usually need cryogenic cooling mainly to:",
+      "choices": [
+        "increase dead time",
+        "reduce leakage current / noise for good resolution",
+        "block neutrons",
+        "make gammas colder"
+      ],
+      "answer": 1,
+      "explain": "Cooling (LN₂ or cryocooler) keeps leakage noise low so peaks stay sharp.",
+      "reason": "HPGe detectors usually need cryogenic cooling mainly to:. The other choices contradict this law or belong to a different experiment. Only one statement is the one HPGe vs NaI Resolution requires.",
+      "solution": "The required statement is: reduce leakage current / noise for good resolution. Cooling $(LN_{2}$ or cryocooler) keeps leakage noise low so peaks stay sharp."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "If FWHM = 1.3 keV at E = 662 keV, R in percent is about?",
+      "answer": 0.2,
+      "tolerance": 0.05,
+      "unit": "%",
+      "explain": "100×1.3/662 ≈ 0.2%.",
+      "reason": "If FWHM = 1.3 keV at E = 662 keV, R in percent is about. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $100\\times1.3/662 \\approx 0.2$%."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Compared with NaI(Tl), HPGe energy resolution at 662 keV is typically. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: only better for alphas",
+        "The law requires: Semiconductor HPGe peaks are far sharper than scintillator NaI peaks.",
+        "The law requires: exactly the same",
+        "The law requires: much worse"
+      ],
+      "answer": 1,
+      "explain": "Semiconductor HPGe peaks are far sharper than scintillator NaI peaks.",
+      "reason": "Harder follow-up. Compared with NaI(Tl), HPGe energy resolution at 662 keV is typically. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one HPGe vs NaI Resolution requires.",
+      "solution": "The law requires: Semiconductor HPGe peaks are far sharper than scintillator NaI peaks."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of HPGe vs NaI Resolution?",
+      "choices": [
+        "Cool hydrogen, in front of a white lamp, removes those colours and leaves dark lines.",
+        "Scintillation light reaches a PMT; pulse height is proportional to deposited energy.",
+        "Energy resolution R = FWHM/E.",
+        "Heavier ions are harder to bend, so they travel a wider arc and land farther along the detector."
+      ],
+      "answer": 2,
+      "explain": "Energy resolution R = FWHM/E.",
+      "reason": "The principle of HPGe vs NaI Resolution is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Energy resolution R = FWHM/E."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in HPGe vs NaI Resolution?",
+      "choices": [
+        "Red arrows: U fission splits to medium A.",
+        "Move the cursor: the shaded band shows $u\\cdot d\\lambda$ — energy in a narrow wavelength range.",
+        "2D: cyan $Re(\\psi)$ above purple |$\\psi$|$^{2}$.",
+        "Cyan = NaI spectrum $\\cdot$ green = HPGe."
+      ],
+      "answer": 3,
+      "explain": "Cyan = NaI spectrum · green = HPGe.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Cyan = NaI spectrum $\\cdot$ green = HPGe."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In HPGe vs NaI Resolution, what does “NaI resolution @ 662 keV” change?",
+      "choices": [
+        "First phasor $e^i\\phi_{1}$ on the unit circle.",
+        "Typical NaI $\\approx 6-8$% FWHM. Higher % = broader peaks.",
+        "Only meaningful while superconducting — sets the levitation gap.",
+        "Higher speed → larger p → shorter de Broglie wavelength."
+      ],
+      "answer": 1,
+      "explain": "Typical NaI ≈ 6–8% FWHM. Higher % = broader peaks.",
+      "reason": "In HPGe vs NaI Resolution, what does “NaI resolution @ 662 keV” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one HPGe vs NaI Resolution requires.",
+      "solution": "The required statement is: Typical NaI $\\approx 6-8$% FWHM. Higher % = broader peaks."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does HPGe vs NaI Resolution actually require?",
+      "choices": [
+        "The law requires: $L^{2}$ and $L_z$ on sphere.",
+        "DEP does not require the particle to carry net charge. The Clausius-Mossotti factor compares the particle's polarizability to the surrounding medium's; a positive value pulls the…",
+        "Semiconductor HPGe peaks are far sharper than scintillator NaI peaks.",
+        "$\\sigma$ is an effective area for scattering."
+      ],
+      "answer": 2,
+      "explain": "Semiconductor HPGe peaks are far sharper than scintillator NaI peaks.",
+      "reason": "Which statement does HPGe vs NaI Resolution actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one HPGe vs NaI Resolution requires.",
+      "solution": "The required statement is: Semiconductor HPGe peaks are far sharper than scintillator NaI peaks."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches HPGe vs NaI Resolution?",
+      "choices": [
+        "X-rays interfere from crystal planes.",
+        "Localized self-sustained ionization at a sharp point or thin wire once the local field exceeds Peek's-law threshold — even when the average gap field stays low.",
+        "Xerographic process: charge the drum, laser-discharge pixels to write a latent image, develop with toner, transfer to paper, fuse with heat and pressure.",
+        "Overlay MCA spectra for the same $\\gamma$ source — sharp HPGe peaks (~0.2%) vs broad NaI (~7%), FWHM and R = FWHM/E."
+      ],
+      "answer": 3,
+      "explain": "Overlay MCA spectra for the same γ source — sharp HPGe peaks (~0.2%) vs broad NaI (~7%), FWHM and R = FWHM/E.",
+      "reason": "Which description matches HPGe vs NaI Resolution? The other choices contradict this law or belong to a different experiment. Only one statement is the one HPGe vs NaI Resolution requires.",
+      "solution": "The required statement is: Overlay MCA spectra for the same $\\gamma$ source — sharp HPGe peaks (~0.2%) vs broad NaI (~7%), FWHM and R = FWHM/E."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of HPGe vs NaI Resolution make?",
+      "choices": [
+        "Born rule: you never see $\\psi$ itself — detections sample |$\\psi$|$^{2}$ one hit at a time.",
+        "Electrons boiled off the cathode are accelerated toward a collector through low-pressure gas.",
+        "A slow neutron can split a uranium-235 nucleus into two lighter fragments, free 2-3 more neutrons, and release about 200 MeV.",
+        "NaI(Tl) scintillators (~6-8% at 662 keV) are cheap and room-temperature."
+      ],
+      "answer": 3,
+      "explain": "NaI(Tl) scintillators (~6–8% at 662 keV) are cheap and room-temperature.",
+      "reason": "The principle of HPGe vs NaI Resolution is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: NaI(Tl) scintillators (~6-8% at 662 keV) are cheap and room-temperature."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab HPGe vs NaI Resolution?",
+      "choices": [
+        "Raise the gradient and the two piles move apart.",
+        "Co-60: HPGe shows two clean peaks; NaI may blend them.",
+        "The bottom card follows the field slider.",
+        "Insulator/OFF: lines go straight through."
+      ],
+      "answer": 1,
+      "explain": "Co-60: HPGe shows two clean peaks; NaI may blend them.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Co-60: HPGe shows two clean peaks; NaI may blend them."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "In HPGe vs NaI Resolution, what does “HPGe resolution @ 662 keV” change?",
+      "choices": [
+        "100-10,000 nuclei. Above ~400, the grid shows a subsample; the count is still fully probabilistic.",
+        "Typical HPGe $\\approx 0.15-0.3$% FWHM. Needs cooling.",
+        "Hotter → brighter, peak at shorter wavelength.",
+        "Raise I and watch arc voltage V fall — negative differential resistance."
+      ],
+      "answer": 1,
+      "explain": "Typical HPGe ≈ 0.15–0.3% FWHM. Needs cooling.",
+      "reason": "In HPGe vs NaI Resolution, what does “HPGe resolution @ 662 keV” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one HPGe vs NaI Resolution requires.",
+      "solution": "The required statement is: Typical HPGe $\\approx 0.15-0.3$% FWHM. Needs cooling."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which full statement fits HPGe vs NaI Resolution?",
+      "choices": [
+        "The law requires: r = mv/(qB) ⇒ r $\\propto$ m/q for fixed v, B.",
+        "The law requires: Principal, angular, magnetic.",
+        "R = FWHM/E, often quoted in percent.",
+        "v = 8.854e-12 $\\times 78 \\times (-0.05) \\times 1e5 / 1e-3 \\approx -3.45e-3$ m/s; magnitude $\\approx 3.45\\times10^{-3}$ m/s."
+      ],
+      "answer": 2,
+      "explain": "R = FWHM/E, often quoted in percent.",
+      "reason": "Which full statement fits HPGe vs NaI Resolution? The other choices contradict this law or belong to a different experiment. Only one statement is the one HPGe vs NaI Resolution requires.",
+      "solution": "The required statement is: R = FWHM/E, often quoted in percent."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these does the principle of HPGe vs NaI Resolution require?",
+      "choices": [
+        "Inspired by classroom blackbody spectrum labs.",
+        "High-purity germanium (~0.2%) resolves close lines but needs cryogenic cooling to keep leakage noise low.",
+        "When an X-ray photon collides with a nearly free electron, the scattered photon emerges at angle $\\theta$ with a longer wavelength.",
+        "Above $T_c$ the material is normal and field lines go straight through; a magnet resting on it will not levitate."
+      ],
+      "answer": 1,
+      "explain": "High-purity germanium (~0.2%) resolves close lines but needs cryogenic cooling to keep leakage noise low.",
+      "reason": "The principle of HPGe vs NaI Resolution is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: High-purity germanium (~0.2%) resolves close lines but needs cryogenic cooling to keep leakage noise low."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

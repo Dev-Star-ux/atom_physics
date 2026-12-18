@@ -1,0 +1,233 @@
+{
+  "moduleId": "neutron_detector",
+  "title": "³He & BF₃ Proportional Counters — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "A $^{3}He$ tube detects neutrons primarily via:",
+      "choices": [
+        "Cherenkov light from neutrons",
+        "photoelectric $\\gamma$ absorption",
+        "$^{3}He(n,p)^{3}H$ charged products",
+        "direct neutron ionization only"
+      ],
+      "answer": 2,
+      "explain": "Neutrons are neutral; capture produces ionizing charged particles.",
+      "reason": "A $^{3}He$ tube detects neutrons primarily via:. The other choices contradict this law or belong to a different experiment. Only one statement is the one $^{3}He$ & $BF_{3}$ Proportional Counters requires.",
+      "solution": "The required statement is: $^{3}He(n,p)^{3}H$ charged products. Neutrons are neutral; capture produces ionizing charged particles."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "$BF_{3}$ tubes use the capture reaction $^{10}B(n$,____$)^{7}Li$.",
+      "answer": "α",
+      "accept": [
+        "α",
+        "alpha",
+        "a"
+      ],
+      "explain": "¹⁰B(n,α)⁷Li releases charged products detected in the gas.",
+      "reason": "$BF_{3}$ tubes use the capture reaction $^{10}B(n$,____$)^{7}Li$. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is $\\alpha. ^{10}B(n,\\alpha)^{7}Li$ releases charged products detected in the gas."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "Thermal neutrons vs fast neutrons in these gas counters:",
+      "choices": [
+        "zero for both",
+        "thermal efficiency is much higher",
+        "equal always",
+        "fast is always higher"
+      ],
+      "answer": 1,
+      "explain": "Capture cross-sections peak at thermal energies; moderators help fast beams.",
+      "reason": "Thermal neutrons vs fast neutrons in these gas counters:. The other choices contradict this law or belong to a different experiment. Only one statement is the one $^{3}He$ & $BF_{3}$ Proportional Counters requires.",
+      "solution": "The required statement is: thermal efficiency is much higher. Capture cross-sections peak at thermal energies; moderators help fast beams."
+    },
+    {
+      "id": "q4",
+      "type": "selection",
+      "prompt": "“Wall effect” in a proportional counter refers to:",
+      "choices": [
+        "moderator melting",
+        "dead time only",
+        "HV cable heating",
+        "partial energy deposit when products hit the wall"
+      ],
+      "answer": 3,
+      "explain": "Charged products that strike the wall deposit less than Q → continuum below the peak.",
+      "reason": "“Wall effect” in a proportional counter refers to:. The other choices contradict this law or belong to a different experiment. Only one statement is the one $^{3}He$ & $BF_{3}$ Proportional Counters requires.",
+      "solution": "The required statement is: partial energy deposit when products hit the wall. Charged products that strike the wall deposit less than Q → continuum below the peak."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. A $^{3}He$ tube detects neutrons primarily via. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: photoelectric $\\gamma$ absorption",
+        "The law requires: Neutrons are neutral; capture produces ionizing charged particles.",
+        "The law requires: direct neutron ionization only",
+        "The law requires: Cherenkov light from neutrons"
+      ],
+      "answer": 1,
+      "explain": "Neutrons are neutral; capture produces ionizing charged particles.",
+      "reason": "Harder follow-up. A $^{3}He$ tube detects neutrons primarily via. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one $^{3}He$ & $BF_{3}$ Proportional Counters requires.",
+      "solution": "The law requires: Neutrons are neutral; capture produces ionizing charged particles."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of $^{3}He$ & $BF_{3}$ Proportional Counters?",
+      "choices": [
+        "Stable species form a valley of stability; radioactive ones decay by $\\alpha, \\beta^{-}, \\beta^{+}$, or other modes toward that valley.",
+        "Neutrons are neutral and leave little direct ionization.",
+        "(2) Drift: the electric field pulls charged particles sideways to grounded plates (drift speed w balances qE against Stokes drag).",
+        "2D is the Wavefiz-style plot; 3D is a chamber — glowing lobes mark likely regions, amber hits fall and stack on the detector."
+      ],
+      "answer": 1,
+      "explain": "Neutrons are neutral and leave little direct ionization.",
+      "reason": "The principle of $^{3}He$ & $BF_{3}$ Proportional Counters is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Neutrons are neutral and leave little direct ionization."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in $^{3}He$ & $BF_{3}$ Proportional Counters?",
+      "choices": [
+        "Shift is independent of initial wavelength.",
+        "Efficiency curve peaks at thermal.",
+        "Compare measured $\\lambda$ with theory.",
+        "Pull rods OUT to raise power; push IN to shut down."
+      ],
+      "answer": 1,
+      "explain": "Efficiency curve peaks at thermal.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Efficiency curve peaks at thermal."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In $^{3}He$ & $BF_{3}$ Proportional Counters, what does “Neutron energy $(log_{10}$ E/eV)” change?",
+      "choices": [
+        "DEP force scales with the cube of particle radius.",
+        "$\\approx -1.6$ is thermal (~0.025 eV). Positive → keV-MeV (fast).",
+        "Gray-Scott feed rate. Higher F tends toward spots.",
+        "Higher energy → smaller scattering angles (faster alphas)."
+      ],
+      "answer": 1,
+      "explain": "≈ −1.6 is thermal (~0.025 eV). Positive → keV–MeV (fast).",
+      "reason": "In $^{3}He$ & $BF_{3}$ Proportional Counters, what does “Neutron energy $(log_{10}$ E/eV)” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one $^{3}He$ & $BF_{3}$ Proportional Counters requires.",
+      "solution": "The required statement is: $\\approx -1.6$ is thermal (~0.025 eV). Positive → keV-MeV (fast)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does $^{3}He$ & $BF_{3}$ Proportional Counters actually require?",
+      "choices": [
+        "The law requires: In electrophoresis, the field acts on the particle's own charge in a stationary fluid. In electroosmosis, the field acts on mobile ions in the electric double…",
+        "The rolling sphere's radius is the striking distance $r_s$, which depends on the prospective stroke current; the sphere's motion traces the boundary of the protected zone.",
+        "Neutrons are neutral; capture produces ionizing charged particles.",
+        "The law requires: Supersaturated vapor condenses along ion trails."
+      ],
+      "answer": 2,
+      "explain": "Neutrons are neutral; capture produces ionizing charged particles.",
+      "reason": "Which statement does $^{3}He$ & $BF_{3}$ Proportional Counters actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one $^{3}He$ & $BF_{3}$ Proportional Counters requires.",
+      "solution": "The required statement is: Neutrons are neutral; capture produces ionizing charged particles."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches $^{3}He$ & $BF_{3}$ Proportional Counters?",
+      "choices": [
+        "Bragg's law $n\\lambda = 2d$ sin $\\theta$ — watch constructive peaks and let an AI discover plane spacing d.",
+        "Detect neutrons via capture charged products; thermal ≫ fast efficiency; optional moderator and wall effect.",
+        "keV X-rays arrive as photons E = $hc/\\lambda$.",
+        "A simple model of a real Pressurised Water Reactor: fission heat → hot water → steam → turbine → electricity."
+      ],
+      "answer": 1,
+      "explain": "Detect neutrons via capture charged products; thermal ≫ fast efficiency; optional moderator and wall effect.",
+      "reason": "Which description matches $^{3}He$ & $BF_{3}$ Proportional Counters? The other choices contradict this law or belong to a different experiment. Only one statement is the one $^{3}He$ & $BF_{3}$ Proportional Counters requires.",
+      "solution": "The required statement is: Detect neutrons via capture charged products; thermal ≫ fast efficiency; optional moderator and wall effect."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of $^{3}He$ & $BF_{3}$ Proportional Counters make?",
+      "choices": [
+        "Free electrons accelerate, ionize gas atoms, and start an avalanche.",
+        "Truncating the series causes overshoot near jumps (Gibbs phenomenon).",
+        "Positively-charged alpha particles are repelled by the atom's positive charge.",
+        "Gas proportional counters detect them through capture reactions that yield charged particles: $^{3}He(n,p)^{3}H$ or $^{10}B(n,\\alpha)^{7}Li$."
+      ],
+      "answer": 3,
+      "explain": "Gas proportional counters detect them through capture reactions that yield charged particles: ³He(n,p)³H or ¹⁰B(n,α)⁷Li.",
+      "reason": "The principle of $^{3}He$ & $BF_{3}$ Proportional Counters is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Gas proportional counters detect them through capture reactions that yield charged particles: $^{3}He(n,p)^{3}H$ or $^{10}B(n,\\alpha)^{7}Li$. Gas proportional counters detect them through capture reactions that yield charged particles: $^{3}He(n,p)^{3}H$ or $^{10}B(n,\\alpha)^{7}Li$."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab $^{3}He$ & $BF_{3}$ Proportional Counters?",
+      "choices": [
+        "The sentence under the cards gives the real size.",
+        "Pulse-height peak near Q; continuum = wall effect.",
+        "2D: traveling matter wave + $\\lambda(v)$ or $\\lambda(E)$ curve (green marker = now).",
+        "Try $\\lambda=100$ pm, d=200 pm, $\\theta=30$° (n=2)."
+      ],
+      "answer": 1,
+      "explain": "Pulse-height peak near Q; continuum = wall effect.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Pulse-height peak near Q; continuum = wall effect."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits $^{3}He$ & $BF_{3}$ Proportional Counters?",
+      "choices": [
+        "$\\lambda =$ decay constant; $T\\frac{1}{2} = ln2/\\lambda$.",
+        "Q = $(m_reactants - m_products)c^{2}$.",
+        "$^{10}B(n,\\alpha)^{7}Li$ releases charged products detected in the gas.",
+        "the product $p\\cdot d (pressure \\times$ electrode spacing)"
+      ],
+      "answer": 2,
+      "explain": "¹⁰B(n,α)⁷Li releases charged products detected in the gas.",
+      "reason": "Which full statement fits $^{3}He$ & $BF_{3}$ Proportional Counters? The other choices contradict this law or belong to a different experiment. Only one statement is the one $^{3}He$ & $BF_{3}$ Proportional Counters requires.",
+      "solution": "The required statement is: $^{10}B(n,\\alpha)^{7}Li$ releases charged products detected in the gas. $^{10}B(n,\\alpha)^{7}Li$ releases charged products detected in the gas."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these does the principle of $^{3}He$ & $BF_{3}$ Proportional Counters require?",
+      "choices": [
+        "Paschen’s law says the breakdown voltage $V_b$ depends only on the product $p\\cdot d (pressure \\times$ gap).",
+        "Davisson and Germer (1927) fired low-energy electrons at a nickel crystal and observed diffraction peaks — proof that electrons are matter waves.",
+        "Classical physics predicted infinite energy at short wavelengths (the ultraviolet catastrophe).",
+        "Thermal neutrons are detected far more efficiently than fast ones; a moderator helps thermalize a fast beam."
+      ],
+      "answer": 3,
+      "explain": "Thermal neutrons are detected far more efficiently than fast ones; a moderator helps thermalize a fast beam.",
+      "reason": "The principle of $^{3}He$ & $BF_{3}$ Proportional Counters is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Thermal neutrons are detected far more efficiently than fast ones; a moderator helps thermalize a fast beam."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these is the law used in $^{3}He$ & $BF_{3}$ Proportional Counters?",
+      "choices": [
+        "$E_C = E\\cdot2\\alpha/(1+2\\alpha)$; continuum ends near this energy.",
+        "The law requires: 1895 cathode-ray experiments.",
+        "thermal efficiency is much higher",
+        "The law requires: P(x) = |$\\psi(x)$|$^{2}$."
+      ],
+      "answer": 2,
+      "explain": "thermal efficiency is much higher",
+      "reason": "Which of these is the law used in $^{3}He$ & $BF_{3}$ Proportional Counters? The other choices contradict this law or belong to a different experiment. Only one statement is the one $^{3}He$ & $BF_{3}$ Proportional Counters requires.",
+      "solution": "The required statement is: thermal efficiency is much higher."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,82 @@
+{
+  "moduleId": "psa_model_viewer",
+  "title": "Plant model — Exercises",
+  "choiceOrder": "shuffled-v1",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "The equipment the PSA talks about: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "Taking a component out of service sets its failure modes to certain and changes the system unavailability.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "Taking a component out of service sets its failure modes to certain and changes the system unavailability.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Taking a component out of service sets its failure modes to certain and changes the system unavailability."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "The equipment the PSA talks about: which statement belongs to this experiment?",
+      "choices": [
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function.",
+        "Taking a component out of service sets its failure modes to certain and changes the system unavailability.",
+        "The plant is safe whenever the reactor is shut down."
+      ],
+      "answer": 2,
+      "explain": "Taking a component out of service sets its failure modes to certain and changes the system unavailability.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Taking a component out of service sets its failure modes to certain and changes the system unavailability."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "The equipment the PSA talks about: which statement belongs to this experiment?",
+      "choices": [
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters.",
+        "The plant is safe whenever the reactor is shut down.",
+        "Taking a component out of service sets its failure modes to certain and changes the system unavailability."
+      ],
+      "answer": 3,
+      "explain": "Taking a component out of service sets its failure modes to certain and changes the system unavailability.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Taking a component out of service sets its failure modes to certain and changes the system unavailability."
+    },
+    {
+      "id": "q4",
+      "type": "selection",
+      "prompt": "The equipment the PSA talks about: which statement belongs to this experiment?",
+      "choices": [
+        "Taking a component out of service sets its failure modes to certain and changes the system unavailability.",
+        "The plant is safe whenever the reactor is shut down.",
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function."
+      ],
+      "answer": 0,
+      "explain": "Taking a component out of service sets its failure modes to certain and changes the system unavailability.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Taking a component out of service sets its failure modes to certain and changes the system unavailability."
+    },
+    {
+      "id": "q5",
+      "type": "selection",
+      "prompt": "The equipment the PSA talks about: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "Taking a component out of service sets its failure modes to certain and changes the system unavailability.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "Taking a component out of service sets its failure modes to certain and changes the system unavailability.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Taking a component out of service sets its failure modes to certain and changes the system unavailability."
+    }
+  ]
+}

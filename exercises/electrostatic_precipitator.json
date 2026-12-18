@@ -1,0 +1,230 @@
+{
+  "moduleId": "electrostatic_precipitator",
+  "title": "Electrostatic Precipitator — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Put the three steps of ESP operation in the correct order:",
+      "choices": [
+        "Electric drift → plate collection → corona charging",
+        "Corona charging → electric drift → plate collection",
+        "Plate collection → corona charging → electric drift",
+        "Corona charging → plate collection → electric drift"
+      ],
+      "answer": 1,
+      "explain": "Ions from the corona wire first charge the dust; the field then drifts charged particles sideways; they finally stick to a grounded plate.",
+      "reason": "Put the three steps of ESP operation in the correct order:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Precipitator requires.",
+      "solution": "The required statement is: Corona charging → electric drift → plate collection. Ions from the corona wire first charge the dust; the field then drifts charged particles sideways; they finally stick to a grounded plate."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "In this teaching model (charge q $\\propto r^{2}$, drag $\\propto$ r), are larger particles generally easier or harder to collect?",
+      "choices": [
+        "Harder — larger particles always fall out of the field region",
+        "No difference — w is independent of r",
+        "Easier — charge grows as $r^{2}$ but drag only as r, so drift velocity w $\\propto$ r increases with size",
+        "Harder — larger particles cannot be charged at all"
+      ],
+      "answer": 2,
+      "explain": "w = qE/(6πμr) with q ∝ r² gives w ∝ r, so bigger particles drift faster and are collected more easily in this model (very fine particles are the hardest to catch).",
+      "reason": "In this teaching model (charge q $\\propto r^{2}$, drag $\\propto$ r), are larger particles generally easier or harder to collect? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Precipitator requires.",
+      "solution": "The required statement is: Easier — charge grows as $r^{2}$ but drag only as r, so drift velocity w $\\propto$ r increases with size. w = $qE/(6\\pi\\mu r)$ with q $\\propto r^{2}$ gives w $\\propto$ r, so bigger particles drift faster and are collected more easily in this model (very fine particles are the hardest to catch)."
+    },
+    {
+      "id": "q3",
+      "type": "blank",
+      "prompt": "As applied voltage increases (with everything else fixed), collection efficiency $\\eta$ ____ (increases/decreases).",
+      "answer": "increases",
+      "accept": [
+        "increases",
+        "increase",
+        "goes up",
+        "rises"
+      ],
+      "explain": "Higher voltage raises E, which raises drift velocity w, which raises η = 1 − e^(−wA/Q).",
+      "reason": "As applied voltage increases (with everything else fixed), collection efficiency $\\eta$ ____ (increases/decreases). The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is increases. Higher voltage raises E, which raises drift velocity w, which raises $\\eta = 1 -$ e^(−wA/Q)."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "Using the Deutsch-Anderson equation $\\eta = 1 -$ e^(-wA/Q), find $\\eta$ for w = 0.08 m/s, A = 4 $m^{2}$, Q = 0.5 $m^{3}/s$.",
+      "answer": 0.48,
+      "tolerance": 0.03,
+      "unit": "",
+      "explain": "wA/Q = 0.08×4/0.5 = 0.64; η = 1 − e^(−0.64) ≈ 1 − 0.527 ≈ 0.473.",
+      "reason": "Using the Deutsch-Anderson equation $\\eta = 1 -$ e^(-wA/Q), find $\\eta$ for w = 0.08 m/s, A = 4 $m^{2}$, Q = 0.5 $m^{3}/s$.. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. wA/Q = $0.08\\times4/0.5 = 0.64$; $\\eta = 1 -$ e^(−0.64) $\\approx 1 - 0.527 \\approx 0.473.$ The value is 0.48."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Put the three steps of ESP operation in the correct order. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: Electric drift → plate collection → corona charging",
+        "The law requires: Corona charging → plate collection → electric drift",
+        "The law requires: Plate collection → corona charging → electric drift",
+        "The law requires: Ions from the corona wire first charge the dust; the field then drifts charged particles sideways; they finally stick to a grounded plate."
+      ],
+      "answer": 3,
+      "explain": "Ions from the corona wire first charge the dust; the field then drifts charged particles sideways; they finally stick to a grounded plate.",
+      "reason": "Harder follow-up. Put the three steps of ESP operation in the correct order. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Precipitator requires.",
+      "solution": "The law requires: Ions from the corona wire first charge the dust; the field then drifts charged particles sideways; they finally stick to a grounded plate."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Electrostatic Precipitator?",
+      "choices": [
+        "Absorption: a photon arrives and the electron jumps up.",
+        "An ESP cleans gas in three steps.",
+        "Solving the Schrödinger equation for hydrogen gives these clouds, the orbitals $\\psi_{nlm}$.",
+        "How often large angles occur reveals the nuclear charge Z."
+      ],
+      "answer": 1,
+      "explain": "An ESP cleans gas in three steps.",
+      "reason": "The principle of Electrostatic Precipitator is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: An ESP cleans gas in three steps."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Electrostatic Precipitator?",
+      "choices": [
+        "Green: D+T fusion moves up from light A.",
+        "The teal path highlights the series on the chart.",
+        "Sweep g, A, and number of equivalent nuclei.",
+        "Switch the field Off to see dust drift straight through uncollected; switch it On to see it charge and pile on the plates."
+      ],
+      "answer": 3,
+      "explain": "Switch the field Off to see dust drift straight through uncollected; switch it On to see it charge and pile on the plates.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Switch the field Off to see dust drift straight through uncollected; switch it On to see it charge and pile on the plates."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Electrostatic Precipitator, what does “this control” change?",
+      "choices": [
+        "Photon energy E = $h\\nu$. Below threshold → no electrons.",
+        "Raise V to strengthen the field and speed up drift (only while the field is On).",
+        "Must exceed $V_b$ for the gap to ever spark.",
+        "Gaussian width in ångströms $(\\approx \\Delta x)$."
+      ],
+      "answer": 1,
+      "explain": "Raise V to strengthen the field and speed up drift (only while the field is On).",
+      "reason": "In Electrostatic Precipitator, what does “this control” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Precipitator requires.",
+      "solution": "The required statement is: Raise V to strengthen the field and speed up drift (only while the field is On)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Electrostatic Precipitator actually require?",
+      "choices": [
+        "The law requires: The incoming photon is copied. Two matching photons leave.",
+        "Corona charging → electric drift → plate collection",
+        "The law requires: Curvature concentrates the field near the sharp tip (Peek's law sets the local onset threshold), so ionization ignites only in a small volume around the point…",
+        "High viscosity resists the jet breaking apart, so it instead stretches and thins under a whipping/bending instability"
+      ],
+      "answer": 1,
+      "explain": "Corona charging → electric drift → plate collection",
+      "reason": "Which statement does Electrostatic Precipitator actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Precipitator requires.",
+      "solution": "The required statement is: Corona charging → electric drift → plate collection."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Electrostatic Precipitator?",
+      "choices": [
+        "lookang-style double slit: wave fringes, photon hits that build interference, or which-path detectors that destroy it.",
+        "Corona wire charges dust, field drifts it onto grounded plates: Deutsch-Anderson collection efficiency vs particle size.",
+        "Intensity raises the rate, not $KE_max$.",
+        "Build your own experiment: drag sources, nuclei, fields, shields, and detectors — connect them, run locally, and let the AI explain what is happening."
+      ],
+      "answer": 1,
+      "explain": "Corona wire charges dust, field drifts it onto grounded plates: Deutsch-Anderson collection efficiency vs particle size.",
+      "reason": "Which description matches Electrostatic Precipitator? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Precipitator requires.",
+      "solution": "The required statement is: Corona wire charges dust, field drifts it onto grounded plates: Deutsch-Anderson collection efficiency vs particle size."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Electrostatic Precipitator make?",
+      "choices": [
+        "U-238 decays through a long chain of $\\alpha$ and $\\beta$ steps.",
+        "(1) Charge: a thin HV wire runs corona and ions attach to dust.",
+        "Below the threshold frequency $\\nu_{0} =$ W/h, no electrons emerge regardless of intensity.",
+        "Detecting which slit each photon took (which-path) destroys the fringes (particle)."
+      ],
+      "answer": 1,
+      "explain": "(1) Charge: a thin HV wire runs corona and ions attach to dust.",
+      "reason": "The principle of Electrostatic Precipitator is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: (1) Charge: a thin HV wire runs corona and ions attach to dust."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "In Electrostatic Precipitator, what does “this control” change?",
+      "choices": [
+        "How fast the packet spreads while propagating.",
+        "Higher activity raises trues and (faster) randoms.",
+        "Charge grows as $r^{2}$, drag grows as r — drift velocity w scales with r.",
+        "Multiplies $\\sigma_{p}$ above the minimum $\\sigma_{p} = \\hbar/(2\\sigma_{x}). 1\\times =$ minimum-uncertainty packet."
+      ],
+      "answer": 2,
+      "explain": "Charge grows as r², drag grows as r — drift velocity w scales with r.",
+      "reason": "In Electrostatic Precipitator, what does “this control” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Precipitator requires.",
+      "solution": "The required statement is: Charge grows as $r^{2}$, drag grows as r — drift velocity w scales with r. Charge grows as $r^{2}$, drag grows as r — drift velocity w scales with r."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Electrostatic Precipitator?",
+      "choices": [
+        "Equal orbitals are filled singly, with the same spin, before any pair is made.",
+        "Ions from the corona wire first charge the dust; the field then drifts charged particles sideways; they finally stick to a grounded plate.",
+        "B = $\\Delta m c^{2}$ from the mass defect relative to free nucleons.",
+        "Classical RJ $\\propto T/\\lambda^{4}$ diverges as $\\lambda$→0."
+      ],
+      "answer": 1,
+      "explain": "Ions from the corona wire first charge the dust; the field then drifts charged particles sideways; they finally stick to a grounded plate.",
+      "reason": "Which full statement fits Electrostatic Precipitator? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Precipitator requires.",
+      "solution": "The required statement is: Ions from the corona wire first charge the dust; the field then drifts charged particles sideways; they finally stick to a grounded plate."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Electrostatic Precipitator require?",
+      "choices": [
+        "Finite-difference time domain (FDTD) updates each cell from neighbours (Laplacian).",
+        "(2) Drift: the electric field pulls charged particles sideways to grounded plates (drift speed w balances qE against Stokes drag).",
+        "The fraction transmitted through thickness L falls as $exp(-L/\\lambda)$.",
+        "Electrons at eV energies have atomic-sized $\\lambda$ — the basis of diffraction and electron microscopy."
+      ],
+      "answer": 1,
+      "explain": "(2) Drift: the electric field pulls charged particles sideways to grounded plates (drift speed w balances qE against Stokes drag).",
+      "reason": "The principle of Electrostatic Precipitator is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: (2) Drift: the electric field pulls charged particles sideways to grounded plates (drift speed w balances qE against Stokes drag)."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In Electrostatic Precipitator, what does “this control” change?",
+      "choices": [
+        "$\\approx -1.6$ is thermal (~0.025 eV). Positive → keV-MeV (fast).",
+        "Larger $\\lambda_L$ means the field penetrates deeper before being screened out.",
+        "Faster gas flow means less time in the duct to drift onto a plate.",
+        "Scattering angle measured from the surface."
+      ],
+      "answer": 2,
+      "explain": "Faster gas flow means less time in the duct to drift onto a plate.",
+      "reason": "In Electrostatic Precipitator, what does “this control” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Electrostatic Precipitator requires.",
+      "solution": "The required statement is: Faster gas flow means less time in the duct to drift onto a plate."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

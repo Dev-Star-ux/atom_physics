@@ -1,0 +1,24 @@
+{
+  "name": "atomic-visual-ai",
+  "version": "0.1.0",
+  "description": "Offline 3D atomic-physics visualizer with in-browser AI (Three.js + TensorFlow.js). Runs in Google Chrome. GPU optional — works on CPU.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.cjs",
+    "watch": "node build.cjs --watch",
+    "serve": "node serve.cjs",
+    "start": "node build.cjs && node serve.cjs",
+    "test": "node test/test_math.mjs && node test/test_pinn.mjs && node test/test_cathode.mjs && node test/test_rutherford.mjs && node test/test_millikan.mjs && node test/test_massspec.mjs && node test/test_photoelectric.mjs && node test/test_assist.mjs && node test/test_mastery.mjs && node test/test_steps.mjs && node test/test_agent.mjs && node test/test_choices.mjs"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.23.1"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0",
+    "@tensorflow/tfjs-backend-wasm": "^4.22.0",
+    "katex": "^0.18.4",
+    "three": "^0.167.1"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "moduleId": "absorption_spectrum",
+  "title": "Absorption Spectra — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "A hot solid by itself gives",
+      "choices": [
+        "dark lines only",
+        "a rainbow",
+        "no light",
+        "a few bright lines"
+      ],
+      "answer": 1,
+      "explain": "Every visible colour is present. That strip is continuous.",
+      "reason": "A hot solid by itself gives. The other choices contradict this law or belong to a different experiment. Only one statement is the one Absorption Spectra requires.",
+      "solution": "The required statement is: a rainbow. Every visible colour is present. That strip is continuous."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "Dark lines in the rainbow appear",
+      "choices": [
+        "when the solid is cold",
+        "where that gas would glow if it were hot",
+        "at random colours",
+        "only for sodium"
+      ],
+      "answer": 1,
+      "explain": "A cool gas removes the same wavelengths it emits.",
+      "reason": "Dark lines in the rainbow appear. The other choices contradict this law or belong to a different experiment. Only one statement is the one Absorption Spectra requires.",
+      "solution": "The required statement is: where that gas would glow if it were hot. A cool gas removes the same wavelengths it emits."
+    },
+    {
+      "id": "q3",
+      "type": "blank",
+      "prompt": "Sunlight has dark lines because cool gas ____ those colours.",
+      "answer": "absorbs",
+      "accept": [
+        "absorbs",
+        "removes",
+        "takes",
+        "blocks"
+      ],
+      "explain": "Cool gas above the Sun absorbs the colours that gas would emit.",
+      "reason": "Sunlight has dark lines because cool gas ____ those colours. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is absorbs. Cool gas above the Sun absorbs the colours that gas would emit."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. A hot solid by itself gives. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: dark lines only",
+        "The law requires: Every visible colour is present. That strip is continuous.",
+        "The law requires: no light",
+        "The law requires: a few bright lines"
+      ],
+      "answer": 1,
+      "explain": "Every visible colour is present. That strip is continuous.",
+      "reason": "Harder follow-up. A hot solid by itself gives. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Absorption Spectra requires.",
+      "solution": "The law requires: Every visible colour is present. That strip is continuous."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Absorption Spectra — Dark Lines?",
+      "choices": [
+        "(3) Collect: dust sticks on the plates; clean gas exits.",
+        "A gas absorbs the same wavelengths it emits.",
+        "Any periodic function can be expanded in sin/cos harmonics.",
+        "Pick an experiment from the list to load a ready layout with basic knowledge, or build your own from the parts tray."
+      ],
+      "answer": 1,
+      "explain": "A gas absorbs the same wavelengths it emits.",
+      "reason": "The principle of Absorption Spectra is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A gas absorbs the same wavelengths it emits."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Absorption Spectra — Dark Lines?",
+      "choices": [
+        "Solid: lines end on the cage with induced +/-.",
+        "Switch hydrogen, helium, and sodium.",
+        "Widen $\\sigma$: |$\\psi$| spreads in x while $\\phi(p)$ narrows.",
+        "Raise T → peak shifts left and brightens."
+      ],
+      "answer": 1,
+      "explain": "Switch hydrogen, helium, and sodium.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Switch hydrogen, helium, and sodium."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "Which statement does Absorption Spectra — Dark Lines actually require?",
+      "choices": [
+        "$\\approx99.3$% of natural U is $^{238}U$.",
+        "The drum is first charged, then selectively exposed by the laser, then toner develops the latent image, which is transferred to paper and finally fused.",
+        "Decreases — the arc has a negative differential resistance, dV/dI < 0",
+        "Every visible colour is present. That strip is continuous."
+      ],
+      "answer": 3,
+      "explain": "Every visible colour is present. That strip is continuous.",
+      "reason": "Which statement does Absorption Spectra — Dark Lines actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Absorption Spectra requires.",
+      "solution": "The required statement is: Every visible colour is present. That strip is continuous."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which description matches Absorption Spectra — Dark Lines?",
+      "choices": [
+        "Photons eject photoelectrons at a photocathode; a dynode cascade multiplies the electron cloud stage by stage into a huge anode current — G = $\\delta^{n}$.",
+        "A hot solid makes a rainbow.",
+        "Every moving particle has wavelength $\\lambda =$ h/p.",
+        "Hollow conductor in an external field $E_{0}$: induced surface charges cancel the field inside — solid conductor shields fully, mesh leaks a little, insulator not at all."
+      ],
+      "answer": 1,
+      "explain": "A hot solid makes a rainbow.",
+      "reason": "Which description matches Absorption Spectra — Dark Lines? The other choices contradict this law or belong to a different experiment. Only one statement is the one Absorption Spectra requires.",
+      "solution": "The required statement is: A hot solid makes a rainbow."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Absorption Spectra — Dark Lines make?",
+      "choices": [
+        "After many detections the histogram converges to |$\\psi_n(x)$|$^{2}$.",
+        "Ions hitting the cathode free more electrons $(\\gamma)$.",
+        "Hot hydrogen glows at a few colours.",
+        "The extra path from the deeper plane is 2d sin $\\theta$."
+      ],
+      "answer": 2,
+      "explain": "Hot hydrogen glows at a few colours.",
+      "reason": "The principle of Absorption Spectra is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Hot hydrogen glows at a few colours."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Absorption Spectra — Dark Lines?",
+      "choices": [
+        "Blue marker = elapsed time on the m-t line.",
+        "The bright lines and the dark gaps move together.",
+        "Dashed arc = rolling sphere; shaded triangle = protected zone; gold marker = (I, $R_p)$.",
+        "3D: watch electrons scatter; detector glows at a Bragg peak."
+      ],
+      "answer": 1,
+      "explain": "The bright lines and the dark gaps move together.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: The bright lines and the dark gaps move together."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which full statement fits Absorption Spectra — Dark Lines?",
+      "choices": [
+        "Rx = $R2\\cdot R3 /$ R1 = (200 $\\times 150) / 100 = 300 \\Omega$.",
+        "Light nuclei take more energy per collision $(\\xi$ factor).",
+        "where that gas would glow if it were hot",
+        "The law requires: Curvature concentrates the field near the sharp tip (Peek's law sets the local onset threshold), so ionization ignites only in a small volume around the point…"
+      ],
+      "answer": 2,
+      "explain": "where that gas would glow if it were hot",
+      "reason": "Which full statement fits Absorption Spectra — Dark Lines? The other choices contradict this law or belong to a different experiment. Only one statement is the one Absorption Spectra requires.",
+      "solution": "The required statement is: where that gas would glow if it were hot."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which picture fits Absorption Spectra — Dark Lines?",
+      "choices": [
+        "Matched |$\\psi(x)$|$^{2}$ and |$\\phi(p)$|$^{2}$ — narrow one, the other widens.",
+        "A hot gas makes bright lines.",
+        "Electrons accelerated in a high-voltage tube produce penetrating X-rays.",
+        "One photon can eject one photoelectron — let an AI discover hc."
+      ],
+      "answer": 1,
+      "explain": "A hot gas makes bright lines.",
+      "reason": "Which picture fits Absorption Spectra — Dark Lines? The other choices contradict this law or belong to a different experiment. Only one statement is the one Absorption Spectra requires.",
+      "solution": "The required statement is: A hot gas makes bright lines."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Absorption Spectra — Dark Lines require?",
+      "choices": [
+        "When it jumps from a higher level $n_{2}$ to a lower $n_{1}$, it emits one photon whose wavelength is fixed by the Rydberg formula.",
+        "Cool hydrogen, in front of a white lamp, removes those colours and leaves dark lines.",
+        "This handbook opens with conservation laws, atomic models, duality, quantum postulates, and nuclear ideas — then lists the working formulas.",
+        "Where the colour vanishes is a node."
+      ],
+      "answer": 1,
+      "explain": "Cool hydrogen, in front of a white lamp, removes those colours and leaves dark lines.",
+      "reason": "The principle of Absorption Spectra is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Cool hydrogen, in front of a white lamp, removes those colours and leaves dark lines."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Absorption Spectra — Dark Lines?",
+      "choices": [
+        "Interference vs photon detection.",
+        "A cool gas removes the same wavelengths it emits.",
+        "Avalanche saturates — GM counts events, it does not measure energy.",
+        "Low-viscosity liquids cannot sustain a continuous jet and break into droplets (electrospray); high-viscosity polymer solutions resist breakup and instead whip into a continuous…"
+      ],
+      "answer": 1,
+      "explain": "A cool gas removes the same wavelengths it emits.",
+      "reason": "Which of these is the law used in Absorption Spectra — Dark Lines? The other choices contradict this law or belong to a different experiment. Only one statement is the one Absorption Spectra requires.",
+      "solution": "The required statement is: A cool gas removes the same wavelengths it emits."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,230 @@
+{
+  "moduleId": "gm_dead_time",
+  "title": "GM Tube: Energy Response & Dead Time — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "In the Geiger region, pulse height vs $\\gamma$ energy is roughly:",
+      "choices": [
+        "zero always",
+        "the same for all energies (saturated)",
+        "proportional to 1/E",
+        "strictly linear with E"
+      ],
+      "answer": 1,
+      "explain": "Avalanche saturates — GM counts events, it does not measure energy.",
+      "reason": "In the Geiger region, pulse height vs $\\gamma$ energy is roughly:. The other choices contradict this law or belong to a different experiment. Only one statement is the one GM Tube: Energy Response & Dead Time requires.",
+      "solution": "The required statement is: the same for all energies (saturated). Avalanche saturates — GM counts events, it does not measure energy."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Non-paralyzable: n = m / (1 + m ____).",
+      "answer": "τ",
+      "accept": [
+        "τ",
+        "tau",
+        "dead time",
+        "τ"
+      ],
+      "explain": "τ = dead time; observed rate n is less than true rate m.",
+      "reason": "Non-paralyzable: n = m / (1 + m ____). The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is $\\tau. \\tau =$ dead time; observed rate n is less than true rate m."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If m = 10000 $s^{-1}$ and $\\tau = 100$ µs, n $\\approx$ ? (non-paralyzable)",
+      "answer": 5000,
+      "tolerance": 50,
+      "unit": "s⁻¹",
+      "explain": "n = 10000/(1+10000·1e-4) = 10000/2 = 5000.",
+      "reason": "If m = 10000 $s^{-1}$ and $\\tau = 100$ µs, n $\\approx$ ? (non-paralyzable). Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. n = 10000/(1+10000·1e-4) = 10000/2 = 5000."
+    },
+    {
+      "id": "q4",
+      "type": "selection",
+      "prompt": "You should operate a GM tube:",
+      "choices": [
+        "below any gas ionization",
+        "only at 0 V",
+        "in continuous discharge",
+        "on the flat Geiger plateau"
+      ],
+      "answer": 3,
+      "explain": "Plateau: nearly constant rate vs HV — stable counting.",
+      "reason": "You should operate a GM tube:. The other choices contradict this law or belong to a different experiment. Only one statement is the one GM Tube: Energy Response & Dead Time requires.",
+      "solution": "The required statement is: on the flat Geiger plateau. Plateau: nearly constant rate vs HV — stable counting."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. In the Geiger region, pulse height vs $\\gamma$ energy is roughly. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: proportional to 1/E",
+        "The law requires: Avalanche saturates — GM counts events, it does not measure energy.",
+        "The law requires: zero always",
+        "The law requires: strictly linear with E"
+      ],
+      "answer": 1,
+      "explain": "Avalanche saturates — GM counts events, it does not measure energy.",
+      "reason": "Harder follow-up. In the Geiger region, pulse height vs $\\gamma$ energy is roughly. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one GM Tube: Energy Response & Dead Time requires.",
+      "solution": "The law requires: Avalanche saturates — GM counts events, it does not measure energy."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of GM Tube: Energy Response & Dead Time?",
+      "choices": [
+        "High-viscosity polymer solutions resist breakup; the jet whips and stretches into a nanofiber (electrospinning).",
+        "The electron is a small magnet (its spin) moving around the nucleus (its orbit).",
+        "In the Geiger region the avalanche saturates, so pulse height is independent of deposited energy — you get counts, not a spectrum.",
+        "A nuclear power plant does not burn fuel like coal."
+      ],
+      "answer": 2,
+      "explain": "In the Geiger region the avalanche saturates, so pulse height is independent of deposited energy — you get counts, not a spectrum.",
+      "reason": "The principle of GM Tube: Energy Response & Dead Time is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: In the Geiger region the avalanche saturates, so pulse height is independent of deposited energy — you get counts, not a spectrum."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to GM Tube: Energy Response & Dead Time?",
+      "choices": [
+        "U-235 + n → fragments A + B + (2-3)n + ~200 MeV $\\cdot$ k = $N_next / N_now$",
+        "n = (m)/(1+m ) m = (n)/(1-n )",
+        "$\\lambda = 1 / (n\\cdot\\sigma) \\cdot$ T = $exp(-L / \\lambda)$",
+        "$\\omega \\propto r^-3/2 (Kepler-like) \\cdot$ radiating electron loses energy → spiral"
+      ],
+      "answer": 1,
+      "explain": "n = (m)/(1+m ) m = (n)/(1-n )",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one GM Tube: Energy Response & Dead Time uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: n = (m)/(1+m ) m = (n)/(1-n )."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in GM Tube: Energy Response & Dead Time?",
+      "choices": [
+        "3D: phase-coloured Re/Im ribbon over a |$\\psi$|$^{2}$ glow.",
+        "Time plot + phase-space spirals (Euler) vs closed loops (leapfrog).",
+        "v-field heatmap evolves in time.",
+        "Green pulses = counted $\\cdot$ red = lost in $\\tau$."
+      ],
+      "answer": 3,
+      "explain": "Green pulses = counted · red = lost in τ.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Green pulses = counted $\\cdot$ red = lost in $\\tau$."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does GM Tube: Energy Response & Dead Time actually require?",
+      "choices": [
+        "fission cross-section peaks at low energy",
+        "the same for all energies (saturated)",
+        "R = FWHM/E, often quoted in percent.",
+        "The drum is first charged, then selectively exposed by the laser, then toner develops the latent image, which is transferred to paper and finally fused."
+      ],
+      "answer": 1,
+      "explain": "the same for all energies (saturated)",
+      "reason": "Which statement does GM Tube: Energy Response & Dead Time actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one GM Tube: Energy Response & Dead Time requires.",
+      "solution": "The required statement is: the same for all energies (saturated)."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches GM Tube: Energy Response & Dead Time?",
+      "choices": [
+        "Short-lived $\\beta^{+}$ tracers (F-18 FDG) decay with known $T\\frac{1}{2}$; annihilation $\\gamma$ pairs detected in a PET ring.",
+        "Why a Geiger counter cannot measure energy, how dead time loses counts at high rate, and the HV plateau.",
+        "Silver atoms fly through an uneven magnet.",
+        "Tune $\\lambda$, d, and L — let an AI discover slit separation from fringe-spacing data."
+      ],
+      "answer": 1,
+      "explain": "Why a Geiger counter cannot measure energy, how dead time loses counts at high rate, and the HV plateau.",
+      "reason": "Which description matches GM Tube: Energy Response & Dead Time? The other choices contradict this law or belong to a different experiment. Only one statement is the one GM Tube: Energy Response & Dead Time requires.",
+      "solution": "The required statement is: Why a Geiger counter cannot measure energy, how dead time loses counts at high rate, and the HV plateau."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of GM Tube: Energy Response & Dead Time make?",
+      "choices": [
+        "Nuclear spins align with $B_{0} (longitudinal M_z)$.",
+        "The Paschen curve is U-shaped: both very small and very large $p\\cdot d$ need higher voltage to strike.",
+        "A liquid at a high-voltage nozzle faces a grounded collector.",
+        "After each count the tube is “dead” for time $\\tau$; at high true rates m many events are missed."
+      ],
+      "answer": 3,
+      "explain": "After each count the tube is “dead” for time τ; at high true rates m many events are missed.",
+      "reason": "The principle of GM Tube: Energy Response & Dead Time is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: After each count the tube is “dead” for time $\\tau$; at high true rates m many events are missed."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab GM Tube: Energy Response & Dead Time?",
+      "choices": [
+        "Top: target (dashed) vs partial sum.",
+        "Gold dot = your (m,n) on the curve.",
+        "The teal path highlights the series on the chart.",
+        "Red arrows: U fission splits to medium A."
+      ],
+      "answer": 1,
+      "explain": "Gold dot = your (m,n) on the curve.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Gold dot = your (m,n) on the curve."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits GM Tube: Energy Response & Dead Time?",
+      "choices": [
+        "Fluorodeoxyglucose labeled with $^{18}F$ is widely used.",
+        "Radon is a gaseous decay product that can accumulate.",
+        "Mobile free charges move to the surface and rearrange until the net field inside the conductor (and any cavity it encloses) is zero — that is what 'electrostatic equilibrium'…",
+        "Avalanche saturates — GM counts events, it does not measure energy."
+      ],
+      "answer": 3,
+      "explain": "Avalanche saturates — GM counts events, it does not measure energy.",
+      "reason": "Which full statement fits GM Tube: Energy Response & Dead Time? The other choices contradict this law or belong to a different experiment. Only one statement is the one GM Tube: Energy Response & Dead Time requires.",
+      "solution": "The required statement is: Avalanche saturates — GM counts events, it does not measure energy."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these does the principle of GM Tube: Energy Response & Dead Time require?",
+      "choices": [
+        "The fraction transmitted through thickness L falls as $exp(-L/\\lambda)$.",
+        "Non-paralyzable model: n = $m/(1+m\\tau)$.",
+        "Raising the plate voltage increases the upward electric force; when it exactly balances gravity the drop floats.",
+        "A solar cell: photons at a p-n junction create e-h pairs swept to contacts, driving current through a load."
+      ],
+      "answer": 1,
+      "explain": "Non-paralyzable model: n = m/(1+mτ).",
+      "reason": "The principle of GM Tube: Energy Response & Dead Time is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Non-paralyzable model: n = $m/(1+m\\tau)$."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "What should you watch in GM Tube: Energy Response & Dead Time?",
+      "choices": [
+        "Fire a batch of ~40 — expect a few bright gold/red bends.",
+        "Energy view: flat bars vs proportional rising bars.",
+        "Both screens are on the board at once.",
+        "Left: eigenvectors from matrix."
+      ],
+      "answer": 1,
+      "explain": "Energy view: flat bars vs proportional rising bars.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Energy view: flat bars vs proportional rising bars."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

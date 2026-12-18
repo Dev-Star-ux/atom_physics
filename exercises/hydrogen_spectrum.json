@@ -1,0 +1,213 @@
+{
+  "moduleId": "hydrogen_spectrum",
+  "title": "Hydrogen Atomic Spectrum — Rydberg Formula — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Hydrogen emission lines come from electrons:",
+      "choices": [
+        "annihilating protons",
+        "jumping between levels",
+        "only vibrating molecules",
+        "orbiting with any energy"
+      ],
+      "answer": 1,
+      "explain": "ΔE = hf for transitions.",
+      "reason": "Hydrogen emission lines come from electrons:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Hydrogen Atomic Spectrum — Rydberg Formula requires.",
+      "solution": "The required statement is: jumping between levels. $\\Delta E =$ hf for transitions."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "The Balmer series involves transitions ending at n = ____.",
+      "answer": "2",
+      "accept": [
+        "2",
+        "n=2"
+      ],
+      "explain": "Balmer: n→2.",
+      "reason": "The Balmer series involves transitions ending at n = ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is 2. Balmer: n→2."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If $E_{2} = -3.4$ eV and $E_{3} = -1.51$ eV, photon energy |$\\Delta E$| in eV $\\approx$?",
+      "answer": 1.89,
+      "tolerance": 0.05,
+      "unit": "eV",
+      "explain": "3.4 − 1.51 = 1.89 eV.",
+      "reason": "If $E_{2} = -3.4$ eV and $E_{3} = -1.51$ eV, photon energy |$\\Delta E$| in eV $\\approx$. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. 3.4 − 1.51 = 1.89 eV."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Hydrogen emission lines come from electrons. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: orbiting with any energy",
+        "The law requires: $\\Delta E =$ hf for transitions.",
+        "The law requires: annihilating protons",
+        "The law requires: only vibrating molecules"
+      ],
+      "answer": 1,
+      "explain": "ΔE = hf for transitions.",
+      "reason": "Harder follow-up. Hydrogen emission lines come from electrons. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Hydrogen Atomic Spectrum — Rydberg Formula requires.",
+      "solution": "The law requires: $\\Delta E =$ hf for transitions."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Hydrogen Atomic Spectrum — Rydberg Formula?",
+      "choices": [
+        "Charge Z and mass number A are conserved (photons carry neither).",
+        "Each bright line is a photon emitted when the electron drops from level $n_{2}$ to $n_{1}$.",
+        "A beam particle travels in a straight line until it strikes one.",
+        "Free electrons accelerate, ionize gas atoms, and start an avalanche."
+      ],
+      "answer": 1,
+      "explain": "Each bright line is a photon emitted when the electron drops from level n₂ to n₁.",
+      "reason": "The principle of Hydrogen Atomic Spectrum — Rydberg Formula is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Each bright line is a photon emitted when the electron drops from level $n_{2}$ to $n_{1}$. Each bright line is a photon emitted when the electron drops from level $n_{2}$ to $n_{1}$."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Hydrogen Atomic Spectrum — Rydberg Formula?",
+      "choices": [
+        "v = $\\sqrt{2\\cdot(e/m)\\cdot V_acc} \\cdot$ balance: v = E/B",
+        "(1)/( $)=R_H ( 1n_1^2- 1n_2^2 )$",
+        "dM/dt = $\\gamma$ M $\\times$ B $- (M_x/T2$, $M_y/T2, (M_z-M_{0})/T1) \\cdot f_L = \\gamma B_{0}/2\\pi$",
+        "$I_CL V^3/2 (space-charge$ limited)"
+      ],
+      "answer": 1,
+      "explain": "(1)/( )=R_H ( 1n_1^2- 1n_2^2 )",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Hydrogen Atomic Spectrum — Rydberg Formula uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: (1)/( $)=R_H ( 1n_1^2- 1n_2^2 )$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Hydrogen Atomic Spectrum — Rydberg Formula?",
+      "choices": [
+        "Green: D+T fusion moves up from light A.",
+        "2D: energy ladder with coloured transition arrows and emission strip.",
+        "Markers show $1\\times, 2\\times, 3\\times$ half-life.",
+        "Raise the gradient and the two piles move apart."
+      ],
+      "answer": 1,
+      "explain": "2D: energy ladder with coloured transition arrows and emission strip.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: 2D: energy ladder with coloured transition arrows and emission strip."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Hydrogen Atomic Spectrum — Rydberg Formula, what does “Upper level $n_{2}$” change?",
+      "choices": [
+        "Aluminium is 13. Copper is 29. Zinc is 30.",
+        "Electron drops from $n_{2}$ to the series ground level $n_{1}$.",
+        "Only affects the mesh material — smaller holes shield better.",
+        "Known, adjustable resistor used to null the bridge."
+      ],
+      "answer": 1,
+      "explain": "Electron drops from n₂ to the series ground level n₁.",
+      "reason": "In Hydrogen Atomic Spectrum — Rydberg Formula, what does “Upper level $n_{2}$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Hydrogen Atomic Spectrum — Rydberg Formula requires.",
+      "solution": "The required statement is: Electron drops from $n_{2}$ to the series ground level $n_{1}$. Electron drops from $n_{2}$ to the series ground level $n_{1}$."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Hydrogen Atomic Spectrum — Rydberg Formula actually require?",
+      "choices": [
+        "At low $p\\cdot d$ electrons lack enough collisions to ionize; at high $p\\cdot d$ they collide too often to gain enough energy between collisions — both raise $V_b$, leaving a minimum in between.",
+        "The law requires: $\\Delta E =$ hf for transitions.",
+        "The law requires: $\\Delta x \\Delta p \\ge \\hbar/2.$",
+        "Spin and orbit can sit two ways, so one jump has two energies."
+      ],
+      "answer": 1,
+      "explain": "The law requires: ΔE = hf for transitions.",
+      "reason": "Which statement does Hydrogen Atomic Spectrum — Rydberg Formula actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Hydrogen Atomic Spectrum — Rydberg Formula requires.",
+      "solution": "The law requires: $\\Delta E =$ hf for transitions."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Hydrogen Atomic Spectrum — Rydberg Formula?",
+      "choices": [
+        "Put the cool gas in front of the rainbow and dark lines appear in exactly those places.",
+        "Schroeder-style well: superpose n=1…8, watch phasors rotate, and see Re/Im or |$\\psi$|$^{2}$.",
+        "Balmer, Lyman, and Paschen series follow $1/\\lambda = R_H(1/n_{1}^{2} - 1/n_{2}^{2})$.",
+        "Plot $\\lambda$ vs speed or energy (MatterWaveX-style), watch the matter wave, and let an AI discover h."
+      ],
+      "answer": 2,
+      "explain": "Balmer, Lyman, and Paschen series follow 1/λ = R_H(1/n₁² − 1/n₂²).",
+      "reason": "Which description matches Hydrogen Atomic Spectrum — Rydberg Formula? The other choices contradict this law or belong to a different experiment. Only one statement is the one Hydrogen Atomic Spectrum — Rydberg Formula requires.",
+      "solution": "The required statement is: Balmer, Lyman, and Paschen series follow $1/\\lambda = R_H(1/n_{1}^{2} - 1/n_{2}^{2})$. Balmer, Lyman, and Paschen series follow $1/\\lambda = R_H(1/n_{1}^{2} - 1/n_{2}^{2})$."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Hydrogen Atomic Spectrum — Rydberg Formula use the measured law?",
+      "choices": [
+        "Wien's law links peak wavelength and temperature: $\\lambda_max =$ b/T.",
+        "For a Gaussian packet the product $\\Delta x\\cdot\\Delta p$ equals $\\hbar/2$ exactly.",
+        "Each spectral line wavelength is fixed by the Rydberg formula with one unknown scale factor $R_H$.",
+        "The AI fits E(t) $\\approx 100 - rate\\cdot t$ to noisy samples and grid-searches the decay rate."
+      ],
+      "answer": 2,
+      "explain": "Each spectral line wavelength is fixed by the Rydberg formula with one unknown scale factor R_H.",
+      "reason": "How does Hydrogen Atomic Spectrum — Rydberg Formula use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Hydrogen Atomic Spectrum — Rydberg Formula requires.",
+      "solution": "The required statement is: Each spectral line wavelength is fixed by the Rydberg formula with one unknown scale factor $R_H$."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Hydrogen Atomic Spectrum — Rydberg Formula?",
+      "choices": [
+        "Parallel atomic planes separated by d. Specular reflection plus interference produces Bragg peaks — wave nature of X-rays.",
+        "Single proton — hydrogen is the simplest atom.",
+        "Negative plate completes the capacitor gap that deflects the beam.",
+        "High-speed electrons slam into metal — sudden deceleration emits X-rays."
+      ],
+      "answer": 1,
+      "explain": "Single proton — hydrogen is the simplest atom.",
+      "reason": "Which detail is true in Hydrogen Atomic Spectrum — Rydberg Formula? The other choices contradict this law or belong to a different experiment. Only one statement is the one Hydrogen Atomic Spectrum — Rydberg Formula requires.",
+      "solution": "The required statement is: Single proton — hydrogen is the simplest atom."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Hydrogen Atomic Spectrum — Rydberg Formula make?",
+      "choices": [
+        "Finite light/statistics broaden peaks (FWHM).",
+        "The Rydberg formula links wavelength to the quantum numbers.",
+        "It splits uranium atoms (fission).",
+        "When both midpoints are at the same voltage, no current flows through the galvanometer — the bridge is balanced."
+      ],
+      "answer": 1,
+      "explain": "The Rydberg formula links wavelength to the quantum numbers.",
+      "reason": "The principle of Hydrogen Atomic Spectrum — Rydberg Formula is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The Rydberg formula links wavelength to the quantum numbers."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Hydrogen Atomic Spectrum — Rydberg Formula?",
+      "choices": [
+        "Solid: lines end on the cage with induced +/-.",
+        "3D: Bohr orbits + ladder + spectrum panel.",
+        "Orange pieces flying out = fission fragments.",
+        "Green badges show what each sensor sees."
+      ],
+      "answer": 1,
+      "explain": "3D: Bohr orbits + ladder + spectrum panel.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: 3D: Bohr orbits + ladder + spectrum panel."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

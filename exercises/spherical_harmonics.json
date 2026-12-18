@@ -1,0 +1,216 @@
+{
+  "moduleId": "spherical_harmonics",
+  "title": "Spherical Harmonics Yₗᵐ — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "$Y_l^m$ are eigenfunctions of:",
+      "choices": [
+        "time translation only",
+        "angular momentum operators",
+        "only radial r",
+        "mass matrix"
+      ],
+      "answer": 1,
+      "explain": "L² and L_z on sphere.",
+      "reason": "$Y_l^m$ are eigenfunctions of:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Spherical Harmonics $Y_{l}$ᵐ requires.",
+      "solution": "The required statement is: angular momentum operators. $L^{2}$ and $L_z$ on sphere."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "For given l, m ranges from -l to ____.",
+      "answer": "l",
+      "accept": [
+        "l",
+        "+l"
+      ],
+      "explain": "m=-l,…,l.",
+      "reason": "For given l, m ranges from -l to ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is l. m=-l,…,l."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "How many m values for l=2?",
+      "answer": 5,
+      "tolerance": 0,
+      "unit": "",
+      "explain": "2l+1=5.",
+      "reason": "How many m values for l=2. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. 2l+1=5."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. $Y_l^m$ are eigenfunctions of. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: only radial r",
+        "The law requires: $L^{2}$ and $L_z$ on sphere.",
+        "The law requires: time translation only",
+        "The law requires: mass matrix"
+      ],
+      "answer": 1,
+      "explain": "L² and L_z on sphere.",
+      "reason": "Harder follow-up. $Y_l^m$ are eigenfunctions of. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spherical Harmonics $Y_{l}$ᵐ requires.",
+      "solution": "The law requires: $L^{2}$ and $L_z$ on sphere. $L^{2}$ and $L_z$ on sphere."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Spherical Harmonics $Y_{l}$ᵐ?",
+      "choices": [
+        "PET accepts events when both detectors fire within a coincidence window.",
+        "An electron in an atom isn't a dot on an orbit — it's a cloud of probability.",
+        "Light is neither purely wave nor purely particle.",
+        "$Y_{l}$ᵐ are eigenfunctions of $L^{2}$ and $L_z$ on the sphere."
+      ],
+      "answer": 3,
+      "explain": "Yₗᵐ are eigenfunctions of L² and L_z on the sphere.",
+      "reason": "The principle of Spherical Harmonics $Y_{l}$ᵐ is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: $Y_{l}$ᵐ are eigenfunctions of $L^{2}$ and $L_z$ on the sphere. $Y_{l}$ᵐ are eigenfunctions of $L^{2}$ and $L_z$ on the sphere."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Spherical Harmonics $Y_{l}$ᵐ?",
+      "choices": [
+        "At V $\\approx 54$ V the first peak is near $\\theta \\approx 50$° (Ni D $\\approx 218$ pm).",
+        "Heatmap over $\\theta (vertical)$ and $\\phi (horizontal)$.",
+        "Both screens are on the board at once.",
+        "Green: D+T fusion moves up from light A."
+      ],
+      "answer": 1,
+      "explain": "Heatmap over θ (vertical) and φ (horizontal).",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Heatmap over $\\theta (vertical)$ and $\\phi (horizontal)$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Spherical Harmonics $Y_{l}$ᵐ, what does “Orbital $\\ell$” change?",
+      "choices": [
+        "Classical theory ties KE to brightness; experiment does not.",
+        "Total angular momentum quantum number (0…4).",
+        "Rotates the Bloch arrow around z — phase until you interfere.",
+        "Incident particle energy (teaching units)."
+      ],
+      "answer": 1,
+      "explain": "Total angular momentum quantum number (0…4).",
+      "reason": "In Spherical Harmonics $Y_{l}$ᵐ, what does “Orbital $\\ell$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spherical Harmonics $Y_{l}$ᵐ requires.",
+      "solution": "The required statement is: Total angular momentum quantum number (0…4)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Spherical Harmonics $Y_{l}$ᵐ actually require?",
+      "choices": [
+        "Large-angle $\\alpha$ scatters require a compact massive nucleus.",
+        "The law requires: 90° tips M from +z into the xy plane — FID is detected.",
+        "The law requires: $L^{2}$ and $L_z$ on sphere.",
+        "The law requires: Heating the cathode lets the high-energy tail of the electron thermal distribution climb over the work function barrier W and leave the surface."
+      ],
+      "answer": 2,
+      "explain": "The law requires: L² and L_z on sphere.",
+      "reason": "Which statement does Spherical Harmonics $Y_{l}$ᵐ actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spherical Harmonics $Y_{l}$ᵐ requires.",
+      "solution": "The law requires: $L^{2}$ and $L_z$ on sphere. The law requires: $L^{2}$ and $L_z$ on sphere."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Spherical Harmonics $Y_{l}$ᵐ?",
+      "choices": [
+        "A single spectral line splits into three when the atom sits in a magnetic field.",
+        "2D map of |$Y_{l}$ᵐ$(\\theta,\\phi)$|$^{2}$ — quantum angular momentum shapes.",
+        "An AI measures the Compton wavelength $\\lambda_C$ from shift data.",
+        "Electrons scatter from a Ni crystal with intensity peaks at Bragg angles."
+      ],
+      "answer": 1,
+      "explain": "2D map of |Yₗᵐ(θ,φ)|² — quantum angular momentum shapes.",
+      "reason": "Which description matches Spherical Harmonics $Y_{l}$ᵐ? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spherical Harmonics $Y_{l}$ᵐ requires.",
+      "solution": "The required statement is: 2D map of |$Y_{l}$ᵐ$(\\theta,\\phi)$|$^{2}$ — quantum angular momentum shapes. 2D map of |$Y_{l}$ᵐ$(\\theta,\\phi)$|$^{2}$ — quantum angular momentum shapes."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Spherical Harmonics $Y_{l}$ᵐ make?",
+      "choices": [
+        "Power P = VI is still large because I is large.",
+        "An orbital holds at most two electrons, and those two must have opposite spins.",
+        "Heisenberg (1927): you cannot know position and momentum sharply at once.",
+        "They label atomic orbital angular patterns."
+      ],
+      "answer": 3,
+      "explain": "They label atomic orbital angular patterns.",
+      "reason": "The principle of Spherical Harmonics $Y_{l}$ᵐ is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: They label atomic orbital angular patterns."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "In Spherical Harmonics $Y_{l}$ᵐ, what does “Magnetic m” change?",
+      "choices": [
+        "Photon energy E = $h\\nu$. Below threshold → no electrons.",
+        "Azimuthal quantum number $(-\\ell$…$+\\ell)$.",
+        "Charge grows as $r^{2}$, drag grows as r — drift velocity w scales with r.",
+        "How well we keep particles together (tokamak-style boost)."
+      ],
+      "answer": 1,
+      "explain": "Azimuthal quantum number (−ℓ…+ℓ).",
+      "reason": "In Spherical Harmonics $Y_{l}$ᵐ, what does “Magnetic m” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Spherical Harmonics $Y_{l}$ᵐ requires.",
+      "solution": "The required statement is: Azimuthal quantum number $(-\\ell$…$+\\ell)$."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to Spherical Harmonics $Y_{l}$ᵐ?",
+      "choices": [
+        "Total angular momentum quantum number (0…4).",
+        "(1) Charge: a corona (or charge roller) gives the drum a uniform surface voltage.",
+        "2D map of |$Y_{l}$ᵐ$(\\theta,\\phi)$|$^{2}$ — quantum angular momentum shapes.",
+        "They label atomic orbital angular patterns."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Spherical Harmonics Yₗᵐ.",
+      "reason": "Three of these statements are facts of Spherical Harmonics $Y_{l}$ᵐ. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: (1) Charge: a corona (or charge roller) gives the drum a uniform surface voltage. That statement is not the law of Spherical Harmonics $Y_{l}$ᵐ."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which of these is about a different experiment, not Spherical Harmonics $Y_{l}$ᵐ?",
+      "choices": [
+        "Heatmap over $\\theta (vertical)$ and $\\phi (horizontal)$.",
+        "They label atomic orbital angular patterns.",
+        "n = It/(zF) = $(1.0\\times965)/(2\\times96485) \\approx 5.00\\times10^{-3}$ mol; m = nM $\\approx 5.00\\times10^{-3} \\times 63.55 \\approx 0.318$ g.",
+        "Azimuthal quantum number $(-\\ell$…$+\\ell)$."
+      ],
+      "answer": 2,
+      "explain": "That statement is not the law of Spherical Harmonics Yₗᵐ.",
+      "reason": "Three of these statements are facts of Spherical Harmonics $Y_{l}$ᵐ. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: n = It/(zF) = $(1.0\\times965)/(2\\times96485) \\approx 5.00\\times10^{-3}$ mol; m = nM $\\approx 5.00\\times10^{-3} \\times 63.55 \\approx 0.318$ g. That statement is not the law of Spherical Harmonics $Y_{l}$ᵐ."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which line is out of place for Spherical Harmonics $Y_{l}$ᵐ?",
+      "choices": [
+        "Azimuthal quantum number $(-\\ell$…$+\\ell)$.",
+        "Power P = VI is still large because I is large.",
+        "The law requires: $L^{2}$ and $L_z$ on sphere.",
+        "Heatmap over $\\theta (vertical)$ and $\\phi (horizontal)$."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Spherical Harmonics Yₗᵐ.",
+      "reason": "Three of these statements are facts of Spherical Harmonics $Y_{l}$ᵐ. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Power P = VI is still large because I is large. That statement is not the law of Spherical Harmonics $Y_{l}$ᵐ."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

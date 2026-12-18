@@ -1,0 +1,230 @@
+{
+  "moduleId": "meissner_effect",
+  "title": "Meissner Effect — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "What distinguishes the Meissner effect from a material simply being a perfect conductor (zero resistance)?",
+      "choices": [
+        "A perfect conductor expels fields but a superconductor does not",
+        "The superconductor actively expels an existing field, whereas a perfect conductor would only freeze in whatever field was present when it became resistance-free",
+        "The Meissner effect only applies above $T_c$",
+        "They are exactly the same phenomenon"
+      ],
+      "answer": 1,
+      "explain": "Zero resistance alone would trap (freeze) any pre-existing field. The Meissner effect actively pushes the field out of the bulk below T_c, regardless of field history — a distinct, stronger statement about the superconducting phase.",
+      "reason": "What distinguishes the Meissner effect from a material simply being a perfect conductor (zero resistance)? The other choices contradict this law or belong to a different experiment. Only one statement is the one Meissner Effect requires.",
+      "solution": "The required statement is: The superconductor actively expels an existing field, whereas a perfect conductor would only freeze in whatever field was present when it became resistance-free. Zero resistance alone would trap (freeze) any pre-existing field. The Meissner effect actively pushes the field out of the bulk below $T_c$, regardless of field history — a distinct, stronger statement about the superconducting phase."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "At depth x = $\\lambda_L (one$ London penetration depth) inside the superconductor, the field has dropped to ____ of its surface value $B_0.$",
+      "answer": "1/e",
+      "accept": [
+        "1/e",
+        "0.37",
+        "37%",
+        "≈37%"
+      ],
+      "explain": "B(λ_L) = B_0 e^(−λ_L/λ_L) = B_0/e ≈ 0.368 B_0, about 37% of the surface value.",
+      "reason": "At depth x = $\\lambda_L (one$ London penetration depth) inside the superconductor, the field has dropped to ____ of its surface value $B_0.$. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is 1/e. $B(\\lambda_L) = B_0$ e^$(-\\lambda_L/\\lambda_L) = B_0/e \\approx 0.368 B_0$, about 37% of the surface value."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "Why does the small magnet levitate above the puck when T<$T_c$ but rest directly on it when $T\\ge T_c$?",
+      "choices": [
+        "The magnet's field reverses direction above $T_c$",
+        "Below $T_c$ the puck expels the magnet's field and the resulting screening currents repel the magnet; above $T_c$ the puck is normal and the field passes through with no repulsion",
+        "The puck becomes heavier above $T_c$",
+        "Levitation is caused by air pressure, unrelated to temperature"
+      ],
+      "answer": 1,
+      "explain": "Diamagnetic repulsion from the Meissner screening currents supports the magnet's weight only while the puck is superconducting; once T ≥ T_c the field simply penetrates and there is no repulsive force.",
+      "reason": "Why does the small magnet levitate above the puck when T<$T_c$ but rest directly on it when $T\\ge T_c$? The other choices contradict this law or belong to a different experiment. Only one statement is the one Meissner Effect requires.",
+      "solution": "The required statement is: Below $T_c$ the puck expels the magnet's field and the resulting screening currents repel the magnet; above $T_c$ the puck is normal and the field passes through with no repulsion. Diamagnetic repulsion from the Meissner screening currents supports the magnet's weight only while the puck is superconducting; once T $\\ge T_c$ the field simply penetrates and there is no repulsive force."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "If $B_0 = 20$ mT and $\\lambda_L = 150$ nm, what is B(x) at depth x = 300 nm (T<$T_c)$? Use B(x) = $B_0$ e^$(-x/\\lambda_L)$.",
+      "answer": 2.71,
+      "tolerance": 0.3,
+      "unit": "mT",
+      "explain": "x/λ_L = 2, so B = 20·e^(−2) ≈ 20 × 0.1353 ≈ 2.71 mT.",
+      "reason": "If $B_0 = 20$ mT and $\\lambda_L = 150$ nm, what is B(x) at depth x = 300 nm (T<$T_c)$? Use B(x) = $B_0$ e^$(-x/\\lambda_L)$.. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $x/\\lambda_L = 2$, so B = 20·e^(−2) $\\approx 20 \\times 0.1353 \\approx 2.71$ mT."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. What distinguishes the Meissner effect from a material simply being a perfect conductor (zero resistance)? Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: A perfect conductor expels fields but a superconductor does not",
+        "The law requires: Zero resistance alone would trap (freeze) any pre-existing field. The Meissner effect actively pushes the field out of the bulk below $T_c$, regardless of field history — a distinct, stronger statement about the supercondu",
+        "The law requires: They are exactly the same phenomenon",
+        "The law requires: The Meissner effect only applies above $T_c$"
+      ],
+      "answer": 1,
+      "explain": "Zero resistance alone would trap (freeze) any pre-existing field. The Meissner effect actively pushes the field out of the bulk below T_c, regardless of field history — a distinct, stronger statement about the supercondu",
+      "reason": "Harder follow-up. What distinguishes the Meissner effect from a material simply being a perfect conductor (zero resistance)? Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Meissner Effect requires.",
+      "solution": "The law requires: Zero resistance alone would trap (freeze) any pre-existing field. The Meissner effect actively pushes the field out of the bulk below $T_c$, regardless of field history — a distinct, stronger statement about the supercondu."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Meissner Effect — Perfect Diamagnetism?",
+      "choices": [
+        "Hard walls at the edges keep the particle in 0 < x < 1.",
+        "Below $T_c$ a Type-I superconductor is not just a perfect conductor — it actively expels magnetic flux from its bulk (Meissner effect) via persistent surface screening currents.",
+        "Hot hydrogen glows at a few colours.",
+        "The Paschen curve is U-shaped: both very small and very large $p\\cdot d$ need higher voltage to strike."
+      ],
+      "answer": 1,
+      "explain": "Below T_c a Type-I superconductor is not just a perfect conductor — it actively expels magnetic flux from its bulk (Meissner effect) via persistent surface screening currents.",
+      "reason": "The principle of Meissner Effect is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Below $T_c$ a Type-I superconductor is not just a perfect conductor — it actively expels magnetic flux from its bulk (Meissner effect) via persistent surface screening currents."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Meissner Effect — Perfect Diamagnetism?",
+      "choices": [
+        "The teal path highlights the series on the chart.",
+        "Bottom plot: red barrier vs green KE from temperature.",
+        "Below $T_c$: expelled field + hovering magnet.",
+        "The bright lines and the dark gaps move together."
+      ],
+      "answer": 2,
+      "explain": "Below T_c: expelled field + hovering magnet.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Below $T_c$: expelled field + hovering magnet."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Meissner Effect — Perfect Diamagnetism, what does “Temperature T” change?",
+      "choices": [
+        "How hard the pump pushes water through the core. Low pump + high power = overheating.",
+        "Raise voltage to increase the field everywhere, including at the tip.",
+        "Sweep across $T_c$ to switch between superconducting and normal states.",
+        "Applied electric field along the channel."
+      ],
+      "answer": 2,
+      "explain": "Sweep across T_c to switch between superconducting and normal states.",
+      "reason": "In Meissner Effect — Perfect Diamagnetism, what does “Temperature T” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Meissner Effect requires.",
+      "solution": "The required statement is: Sweep across $T_c$ to switch between superconducting and normal states."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Meissner Effect — Perfect Diamagnetism actually require?",
+      "choices": [
+        "The law requires: $\\Delta\\lambda = \\lambda_C (1 -$ cos $\\theta)$.",
+        "$\\alpha$ particles from radioactive sources.",
+        "The superconductor actively expels an existing field, whereas a perfect conductor would only freeze in whatever field was present when it became resistance-free",
+        "The law requires: Photoelectric (or multiple events that sum) deposits the full $\\gamma$ energy → photopeak."
+      ],
+      "answer": 2,
+      "explain": "The superconductor actively expels an existing field, whereas a perfect conductor would only freeze in whatever field was present when it became resistance-free",
+      "reason": "Which statement does Meissner Effect — Perfect Diamagnetism actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Meissner Effect requires.",
+      "solution": "The required statement is: The superconductor actively expels an existing field, whereas a perfect conductor would only freeze in whatever field was present when it became resistance-free."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Meissner Effect — Perfect Diamagnetism?",
+      "choices": [
+        "A single spectral line splits into three when the atom sits in a magnetic field.",
+        "Below $T_c$ a superconductor actively expels magnetic field via surface screening currents; field decays as $B(x)=B0\\cdot e^(-x/\\lambda_L)$; demo: magnet levitation.",
+        "An AI discovers the Rydberg constant $R_H$ from line wavelengths.",
+        "Three classical failures: radiative collapse, continuous spectra, no stable radius."
+      ],
+      "answer": 1,
+      "explain": "Below T_c a superconductor actively expels magnetic field via surface screening currents; field decays as B(x)=B0·e^(−x/λ_L); demo: magnet levitation.",
+      "reason": "Which description matches Meissner Effect — Perfect Diamagnetism? The other choices contradict this law or belong to a different experiment. Only one statement is the one Meissner Effect requires.",
+      "solution": "The required statement is: Below $T_c$ a superconductor actively expels magnetic field via surface screening currents; field decays as $B(x)=B0\\cdot e^(-x/\\lambda_L)$; demo: magnet levitation."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Meissner Effect — Perfect Diamagnetism make?",
+      "choices": [
+        "Deuterium + tritium make helium-4, a neutron, and 17.6 MeV.",
+        "Charge transferred is Q = It.",
+        "That is true diamagnetism: the field that was present is pushed out, not frozen in.",
+        "A classroom diffusion cloud chamber has a cold black plate and alcohol vapour."
+      ],
+      "answer": 2,
+      "explain": "That is true diamagnetism: the field that was present is pushed out, not frozen in.",
+      "reason": "The principle of Meissner Effect is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: That is true diamagnetism: the field that was present is pushed out, not frozen in."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Meissner Effect — Perfect Diamagnetism?",
+      "choices": [
+        "Gold marker = live point on the v or F curve.",
+        "Start with Hot solid — smooth rainbow on screen.",
+        "2D: apparatus + $I(\\theta)$ curve — green marker is your detector.",
+        "Above $T_c$: magnet down, field through."
+      ],
+      "answer": 3,
+      "explain": "Above T_c: magnet down, field through.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Above $T_c$: magnet down, field through."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "In Meissner Effect — Perfect Diamagnetism, what does “Critical temperature $T_c$” change?",
+      "choices": [
+        "Scattering angle measured from the surface.",
+        "Initial X-ray wavelength in picometres.",
+        "Sets the transition point for this sample.",
+        "Known reference resistor in the top-right arm."
+      ],
+      "answer": 2,
+      "explain": "Sets the transition point for this sample.",
+      "reason": "In Meissner Effect — Perfect Diamagnetism, what does “Critical temperature $T_c$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Meissner Effect requires.",
+      "solution": "The required statement is: Sets the transition point for this sample."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which full statement fits Meissner Effect — Perfect Diamagnetism?",
+      "choices": [
+        "Low-viscosity liquids cannot sustain a continuous jet and break into droplets (electrospray); high-viscosity polymer solutions resist breakup and instead whip into a continuous…",
+        "Zero resistance alone would trap (freeze) any pre-existing field. The Meissner effect actively pushes the field out of the bulk below $T_c$, regardless of field history — a…",
+        "k > 1 → each generation grows.",
+        "The law requires: Mobile free charges move to the surface and rearrange until the net field inside the conductor (and any cavity it encloses) is zero — that is what 'electrostatic…"
+      ],
+      "answer": 1,
+      "explain": "Zero resistance alone would trap (freeze) any pre-existing field. The Meissner effect actively pushes the field out of the bulk below T_c, regardless of field history — a distinct, stronger statement about the superconducting phase.",
+      "reason": "Which full statement fits Meissner Effect — Perfect Diamagnetism? The other choices contradict this law or belong to a different experiment. Only one statement is the one Meissner Effect requires.",
+      "solution": "The required statement is: Zero resistance alone would trap (freeze) any pre-existing field. The Meissner effect actively pushes the field out of the bulk below $T_c$, regardless of field history — a…."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Meissner Effect — Perfect Diamagnetism require?",
+      "choices": [
+        "Above threshold, $KE_max =$ hf $- \\phi$, which a reverse stopping voltage can cancel.",
+        "Just inside the surface, B decays as B(x) = $B_{0}$ e^$-x/\\lambda_L$ over the London depth $\\lambda_L$.",
+        "Rutherford's scattering showed positive charge concentrated in a tiny nucleus with electrons orbiting outside — like a miniature solar system.",
+        "In Thomson's plum pudding model the charge is spread out — alphas barely bend."
+      ],
+      "answer": 1,
+      "explain": "Just inside the surface, B decays as B(x) = B₀ e^−x/λ_L over the London depth λ_L.",
+      "reason": "The principle of Meissner Effect is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Just inside the surface, B decays as B(x) = $B_{0}$ e^$-x/\\lambda_L$ over the London depth $\\lambda_L$. Just inside the surface, B decays as B(x) = $B_{0}$ e^$-x/\\lambda_L$ over the London depth $\\lambda_L$."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,215 @@
+{
+  "moduleId": "periodic_table",
+  "title": "Interactive Periodic Table — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Uranium’s atomic number Z is:",
+      "choices": [
+        "235",
+        "238",
+        "90",
+        "92"
+      ],
+      "answer": 3,
+      "explain": "Z = 92 protons. A = 238 or 235 labels isotopes.",
+      "reason": "Uranium’s atomic number Z is:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Interactive Periodic Table requires.",
+      "solution": "The required statement is: 92. Z = 92 protons. A = 238 or 235 labels isotopes."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "The most abundant natural uranium isotope is U-____.",
+      "answer": "238",
+      "accept": [
+        "238",
+        "U-238",
+        "U238"
+      ],
+      "explain": "≈99.3% of natural U is ²³⁸U.",
+      "reason": "The most abundant natural uranium isotope is U-____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is 238. $\\approx99.3$% of natural U is $^{238}U$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "For $^{238}U$, neutron number N = A - Z. What is N?",
+      "answer": 146,
+      "tolerance": 0,
+      "unit": "",
+      "explain": "N = 238 − 92 = 146.",
+      "reason": "For $^{238}U$, neutron number N = A - Z. What is N. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. N = 238 − 92 = 146."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Uranium’s atomic number Z is. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: 235",
+        "The law requires: Z = 92 protons. A = 238 or 235 labels isotopes.",
+        "The law requires: 238",
+        "The law requires: 90"
+      ],
+      "answer": 1,
+      "explain": "Z = 92 protons. A = 238 or 235 labels isotopes.",
+      "reason": "Harder follow-up. Uranium’s atomic number Z is. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Interactive Periodic Table requires.",
+      "solution": "The law requires: Z = 92 protons. A = 238 or 235 labels isotopes."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Interactive Periodic Table?",
+      "choices": [
+        "Grey background is the potential V(x).",
+        "The series ends at stable lead-206.",
+        "The periodic table organizes elements by atomic number Z.",
+        "Electrons at eV energies have atomic-sized $\\lambda$ — the basis of diffraction and electron microscopy."
+      ],
+      "answer": 2,
+      "explain": "The periodic table organizes elements by atomic number Z.",
+      "reason": "The principle of Interactive Periodic Table is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The periodic table organizes elements by atomic number Z."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Interactive Periodic Table?",
+      "choices": [
+        "Raise frequency past threshold — electrons appear instantly.",
+        "The three pictures underneath show the legal arrangement beside a Hund mistake and a Pauli mistake.",
+        "Open U-238 → Show decay chain.",
+        "Look for gold-marked U / Pu / Th / Ra (decay series)."
+      ],
+      "answer": 3,
+      "explain": "Look for gold-marked U / Pu / Th / Ra (decay series).",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Look for gold-marked U / Pu / Th / Ra (decay series)."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Interactive Periodic Table, what does “this control” change?",
+      "choices": [
+        "Hotter filament → bluer peak in the rainbow.",
+        "Corona wire charges the drum's surface to this magnitude before exposure.",
+        "Scattering angle measured from the surface.",
+        "Cells with radioactive isotopes are tinted. Gold = full decay series in this app (easiest to find U, Pu, Th, Ra)."
+      ],
+      "answer": 3,
+      "explain": "Cells with radioactive isotopes are tinted. Gold = full decay series in this app (easiest to find U, Pu, Th, Ra).",
+      "reason": "In Interactive Periodic Table, what does “this control” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Interactive Periodic Table requires.",
+      "solution": "The required statement is: Cells with radioactive isotopes are tinted. Gold = full decay series in this app (easiest to find U, Pu, Th, Ra)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Interactive Periodic Table actually require?",
+      "choices": [
+        "The law requires: One orbital holds at most two electrons, and those two must have opposite spins.",
+        "0.25/0.5=0.5 (teaching model numbers).",
+        "Secondary emission multiplies the cloud by $\\delta$ at every dynode, so the stages compound multiplicatively: G = $\\delta^n$.",
+        "Z = 92 protons. A = 238 or 235 labels isotopes."
+      ],
+      "answer": 3,
+      "explain": "Z = 92 protons. A = 238 or 235 labels isotopes.",
+      "reason": "Which statement does Interactive Periodic Table actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Interactive Periodic Table requires.",
+      "solution": "The required statement is: Z = 92 protons. A = 238 or 235 labels isotopes."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Interactive Periodic Table?",
+      "choices": [
+        "Turn the field up and watch the side lines walk apart.",
+        "$2\\times2$ matrix eigenvectors + string modes $sin(n\\pi x/L)$.",
+        "Localized self-sustained ionization at a sharp point or thin wire once the local field exceeds Peek's-law threshold — even when the average gap field stays low.",
+        "Offline nuclear-aware periodic table — isotopes, half-lives, spins, binding energies, and decay chains."
+      ],
+      "answer": 3,
+      "explain": "Offline nuclear-aware periodic table — isotopes, half-lives, spins, binding energies, and decay chains.",
+      "reason": "Which description matches Interactive Periodic Table? The other choices contradict this law or belong to a different experiment. Only one statement is the one Interactive Periodic Table requires.",
+      "solution": "The required statement is: Offline nuclear-aware periodic table — isotopes, half-lives, spins, binding energies, and decay chains."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Interactive Periodic Table make?",
+      "choices": [
+        "The classic lab circuit is an RC relaxation oscillator: capacitor C charges through R from $V_supply$.",
+        "This module adds nuclear depth: isotopic composition, half-lives, decay modes, nuclear spin, binding energy per nucleon, and major decay series (especially for actinides like…",
+        "Electrons boiled off the cathode are accelerated toward a collector through low-pressure gas.",
+        "Electrophoresis (EP): a charged particle drifts through still fluid, v = $\\varepsilon\\zeta_p E/\\eta$."
+      ],
+      "answer": 1,
+      "explain": "This module adds nuclear depth: isotopic composition, half-lives, decay modes, nuclear spin, binding energy per nucleon, and major decay series (especially for actinides like uranium).",
+      "reason": "The principle of Interactive Periodic Table is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: This module adds nuclear depth: isotopic composition, half-lives, decay modes, nuclear spin, binding energy per nucleon, and major decay series (especially for actinides like…."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Interactive Periodic Table?",
+      "choices": [
+        "Orange = U-235 (can fission).",
+        "Click Uranium — see isotopes, B/A, and both natural series.",
+        "Below $T_c$: expelled field + hovering magnet.",
+        "Apply 90° to start FID; compare tissue T1/T2."
+      ],
+      "answer": 1,
+      "explain": "Click Uranium — see isotopes, B/A, and both natural series.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Click Uranium — see isotopes, B/A, and both natural series."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Interactive Periodic Table?",
+      "choices": [
+        "The law requires: Air causes energy loss and straggling that smear and shift $\\alpha$ peaks.",
+        "$\\approx99.3$% of natural U is $^{238}U$.",
+        "Planck / Wien / Stefan-Boltzmann all involve T.",
+        "The law requires: $\\lambda =$ h/p = h/(mv) non-relativistically."
+      ],
+      "answer": 1,
+      "explain": "≈99.3% of natural U is ²³⁸U.",
+      "reason": "Which full statement fits Interactive Periodic Table? The other choices contradict this law or belong to a different experiment. Only one statement is the one Interactive Periodic Table requires.",
+      "solution": "The required statement is: $\\approx99.3$% of natural U is $^{238}U$. $\\approx99.3$% of natural U is $^{238}U$."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Interactive Periodic Table?",
+      "choices": [
+        "Electrons escaping a hot cathode after gaining enough thermal energy to overcome the work function",
+        "dE/dx loss + straggling → lower centroid and larger FWHM.",
+        "Because you only need to detect zero current (a null), the method is insensitive to battery voltage drift or galvanometer calibration — only the ratio of the known resistors…",
+        "The law requires: Z = 92 protons. A = 238 or 235 labels isotopes."
+      ],
+      "answer": 3,
+      "explain": "The law requires: Z = 92 protons. A = 238 or 235 labels isotopes.",
+      "reason": "Which of these is the law used in Interactive Periodic Table? The other choices contradict this law or belong to a different experiment. Only one statement is the one Interactive Periodic Table requires.",
+      "solution": "The law requires: Z = 92 protons. A = 238 or 235 labels isotopes."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to Interactive Periodic Table?",
+      "choices": [
+        "Look for gold-marked U / Pu / Th / Ra (decay series).",
+        "Fraction of the raster line the laser exposes — higher means a darker page.",
+        "The law requires: Z = 92 protons. A = 238 or 235 labels isotopes.",
+        "This module adds nuclear depth: isotopic composition, half-lives, decay modes, nuclear spin, binding energy per nucleon, and major decay series (especially for actinides like…"
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Interactive Periodic Table.",
+      "reason": "Three of these statements are facts of Interactive Periodic Table. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Fraction of the raster line the laser exposes — higher means a darker page. That statement is not the law of Interactive Periodic Table."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

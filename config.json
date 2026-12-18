@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "fontFamily": "",
+  "fontSize": 14,
+  "activeModule": "psa_risk_monitor",
+  "sidebarCollapsed": false,
+  "exercisesEnabled": true,
+  "problemEditorEnabled": true,
+  "showPrinciple": true,
+  "showAiPanel": true,
+  "showKeyIdeas": true,
+  "aiAssistEnabled": true,
+  "assistPos": {
+    "x": 875,
+    "y": 19
+  },
+  "fabPos": null,
+  "panelCollapsed": false,
+  "panelWidth": 477,
+  "hiddenModules": {},
+  "sidebarTitle": "Atomic Physics",
+  "groupTitles": {},
+  "customGroups": [
+    {
+      "id": "psa",
+      "title": "Nuclear safety — PSA"
+    },
+    {
+      "id": "atomic_use",
+      "title": "Applications using atomic physics"
+    },
+    {
+      "id": "atomic_physics",
+      "title": "Atomic Physics"
+    }
+  ],
+  "moduleGroups": {},
+  "exportEnabled": true,
+  "childProject": false
+}

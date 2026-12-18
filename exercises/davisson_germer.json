@@ -1,0 +1,213 @@
+{
+  "moduleId": "davisson_germer",
+  "title": "Davisson–Germer — Electron Diffraction — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Davisson-Germer proved electrons have:",
+      "choices": [
+        "no momentum",
+        "only charge",
+        "zero mass",
+        "wave nature (diffraction)"
+      ],
+      "answer": 3,
+      "explain": "Electron diffraction from Ni crystal.",
+      "reason": "Davisson-Germer proved electrons have:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Davisson–Germer — Electron Diffraction requires.",
+      "solution": "The required statement is: wave nature (diffraction). Electron diffraction from Ni crystal."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "For electrons accelerated by V, $\\lambda =$ h / $\\sqrt{2}$ e ____).",
+      "answer": "V",
+      "accept": [
+        "V",
+        "voltage"
+      ],
+      "explain": "p = √(2meV).",
+      "reason": "For electrons accelerated by V, $\\lambda =$ h / $\\sqrt{2}$ e ____). The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is V. p = $\\sqrt{2meV}$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "Classic peak near V = 54 V appears near $\\theta \\approx$ how many degrees (order 50)?",
+      "answer": 50,
+      "tolerance": 5,
+      "unit": "°",
+      "explain": "Historical peak ~50° at ~54 V.",
+      "reason": "Classic peak near V = 54 V appears near $\\theta \\approx$ how many degrees (order 50). Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. Historical peak ~50° at ~54 V."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Davisson-Germer proved electrons have. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: only charge",
+        "The law requires: no momentum",
+        "The law requires: Electron diffraction from Ni crystal.",
+        "The law requires: zero mass"
+      ],
+      "answer": 2,
+      "explain": "Electron diffraction from Ni crystal.",
+      "reason": "Harder follow-up. Davisson-Germer proved electrons have. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Davisson–Germer — Electron Diffraction requires.",
+      "solution": "The law requires: Electron diffraction from Ni crystal."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Davisson-Germer — Electron Diffraction?",
+      "choices": [
+        "Where the colour vanishes is a node.",
+        "A classroom diffusion cloud chamber has a cold black plate and alcohol vapour.",
+        "Röntgen (1895) found that cathode-ray tubes made nearby screens glow through opaque wrapping.",
+        "Davisson and Germer (1927) fired low-energy electrons at a nickel crystal and observed diffraction peaks — proof that electrons are matter waves."
+      ],
+      "answer": 3,
+      "explain": "Davisson and Germer (1927) fired low-energy electrons at a nickel crystal and observed diffraction peaks — proof that electrons are matter waves.",
+      "reason": "The principle of Davisson–Germer — Electron Diffraction is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Davisson and Germer (1927) fired low-energy electrons at a nickel crystal and observed diffraction peaks — proof that electrons are matter waves."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Davisson-Germer — Electron Diffraction?",
+      "choices": [
+        "$N(t)=N_0 e^-$ t $T_1/2= 2/$ A= N",
+        "$\\lambda = h/\\sqrt{2meV} \\cdot n\\lambda =$ D sin $\\theta$",
+        "deviation $\\propto n(\\lambda) \\cdot$ continuous vs emission lines",
+        "dM/dt = $\\gamma$ M $\\times$ B $- (M_x/T2$, $M_y/T2, (M_z-M_{0})/T1) \\cdot f_L = \\gamma B_{0}/2\\pi$"
+      ],
+      "answer": 1,
+      "explain": "λ = h/√(2meV) · nλ = D sin θ",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Davisson–Germer — Electron Diffraction uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $\\lambda = h/\\sqrt{2meV} \\cdot n\\lambda =$ D sin $\\theta$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Davisson-Germer — Electron Diffraction?",
+      "choices": [
+        "Eigenstates only change colour (global phase).",
+        "2D: apparatus + $I(\\theta)$ curve — green marker is your detector.",
+        "Raise voltage → shorter $\\lambda_min$ and harder, more penetrating X-rays.",
+        "2D: absorption vs B with peak markers."
+      ],
+      "answer": 1,
+      "explain": "2D: apparatus + I(θ) curve — green marker is your detector.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: 2D: apparatus + $I(\\theta)$ curve — green marker is your detector."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Davisson-Germer — Electron Diffraction, what does “Accelerating voltage” change?",
+      "choices": [
+        "Larger d → denser fringes (lookang-style control).",
+        "Z is the number of electrons in the neutral atom. Hydrogen is 1. Krypton is 36.",
+        "Second phasor $e^i\\phi_{2}$. Watch constructive / destructive sum.",
+        "Sets electron de Broglie wavelength."
+      ],
+      "answer": 3,
+      "explain": "Sets electron de Broglie wavelength.",
+      "reason": "In Davisson-Germer — Electron Diffraction, what does “Accelerating voltage” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Davisson–Germer — Electron Diffraction requires.",
+      "solution": "The required statement is: Sets electron de Broglie wavelength."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Davisson-Germer — Electron Diffraction actually require?",
+      "choices": [
+        "Spontaneous emission is the electron falling by itself.",
+        "Chain terminates at lead-206 after many $\\alpha$ and $\\beta$ steps.",
+        "Electron diffraction from Ni crystal.",
+        "partial energy deposit when products hit the wall"
+      ],
+      "answer": 2,
+      "explain": "Electron diffraction from Ni crystal.",
+      "reason": "Which statement does Davisson-Germer — Electron Diffraction actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Davisson–Germer — Electron Diffraction requires.",
+      "solution": "The required statement is: Electron diffraction from Ni crystal."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Davisson-Germer — Electron Diffraction?",
+      "choices": [
+        "A simple model of a real Pressurised Water Reactor: fission heat → hot water → steam → turbine → electricity.",
+        "Electrons scatter from a Ni crystal with intensity peaks at Bragg angles.",
+        "Heated cathode emits electrons over the work function; Richardson-Dushman J = A $T^{2}$ e^(-W/kT), vacuum-diode temperature-limited vs space-charge-limited I-V curve.",
+        "Dual 2D|3D D-T fusion: tokamak plasma view, 4 collision lanes, Coulomb barrier plot, cumulative energy."
+      ],
+      "answer": 1,
+      "explain": "Electrons scatter from a Ni crystal with intensity peaks at Bragg angles.",
+      "reason": "Which description matches Davisson-Germer — Electron Diffraction? The other choices contradict this law or belong to a different experiment. Only one statement is the one Davisson–Germer — Electron Diffraction requires.",
+      "solution": "The required statement is: Electrons scatter from a Ni crystal with intensity peaks at Bragg angles."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Davisson-Germer — Electron Diffraction use the measured law?",
+      "choices": [
+        "The AI receives noisy $(\\nu$, E) measurements.",
+        "Each spectral line wavelength is fixed by the Rydberg formula with one unknown scale factor $R_H$.",
+        "Each diffraction peak links electron wavelength (from V) to scattering angle via Bragg's law.",
+        "For each measurement the AI predicts $\\Delta y$ from a candidate d."
+      ],
+      "answer": 2,
+      "explain": "Each diffraction peak links electron wavelength (from V) to scattering angle via Bragg's law.",
+      "reason": "How does Davisson-Germer — Electron Diffraction use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Davisson–Germer — Electron Diffraction requires.",
+      "solution": "The required statement is: Each diffraction peak links electron wavelength (from V) to scattering angle via Bragg's law."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Davisson-Germer — Electron Diffraction?",
+      "choices": [
+        "Current flows through the circuit — light converted to usable electricity.",
+        "Accelerates electrons; V sets de Broglie $\\lambda = h/\\sqrt{2meV}$. Classic peak near 54 V.",
+        "An ideal radiator. Its colour and spectrum depend only on temperature.",
+        "Collects photoelectrons. A stopping voltage can turn them back before they arrive."
+      ],
+      "answer": 1,
+      "explain": "Accelerates electrons; V sets de Broglie λ = h/√(2meV). Classic peak near 54 V.",
+      "reason": "Which detail is true in Davisson-Germer — Electron Diffraction? The other choices contradict this law or belong to a different experiment. Only one statement is the one Davisson–Germer — Electron Diffraction requires.",
+      "solution": "The required statement is: Accelerates electrons; V sets de Broglie $\\lambda = h/\\sqrt{2meV}$. Classic peak near 54 V."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Davisson-Germer — Electron Diffraction make?",
+      "choices": [
+        "After n stages the gain is G = $\\delta^{n}$, so a single photon can become a large anode pulse — $I_out = I_cathode \\cdot$ G.",
+        "An insulator has no free charges to rearrange, so it does not shield.",
+        "As $\\lambda$→0 it predicts infinite energy — the ultraviolet catastrophe.",
+        "Intensity spikes when $n\\lambda =$ D sin $\\theta (surface$ grating), matching de Broglie $\\lambda = h/\\sqrt{2meV}$."
+      ],
+      "answer": 3,
+      "explain": "Intensity spikes when nλ = D sin θ (surface grating), matching de Broglie λ = h/√(2meV).",
+      "reason": "The principle of Davisson–Germer — Electron Diffraction is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Intensity spikes when $n\\lambda =$ D sin $\\theta (surface$ grating), matching de Broglie $\\lambda = h/\\sqrt{2meV}$."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Davisson-Germer — Electron Diffraction?",
+      "choices": [
+        "Raise voltage → shorter $\\lambda_min$ and harder, more penetrating X-rays.",
+        "Plot every drop's charge: they line up on evenly-spaced rungs.",
+        "Read the three rows top to bottom.",
+        "3D: watch electrons scatter; detector glows at a Bragg peak."
+      ],
+      "answer": 3,
+      "explain": "3D: watch electrons scatter; detector glows at a Bragg peak.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: 3D: watch electrons scatter; detector glows at a Bragg peak."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

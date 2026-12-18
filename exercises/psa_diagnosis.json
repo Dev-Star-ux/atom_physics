@@ -1,0 +1,82 @@
+{
+  "moduleId": "psa_diagnosis",
+  "title": "Fault diagnosis — Exercises",
+  "choiceOrder": "shuffled-v1",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "From symptoms to the likely fault: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "Low pressure and a falling level point to a loss of coolant. Secondary radiation points to a tube rupture.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "Low pressure and a falling level point to a loss of coolant. Secondary radiation points to a tube rupture.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Low pressure and a falling level point to a loss of coolant. Secondary radiation points to a tube rupture."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "From symptoms to the likely fault: which statement belongs to this experiment?",
+      "choices": [
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function.",
+        "Low pressure and a falling level point to a loss of coolant. Secondary radiation points to a tube rupture.",
+        "The plant is safe whenever the reactor is shut down."
+      ],
+      "answer": 2,
+      "explain": "Low pressure and a falling level point to a loss of coolant. Secondary radiation points to a tube rupture.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Low pressure and a falling level point to a loss of coolant. Secondary radiation points to a tube rupture."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "From symptoms to the likely fault: which statement belongs to this experiment?",
+      "choices": [
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters.",
+        "The plant is safe whenever the reactor is shut down.",
+        "Low pressure and a falling level point to a loss of coolant. Secondary radiation points to a tube rupture."
+      ],
+      "answer": 3,
+      "explain": "Low pressure and a falling level point to a loss of coolant. Secondary radiation points to a tube rupture.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Low pressure and a falling level point to a loss of coolant. Secondary radiation points to a tube rupture."
+    },
+    {
+      "id": "q4",
+      "type": "selection",
+      "prompt": "From symptoms to the likely fault: which statement belongs to this experiment?",
+      "choices": [
+        "Low pressure and a falling level point to a loss of coolant. Secondary radiation points to a tube rupture.",
+        "The plant is safe whenever the reactor is shut down.",
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function."
+      ],
+      "answer": 0,
+      "explain": "Low pressure and a falling level point to a loss of coolant. Secondary radiation points to a tube rupture.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Low pressure and a falling level point to a loss of coolant. Secondary radiation points to a tube rupture."
+    },
+    {
+      "id": "q5",
+      "type": "selection",
+      "prompt": "From symptoms to the likely fault: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "Low pressure and a falling level point to a loss of coolant. Secondary radiation points to a tube rupture.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "Low pressure and a falling level point to a loss of coolant. Secondary radiation points to a tube rupture.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "Low pressure and a falling level point to a loss of coolant. Secondary radiation points to a tube rupture."
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "moduleId": "photomultiplier_tube",
+  "title": "Photomultiplier Tube — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "What is the role of the photocathode in a photomultiplier tube?",
+      "choices": [
+        "It cools the dynode chain",
+        "It absorbs incident photons and ejects photoelectrons via the photoelectric effect",
+        "It filters out background light",
+        "It stores the amplified charge for readout"
+      ],
+      "answer": 1,
+      "explain": "The photocathode converts incoming photons into a photocurrent of photoelectrons, the starting point of the cascade.",
+      "reason": "What is the role of the photocathode in a photomultiplier tube? The other choices contradict this law or belong to a different experiment. Only one statement is the one Photomultiplier Tube requires.",
+      "solution": "The required statement is: It absorbs incident photons and ejects photoelectrons via the photoelectric effect. The photocathode converts incoming photons into a photocurrent of photoelectrons, the starting point of the cascade."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "Why does the total gain grow exponentially with the number of dynode stages n?",
+      "choices": [
+        "Because each stage adds a fixed number of electrons",
+        "Because the voltage doubles at every stage",
+        "Because each stage multiplies the electron count by a factor $\\delta$, so G = $\\delta^n$ compounds stage after stage",
+        "Because only the first dynode amplifies; the rest just pass electrons through"
+      ],
+      "answer": 2,
+      "explain": "Secondary emission multiplies the cloud by δ at every dynode, so the stages compound multiplicatively: G = δ^n.",
+      "reason": "Why does the total gain grow exponentially with the number of dynode stages n? The other choices contradict this law or belong to a different experiment. Only one statement is the one Photomultiplier Tube requires.",
+      "solution": "The required statement is: Because each stage multiplies the electron count by a factor $\\delta$, so G = $\\delta^n$ compounds stage after stage. Secondary emission multiplies the cloud by $\\delta$ at every dynode, so the stages compound multiplicatively: G = $\\delta^n$."
+    },
+    {
+      "id": "q3",
+      "type": "blank",
+      "prompt": "Raising the inter-dynode voltage makes the secondary emission yield $\\delta$ ____, which increases the overall gain.",
+      "answer": "increase",
+      "accept": [
+        "increase",
+        "go up",
+        "rise",
+        "larger",
+        "bigger"
+      ],
+      "explain": "Higher accelerating voltage gives each electron more energy on impact, releasing more secondary electrons per stage (larger δ), raising G = δ^n.",
+      "reason": "Raising the inter-dynode voltage makes the secondary emission yield $\\delta$ ____, which increases the overall gain. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is increase. Higher accelerating voltage gives each electron more energy on impact, releasing more secondary electrons per stage (larger $\\delta)$, raising G = $\\delta^n$."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "If the secondary emission yield is $\\delta = 4$ per stage and there are n = 9 dynode stages, what is the total gain G = $\\delta^n$? (give as a power of 10, e.g. 1e5)",
+      "answer": 262144,
+      "tolerance": 5000,
+      "unit": "",
+      "explain": "G = 4^9 = 262144 ≈ 2.6×10^5 — a huge amplification from just 9 stages.",
+      "reason": "If the secondary emission yield is $\\delta = 4$ per stage and there are n = 9 dynode stages, what is the total gain G = $\\delta^n$? (give as a power of 10, e.g. 1e5). Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. G = $4^9 = 262144 \\approx 2.6\\times10^5$ — a huge amplification from just 9 stages."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. What is the role of the photocathode in a photomultiplier tube? Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: It stores the amplified charge for readout",
+        "The law requires: It cools the dynode chain",
+        "The law requires: The photocathode converts incoming photons into a photocurrent of photoelectrons, the starting point of the cascade.",
+        "The law requires: It filters out background light"
+      ],
+      "answer": 2,
+      "explain": "The photocathode converts incoming photons into a photocurrent of photoelectrons, the starting point of the cascade.",
+      "reason": "Harder follow-up. What is the role of the photocathode in a photomultiplier tube? Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Photomultiplier Tube requires.",
+      "solution": "The law requires: The photocathode converts incoming photons into a photocurrent of photoelectrons, the starting point of the cascade."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Photomultiplier Tube?",
+      "choices": [
+        "Classical physics predicted infinite energy at short wavelengths (the ultraviolet catastrophe).",
+        "Light comes in packets (photons) of energy E = hf.",
+        "A photon hitting the photocathode can eject a photoelectron (photoelectric effect).",
+        "Any trial wavefunction gives an upper bound on ground-state energy."
+      ],
+      "answer": 2,
+      "explain": "A photon hitting the photocathode can eject a photoelectron (photoelectric effect).",
+      "reason": "The principle of Photomultiplier Tube is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A photon hitting the photocathode can eject a photoelectron (photoelectric effect)."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Photomultiplier Tube?",
+      "choices": [
+        "Top: target (dashed) vs partial sum.",
+        "Read the three rows top to bottom.",
+        "Photon → cathode → multiplying cloud at each dynode → bright anode burst.",
+        "Efficiency curve peaks at thermal."
+      ],
+      "answer": 2,
+      "explain": "Photon → cathode → multiplying cloud at each dynode → bright anode burst.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Photon → cathode → multiplying cloud at each dynode → bright anode burst."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Photomultiplier Tube, what does “Light intensity” change?",
+      "choices": [
+        "Sets a single energy eigenstate (clears other amplitudes).",
+        "Increase x to see exponential drop in count rate.",
+        "Height of the rod tip above the structure's peak.",
+        "More incident photons means a larger photocathode current."
+      ],
+      "answer": 3,
+      "explain": "More incident photons means a larger photocathode current.",
+      "reason": "In Photomultiplier Tube, what does “Light intensity” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Photomultiplier Tube requires.",
+      "solution": "The required statement is: More incident photons means a larger photocathode current."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Photomultiplier Tube actually require?",
+      "choices": [
+        "n = $10000/(1+10000\\cdot1e-4) = 10000/2 = 5000.$",
+        "It absorbs incident photons and ejects photoelectrons via the photoelectric effect",
+        "The law requires: Principal, angular, magnetic.",
+        "After a noble gas, the next electron opens the next period of the table."
+      ],
+      "answer": 1,
+      "explain": "It absorbs incident photons and ejects photoelectrons via the photoelectric effect",
+      "reason": "Which statement does Photomultiplier Tube actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Photomultiplier Tube requires.",
+      "solution": "The required statement is: It absorbs incident photons and ejects photoelectrons via the photoelectric effect."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Photomultiplier Tube?",
+      "choices": [
+        "Current dips at $E_{0}, 2E_{0}, 3E_{0}$ prove atomic energy levels are quantized — let an AI discover $E_{0}$.",
+        "Choose an isotope (C-14…), set $N_{0}$ up to 10,000, and watch probabilistic decay — green bars vs the ideal exponential law.",
+        "Photons eject photoelectrons at a photocathode; a dynode cascade multiplies the electron cloud stage by stage into a huge anode current — G = $\\delta^{n}$.",
+        "Hollow conductor in an external field $E_{0}$: induced surface charges cancel the field inside — solid conductor shields fully, mesh leaks a little, insulator not at all."
+      ],
+      "answer": 2,
+      "explain": "Photons eject photoelectrons at a photocathode; a dynode cascade multiplies the electron cloud stage by stage into a huge anode current — G = δⁿ.",
+      "reason": "Which description matches Photomultiplier Tube? The other choices contradict this law or belong to a different experiment. Only one statement is the one Photomultiplier Tube requires.",
+      "solution": "The required statement is: Photons eject photoelectrons at a photocathode; a dynode cascade multiplies the electron cloud stage by stage into a huge anode current — G = $\\delta^{n}$."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Photomultiplier Tube make?",
+      "choices": [
+        "A spark is a brief, self-extinguishing breakdown of a gas gap when voltage reaches the Paschen threshold $V_b(p\\cdot d)$.",
+        "That electron is accelerated into the first dynode and knocks out several secondary electrons (yield $\\delta$, which rises with inter-dynode voltage).",
+        "Solving the Schrödinger equation for hydrogen gives these clouds, the orbitals $\\psi_{nlm}$.",
+        "Intensity spikes when $n\\lambda =$ D sin $\\theta (surface$ grating), matching de Broglie $\\lambda = h/\\sqrt{2meV}$."
+      ],
+      "answer": 1,
+      "explain": "That electron is accelerated into the first dynode and knocks out several secondary electrons (yield δ, which rises with inter-dynode voltage).",
+      "reason": "The principle of Photomultiplier Tube is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: That electron is accelerated into the first dynode and knocks out several secondary electrons (yield $\\delta$, which rises with inter-dynode voltage)."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "In Photomultiplier Tube, what does “Quantum efficiency” change?",
+      "choices": [
+        "Total angular momentum quantum number (0…4).",
+        "Fraction of incident photons that eject a photoelectron.",
+        "Accelerating potential in kV. Sets maximum photon energy and cutoff wavelength.",
+        "More stages → gain grows as $\\delta^N (exponential)$."
+      ],
+      "answer": 1,
+      "explain": "Fraction of incident photons that eject a photoelectron.",
+      "reason": "In Photomultiplier Tube, what does “Quantum efficiency” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Photomultiplier Tube requires.",
+      "solution": "The required statement is: Fraction of incident photons that eject a photoelectron."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Photomultiplier Tube?",
+      "choices": [
+        "Waves dump continuous energy; quantum needs hf.",
+        "The photocathode converts incoming photons into a photocurrent of photoelectrons, the starting point of the cascade.",
+        "Toner is pulled toward the discharged (low-potential) pixels because of the resulting contrast voltage relative to the still-charged background.",
+        "The law requires: $\\beta^{+}$ annihilates with $e^{-}$ → two 511 keV $\\gamma$ back-to-back."
+      ],
+      "answer": 1,
+      "explain": "The photocathode converts incoming photons into a photocurrent of photoelectrons, the starting point of the cascade.",
+      "reason": "Which full statement fits Photomultiplier Tube? The other choices contradict this law or belong to a different experiment. Only one statement is the one Photomultiplier Tube requires.",
+      "solution": "The required statement is: The photocathode converts incoming photons into a photocurrent of photoelectrons, the starting point of the cascade."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Photomultiplier Tube require?",
+      "choices": [
+        "Bright fringes: path difference $\\approx m\\lambda$.",
+        "Each dynode repeats the multiplication.",
+        "Classical wave theory says electron energy should grow with light intensity, any frequency should work if bright enough, and dim light needs time to accumulate energy.",
+        "Gamma de-excites daughter levels with discrete photon energies."
+      ],
+      "answer": 1,
+      "explain": "Each dynode repeats the multiplication.",
+      "reason": "The principle of Photomultiplier Tube is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Each dynode repeats the multiplication."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In Photomultiplier Tube, what does “Inter-dynode voltage” change?",
+      "choices": [
+        "Barrier / step height (arb. units).",
+        "Higher voltage accelerates electrons harder, raising the secondary emission yield $\\delta$.",
+        "Hotter cathode → far more electrons cross the work function barrier (exponential dependence).",
+        "$\\approx -1.6$ is thermal (~0.025 eV). Positive → keV-MeV (fast)."
+      ],
+      "answer": 1,
+      "explain": "Higher voltage accelerates electrons harder, raising the secondary emission yield δ.",
+      "reason": "In Photomultiplier Tube, what does “Inter-dynode voltage” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Photomultiplier Tube requires.",
+      "solution": "The required statement is: Higher voltage accelerates electrons harder, raising the secondary emission yield $\\delta$."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,219 @@
+{
+  "moduleId": "neutron_moderator",
+  "title": "Moderator & Thermal Neutrons — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Thermal neutrons are most effective for fission in U-235 because:",
+      "choices": [
+        "they are faster",
+        "they have no mass",
+        "moderator absorbs all neutrons",
+        "fission cross-section peaks at low energy"
+      ],
+      "answer": 3,
+      "explain": "σ_fission is largest near thermal energies (~0.025 eV).",
+      "reason": "Thermal neutrons are most effective for fission in U-235 because:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Moderator & Thermal Neutrons requires.",
+      "solution": "The required statement is: fission cross-section peaks at low energy. $\\sigma_fission$ is largest near thermal energies (~0.025 eV)."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "A moderator slows fast neutrons by elastic collisions with ____ nuclei.",
+      "answer": "light",
+      "accept": [
+        "light",
+        "low mass",
+        "hydrogen",
+        "H"
+      ],
+      "explain": "Light nuclei take more energy per collision (ξ factor).",
+      "reason": "A moderator slows fast neutrons by elastic collisions with ____ nuclei. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is light. Light nuclei take more energy per collision $(\\xi$ factor)."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "Which moderator reaches thermal energy in fewer collisions (teaching model)?",
+      "choices": [
+        "graphite (~114)",
+        "same always",
+        "light water (~18)",
+        "none work"
+      ],
+      "answer": 2,
+      "explain": "Fewer collisions in water → faster moderation in this teaching model.",
+      "reason": "Which moderator reaches thermal energy in fewer collisions (teaching model)? The other choices contradict this law or belong to a different experiment. Only one statement is the one Moderator & Thermal Neutrons requires.",
+      "solution": "The required statement is: light water (~18). Fewer collisions in water → faster moderation in this teaching model."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Thermal neutrons are most effective for fission in U-235 because. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: they have no mass",
+        "The law requires: they are faster",
+        "The law requires: moderator absorbs all neutrons",
+        "The law requires: $\\sigma_fission$ is largest near thermal energies (~0.025 eV)."
+      ],
+      "answer": 3,
+      "explain": "σ_fission is largest near thermal energies (~0.025 eV).",
+      "reason": "Harder follow-up. Thermal neutrons are most effective for fission in U-235 because. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Moderator & Thermal Neutrons requires.",
+      "solution": "The law requires: $\\sigma_fission$ is largest near thermal energies (~0.025 eV)."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Moderator & Thermal Neutrons?",
+      "choices": [
+        "A droplet cannot carry more charge than the Rayleigh limit without fissioning.",
+        "Complementarity — inspired by the lookang / EJS Double Slit Wave Particle Duality model.",
+        "Raising the plate voltage increases the upward electric force; when it exactly balances gravity the drop floats.",
+        "Fission emits fast neutrons (~MeV)."
+      ],
+      "answer": 3,
+      "explain": "Fission emits fast neutrons (~MeV).",
+      "reason": "The principle of Moderator & Thermal Neutrons is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Fission emits fast neutrons (~MeV)."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Moderator & Thermal Neutrons?",
+      "choices": [
+        "$f(t)=\\Sigma a_{n} sin(n\\omega t)+b_{n} cos(n\\omega t)$",
+        "$\\sigma_fission$ ↑ as E → 0.025 eV $\\cdot$ N collisions ~ $ln(E/E_th)/\\xi$",
+        "$\\lambda = 1 / (n\\cdot\\sigma) \\cdot$ T = $exp(-L / \\lambda)$",
+        "dM/dt = $\\gamma$ M $\\times$ B $- (M_x/T2$, $M_y/T2, (M_z-M_{0})/T1) \\cdot f_L = \\gamma B_{0}/2\\pi$"
+      ],
+      "answer": 1,
+      "explain": "σ_fission ↑ as E → 0.025 eV · N collisions ~ ln(E/E_th)/ξ",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Moderator & Thermal Neutrons uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $\\sigma_fission$ ↑ as E → 0.025 eV $\\cdot$ N collisions ~ $ln(E/E_th)/\\xi$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Moderator & Thermal Neutrons?",
+      "choices": [
+        "Orange pieces flying out = fission fragments.",
+        "Green plot: fission cross-section vs energy.",
+        "Radiation OFF: orbits look stable (unphysical).",
+        "2D: Bloch sphere side view + FID plot."
+      ],
+      "answer": 1,
+      "explain": "Green plot: fission cross-section vs energy.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Green plot: fission cross-section vs energy."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Moderator & Thermal Neutrons actually require?",
+      "choices": [
+        "B = $\\Delta m c^{2}$ from the mass defect relative to free nucleons.",
+        "fission cross-section peaks at low energy",
+        "The law requires: Matter-wave interference.",
+        "Diamagnetic repulsion from the Meissner screening currents supports the magnet's weight only while the puck is superconducting; once T $\\ge T_c$ the field simply penetrates and there…"
+      ],
+      "answer": 1,
+      "explain": "fission cross-section peaks at low energy",
+      "reason": "Which statement does Moderator & Thermal Neutrons actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Moderator & Thermal Neutrons requires.",
+      "solution": "The required statement is: fission cross-section peaks at low energy."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Moderator & Thermal Neutrons?",
+      "choices": [
+        "Transient gas-gap breakdown at the Paschen voltage $V_b(p\\cdot d)$; RC relaxation oscillator charges a capacitor toward $V_supply$ and sparks over each time it reaches $V_b$, producing a…",
+        "Fast fission neutrons slow in graphite or water; thermal cross-section on U-235 peaks near 0.025 eV.",
+        "Interactive $N\\times Z$ chart — click a nuclide for properties, then show its decay chain $(\\alpha / \\beta^{-}$ steps).",
+        "Classical u $\\propto 1/\\lambda^{4}$ diverges in the UV."
+      ],
+      "answer": 1,
+      "explain": "Fast fission neutrons slow in graphite or water; thermal cross-section on U-235 peaks near 0.025 eV.",
+      "reason": "Which description matches Moderator & Thermal Neutrons? The other choices contradict this law or belong to a different experiment. Only one statement is the one Moderator & Thermal Neutrons requires.",
+      "solution": "The required statement is: Fast fission neutrons slow in graphite or water; thermal cross-section on U-235 peaks near 0.025 eV."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Moderator & Thermal Neutrons make?",
+      "choices": [
+        "A PMT: one photon frees one electron at the photocathode; each dynode emits $\\delta$ secondary electrons, so gain $\\approx \\delta^N$.",
+        "Moderators slow them by elastic collisions.",
+        "Any state is a superposition of these; each amplitude rotates in the complex plane at a rate $\\propto E_n \\propto n^{2}$ — the picture used in Schroeder’s Quantum Square Well.",
+        "A nuclear reaction rearranges nucleons."
+      ],
+      "answer": 1,
+      "explain": "Moderators slow them by elastic collisions.",
+      "reason": "The principle of Moderator & Thermal Neutrons is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Moderators slow them by elastic collisions."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which full statement fits Moderator & Thermal Neutrons?",
+      "choices": [
+        "At low $p\\cdot d$ electrons lack enough collisions to ionize; at high $p\\cdot d$ they collide too often to gain enough energy between collisions — both raise $V_b$, leaving a minimum in between.",
+        "The law requires: N across, Z vertical — each cell is one (Z, N) nuclide.",
+        "Spreading scales ~$\\sqrt{Dt}$ ⇒ $2\\times$ D gives $\\sqrt{2}$ times faster spread in rms sense; teaching: linear D in rate.",
+        "$\\sigma_fission$ is largest near thermal energies (~0.025 eV)."
+      ],
+      "answer": 3,
+      "explain": "σ_fission is largest near thermal energies (~0.025 eV).",
+      "reason": "Which full statement fits Moderator & Thermal Neutrons? The other choices contradict this law or belong to a different experiment. Only one statement is the one Moderator & Thermal Neutrons requires.",
+      "solution": "The required statement is: $\\sigma_fission$ is largest near thermal energies (~0.025 eV)."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Moderator & Thermal Neutrons require?",
+      "choices": [
+        "An insulator has no free charges to rearrange, so it does not shield.",
+        "Thermal neutrons are much more likely to cause another fission in enriched uranium — the heart of reactor physics.",
+        "Narrow pulses have broad spectra (uncertainty principle).",
+        "The free-induction decay (FID) is what NMR detects — MRI images encode spatial variation of these rates."
+      ],
+      "answer": 1,
+      "explain": "Thermal neutrons are much more likely to cause another fission in enriched uranium — the heart of reactor physics.",
+      "reason": "The principle of Moderator & Thermal Neutrons is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Thermal neutrons are much more likely to cause another fission in enriched uranium — the heart of reactor physics."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Moderator & Thermal Neutrons?",
+      "choices": [
+        "v = 8.854e-12 $\\times 78 \\times (-0.05) \\times 1e5 / 1e-3 \\approx -3.45e-3$ m/s; magnitude $\\approx 3.45\\times10^{-3}$ m/s.",
+        "$\\beta^{+}$ annihilates with $e^{-}$ → two 511 keV $\\gamma$ back-to-back.",
+        "Light nuclei take more energy per collision $(\\xi$ factor).",
+        "The law requires: Rutherford-Bohr era “solar system” picture of the atom."
+      ],
+      "answer": 2,
+      "explain": "Light nuclei take more energy per collision (ξ factor).",
+      "reason": "Which of these is the law used in Moderator & Thermal Neutrons? The other choices contradict this law or belong to a different experiment. Only one statement is the one Moderator & Thermal Neutrons requires.",
+      "solution": "The required statement is: Light nuclei take more energy per collision $(\\xi$ factor)."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which statement does Moderator & Thermal Neutrons actually require?",
+      "choices": [
+        "Induced fission and detection of products/neutrons",
+        "Fewer collisions in water → faster moderation in this teaching model.",
+        "The law requires: N across, Z vertical — each cell is one (Z, N) nuclide.",
+        "Charged products that strike the wall deposit less than Q → continuum below the peak."
+      ],
+      "answer": 1,
+      "explain": "Fewer collisions in water → faster moderation in this teaching model.",
+      "reason": "Which statement does Moderator & Thermal Neutrons actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Moderator & Thermal Neutrons requires.",
+      "solution": "The required statement is: Fewer collisions in water → faster moderation in this teaching model."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

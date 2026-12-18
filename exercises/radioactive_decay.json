@@ -1,0 +1,214 @@
+{
+  "moduleId": "radioactive_decay",
+  "title": "Radioactive Decay Simulator — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "After two half-lives, remaining fraction (ideal) is about:",
+      "choices": [
+        "1/8",
+        "1/4",
+        "1/2",
+        "zero always"
+      ],
+      "answer": 1,
+      "explain": "1 → 1/2 → 1/4.",
+      "reason": "After two half-lives, remaining fraction (ideal) is about:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Radioactive Decay Simulator requires.",
+      "solution": "The required statement is: 1/4. 1 → 1/2 → 1/4."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "N(t) = $N_{0}$ e^(-____ t).",
+      "answer": "λ",
+      "accept": [
+        "λ",
+        "lambda",
+        "Λ"
+      ],
+      "explain": "λ = decay constant; T½ = ln2/λ.",
+      "reason": "N(t) = $N_{0}$ e^(-____ t). The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is $\\lambda. \\lambda =$ decay constant; $T\\frac{1}{2} = ln2/\\lambda$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If $T\\frac{1}{2} = 10$ s, after 30 s fraction remaining?",
+      "answer": 0.125,
+      "tolerance": 0.01,
+      "unit": "",
+      "explain": "(1/2)³ = 0.125.",
+      "reason": "If $T\\frac{1}{2} = 10$ s, after 30 s fraction remaining. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $(1/2)^{3} = 0.125.$"
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. After two half-lives, remaining fraction (ideal) is about. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: 1/8",
+        "The law requires: 1 → 1/2 → 1/4.",
+        "The law requires: 1/2",
+        "The law requires: zero always"
+      ],
+      "answer": 1,
+      "explain": "1 → 1/2 → 1/4.",
+      "reason": "Harder follow-up. After two half-lives, remaining fraction (ideal) is about. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Radioactive Decay Simulator requires.",
+      "solution": "The law requires: 1 → 1/2 → 1/4. 1 → 1/2 → 1/4."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Radioactive Decay Simulator?",
+      "choices": [
+        "Scintillation light reaches a PMT; pulse height is proportional to deposited energy.",
+        "A cavity with a small hole is an ideal blackbody (Kirchhoff).",
+        "If those neutrons cause more fissions, you get a chain reaction.",
+        "Radioactivity is random for each nucleus but predictable for a large sample."
+      ],
+      "answer": 3,
+      "explain": "Radioactivity is random for each nucleus but predictable for a large sample.",
+      "reason": "The principle of Radioactive Decay Simulator is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Radioactivity is random for each nucleus but predictable for a large sample."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Radioactive Decay Simulator?",
+      "choices": [
+        "Q = It n = (Q)/(zF) m = (I t M)/(zF)",
+        "$N(t)=N_0 e^-$ t $T_1/2= 2/$ A= N",
+        "$n\\lambda = 2d$ sin $\\theta \\cdot \\delta = 2d$ sin $\\theta$",
+        "accelerating charge radiates → spiral $\\cdot$ any r allowed → continuous spectrum"
+      ],
+      "answer": 1,
+      "explain": "N(t)=N_0 e^- t T_1/2= 2/ A= N",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Radioactive Decay Simulator uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $N(t)=N_0 e^-$ t $T_1/2= 2/$ A= N."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Radioactive Decay Simulator?",
+      "choices": [
+        "Laser raster on the drum; toner on the discharged arc; paper strip picks up the image; fuser green = bond OK.",
+        "Plotted functions; product shows orthogonality when distinct.",
+        "Try Carbon-14 with $N_{0} = 10,000.$",
+        "Shrink $\\sigma_{x}$ → position peak narrows, momentum peak widens."
+      ],
+      "answer": 2,
+      "explain": "Try Carbon-14 with N₀ = 10,000.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Try Carbon-14 with $N_{0} = 10,000.$. Try Carbon-14 with $N_{0} = 10,000.$"
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Radioactive Decay Simulator, what does “Initial atoms $N_{0}$” change?",
+      "choices": [
+        "Larger d → denser fringes (lookang-style control).",
+        "Quick presets. Each nucleus is simulated with a random chance to decay each step.",
+        "Second index — compare orthogonality when the two orders differ.",
+        "Positive → drawn to high field; negative → repelled."
+      ],
+      "answer": 1,
+      "explain": "Quick presets. Each nucleus is simulated with a random chance to decay each step.",
+      "reason": "In Radioactive Decay Simulator, what does “Initial atoms $N_{0}$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Radioactive Decay Simulator requires.",
+      "solution": "The required statement is: Quick presets. Each nucleus is simulated with a random chance to decay each step."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Radioactive Decay Simulator actually require?",
+      "choices": [
+        "$\\alpha$ particles from radioactive sources.",
+        "The law requires: $L^{2}$ and $L_z$ on sphere.",
+        "Only $+\\frac{1}{2}$ and $-\\frac{1}{2}$. Nothing lands between the piles.",
+        "$\\lambda =$ decay constant; $T\\frac{1}{2} = ln2/\\lambda$."
+      ],
+      "answer": 3,
+      "explain": "λ = decay constant; T½ = ln2/λ.",
+      "reason": "Which statement does Radioactive Decay Simulator actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Radioactive Decay Simulator requires.",
+      "solution": "The required statement is: $\\lambda =$ decay constant; $T\\frac{1}{2} = ln2/\\lambda$. $\\lambda =$ decay constant; $T\\frac{1}{2} = ln2/\\lambda$."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Radioactive Decay Simulator?",
+      "choices": [
+        "Build complex waves from harmonics — square, saw, triangle; Gibbs ringing.",
+        "Fast fission neutrons slow in graphite or water; thermal cross-section on U-235 peaks near 0.025 eV.",
+        "Choose an isotope (C-14…), set $N_{0}$ up to 10,000, and watch probabilistic decay — green bars vs the ideal exponential law.",
+        "Their charges are all multiples of one quantum — let an AI discover the elementary charge e."
+      ],
+      "answer": 2,
+      "explain": "Choose an isotope (C-14…), set N₀ up to 10,000, and watch probabilistic decay — green bars vs the ideal exponential law.",
+      "reason": "Which description matches Radioactive Decay Simulator? The other choices contradict this law or belong to a different experiment. Only one statement is the one Radioactive Decay Simulator requires.",
+      "solution": "The required statement is: Choose an isotope (C-14…), set $N_{0}$ up to 10,000, and watch probabilistic decay — green bars vs the ideal exponential law. Choose an isotope (C-14…), set $N_{0}$ up to 10,000, and watch probabilistic decay — green bars vs the ideal exponential law."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Radioactive Decay Simulator use the measured law?",
+      "choices": [
+        "The AI knows the ideal fingerprint of each candidate element.",
+        "The shape of the decay curve encodes $T\\frac{1}{2}$.",
+        "Pushing rods in does not cut power in a straight line.",
+        "Duane-Hunt says the shortest X-ray wavelength depends only on tube voltage: $\\lambda_min =$ hc/V."
+      ],
+      "answer": 1,
+      "explain": "The shape of the decay curve encodes T½.",
+      "reason": "How does Radioactive Decay Simulator use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Radioactive Decay Simulator requires.",
+      "solution": "The required statement is: The shape of the decay curve encodes $T\\frac{1}{2}$."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Radioactive Decay Simulator?",
+      "choices": [
+        "Counts where ions land. The bar heights build the mass spectrum fingerprint.",
+        "Each impacting electron knocks out ~$\\delta$ secondary electrons (secondary emission).",
+        "Each sphere represents nuclei in the sample. Decay is random; the average wait is the half-life.",
+        "The sample is ionised here. Atoms lose electrons and become charged ions."
+      ],
+      "answer": 2,
+      "explain": "Each sphere represents nuclei in the sample. Decay is random; the average wait is the half-life.",
+      "reason": "Which detail is true in Radioactive Decay Simulator? The other choices contradict this law or belong to a different experiment. Only one statement is the one Radioactive Decay Simulator requires.",
+      "solution": "The required statement is: Each sphere represents nuclei in the sample. Decay is random; the average wait is the half-life."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Radioactive Decay Simulator make?",
+      "choices": [
+        "Below $T_c$ a Type-I superconductor is not just a perfect conductor — it actively expels magnetic flux from its bulk (Meissner effect) via persistent surface screening currents.",
+        "The number of undecayed nuclei falls exponentially.",
+        "Absorption: a photon arrives and the electron jumps up.",
+        "Transmission drops exponentially with barrier width."
+      ],
+      "answer": 1,
+      "explain": "The number of undecayed nuclei falls exponentially.",
+      "reason": "The principle of Radioactive Decay Simulator is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The number of undecayed nuclei falls exponentially."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Radioactive Decay Simulator?",
+      "choices": [
+        "Switch hydrogen, helium, and sodium.",
+        "Green bars = this random sample; blue curve = ideal law.",
+        "Green plot: fission cross-section vs energy.",
+        "Try $\\lambda=100$ pm, d=200 pm, $\\theta=30$° (n=2)."
+      ],
+      "answer": 1,
+      "explain": "Green bars = this random sample; blue curve = ideal law.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Green bars = this random sample; blue curve = ideal law."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

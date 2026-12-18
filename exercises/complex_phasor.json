@@ -1,0 +1,214 @@
+{
+  "moduleId": "complex_phasor",
+  "title": "Complex Phasors & Superposition — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Adding two same-frequency phasors is equivalent to:",
+      "choices": [
+        "differentiation",
+        "vector addition in complex plane",
+        "matrix multiplication only",
+        "integration"
+      ],
+      "answer": 1,
+      "explain": "Superposition = add complex amplitudes.",
+      "reason": "Adding two same-frequency phasors is equivalent to:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Complex Phasors & Superposition requires.",
+      "solution": "The required statement is: vector addition in complex plane. Superposition = add complex amplitudes."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Real part of $e^{i\\omega t}$ is ____.",
+      "answer": "cos(ωt)",
+      "accept": [
+        "cos(ωt)",
+        "cos ωt",
+        "cosine"
+      ],
+      "explain": "Euler formula.",
+      "reason": "Real part of $e^{i\\omega t}$ is ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is $cos(\\omega t)$. Euler formula."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "Two equal phasors 180° apart sum to amplitude?",
+      "answer": 0,
+      "tolerance": 0.01,
+      "unit": "",
+      "explain": "Destructive interference ⇒ zero.",
+      "reason": "Two equal phasors 180° apart sum to amplitude. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. Destructive interference ⇒ zero. The value is 0."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Adding two same-frequency phasors is equivalent to. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: differentiation",
+        "The law requires: Superposition = add complex amplitudes.",
+        "The law requires: matrix multiplication only",
+        "The law requires: integration"
+      ],
+      "answer": 1,
+      "explain": "Superposition = add complex amplitudes.",
+      "reason": "Harder follow-up. Adding two same-frequency phasors is equivalent to. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Complex Phasors & Superposition requires.",
+      "solution": "The law requires: Superposition = add complex amplitudes."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Complex Phasors & Superposition?",
+      "choices": [
+        "A beam particle travels in a straight line until it strikes one.",
+        "Particles flow along your wires; the AI observer explains the setup.",
+        "AC and wave optics use $e^i\\omega t$ phasors.",
+        "The Paschen curve is U-shaped: both very small and very large $p\\cdot d$ need higher voltage to strike."
+      ],
+      "answer": 2,
+      "explain": "AC and wave optics use e^iωt phasors.",
+      "reason": "The principle of Complex Phasors & Superposition is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: AC and wave optics use $e^i\\omega t$ phasors."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Complex Phasors & Superposition?",
+      "choices": [
+        "With air, gold spectrum shifts left and widens.",
+        "Circles: individual phasors.",
+        "Orange pieces flying out = fission fragments.",
+        "Sweep g, A, and number of equivalent nuclei."
+      ],
+      "answer": 1,
+      "explain": "Circles: individual phasors.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Circles: individual phasors."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Complex Phasors & Superposition, what does “Phase $\\phi_{1}$” change?",
+      "choices": [
+        "Increase the electrode gap to see the V-I curve shift to higher voltage.",
+        "Known reference resistor in the top-right arm.",
+        "About 1 tesla is a strong laboratory magnet. The drawing stretches the split so the three colours separate.",
+        "First phasor $e^i\\phi_{1}$ on the unit circle."
+      ],
+      "answer": 3,
+      "explain": "First phasor e^iφ₁ on the unit circle.",
+      "reason": "In Complex Phasors & Superposition, what does “Phase $\\phi_{1}$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Complex Phasors & Superposition requires.",
+      "solution": "The required statement is: First phasor $e^i\\phi_{1}$ on the unit circle. First phasor $e^i\\phi_{1}$ on the unit circle."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Complex Phasors & Superposition actually require?",
+      "choices": [
+        "$x/\\lambda_L = 2$, so B = $20\\cdot e^(-2) \\approx 20 \\times 0.1353 \\approx 2.71$ mT.",
+        "The law requires: Ringing near discontinuities persists as N→$\\infty$.",
+        "The law requires: Avalanche saturates — GM counts events, it does not measure energy.",
+        "vector addition in complex plane"
+      ],
+      "answer": 3,
+      "explain": "vector addition in complex plane",
+      "reason": "Which statement does Complex Phasors & Superposition actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Complex Phasors & Superposition requires.",
+      "solution": "The required statement is: vector addition in complex plane."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Complex Phasors & Superposition?",
+      "choices": [
+        "Source → shield → detector: $\\alpha/\\beta/\\gamma/n$ attenuation by lead, concrete, water, borated poly; live $I/I_{0}$ curve.",
+        "Electrons scatter from a Ni crystal with intensity peaks at Bragg angles.",
+        "$\\partial u/\\partial t=D\\nabla^{2}u$ — hot pulse spreading in 1D or 2D.",
+        "Add rotating phasors $e^i\\phi$; see resultant wave."
+      ],
+      "answer": 3,
+      "explain": "Add rotating phasors e^iφ; see resultant wave.",
+      "reason": "Which description matches Complex Phasors & Superposition? The other choices contradict this law or belong to a different experiment. Only one statement is the one Complex Phasors & Superposition requires.",
+      "solution": "The required statement is: Add rotating phasors $e^i\\phi$; see resultant wave."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Complex Phasors & Superposition make?",
+      "choices": [
+        "(3) Collect: dust sticks on the plates; clean gas exits.",
+        "Superposition is vector addition in the complex plane.",
+        "Hot solids emit a continuous spectrum (every wavelength present).",
+        "A tiny cathode spot is so hot it emits electrons thermionically, so the arc carries huge current at relatively low voltage — unlike a cold-cathode glow."
+      ],
+      "answer": 1,
+      "explain": "Superposition is vector addition in the complex plane.",
+      "reason": "The principle of Complex Phasors & Superposition is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Superposition is vector addition in the complex plane."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "In Complex Phasors & Superposition, what does “Phase $\\phi_{2}$” change?",
+      "choices": [
+        "Splitting between hyperfine lines in mT.",
+        "Electric field between the plates — deflects the beam up.",
+        "Second phasor $e^i\\phi_{2}$. Watch constructive / destructive sum.",
+        "Spin-lattice recovery — $M_z$ returns to $M_{0}$."
+      ],
+      "answer": 2,
+      "explain": "Second phasor e^iφ₂. Watch constructive / destructive sum.",
+      "reason": "In Complex Phasors & Superposition, what does “Phase $\\phi_{2}$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Complex Phasors & Superposition requires.",
+      "solution": "The required statement is: Second phasor $e^i\\phi_{2}$. Watch constructive / destructive sum. Second phasor $e^i\\phi_{2}$. Watch constructive / destructive sum."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Complex Phasors & Superposition?",
+      "choices": [
+        "The law requires: Path difference 2d $sin\\theta = n\\lambda$.",
+        "Superposition = add complex amplitudes.",
+        "B = $\\Delta m c^{2}$ from the mass defect relative to free nucleons.",
+        "The law requires: Photoelectric absorption in matter."
+      ],
+      "answer": 1,
+      "explain": "Superposition = add complex amplitudes.",
+      "reason": "Which full statement fits Complex Phasors & Superposition? The other choices contradict this law or belong to a different experiment. Only one statement is the one Complex Phasors & Superposition requires.",
+      "solution": "The required statement is: Superposition = add complex amplitudes."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Complex Phasors & Superposition?",
+      "choices": [
+        "The law requires: Every visible colour is present. That strip is continuous.",
+        "Only $+\\frac{1}{2}$ and $-\\frac{1}{2}$. Nothing lands between the piles.",
+        "Destructive interference ⇒ zero.",
+        "Mobile free charges move to the surface and rearrange until the net field inside the conductor (and any cavity it encloses) is zero — that is what 'electrostatic equilibrium'…"
+      ],
+      "answer": 2,
+      "explain": "Destructive interference ⇒ zero.",
+      "reason": "Which of these is the law used in Complex Phasors & Superposition? The other choices contradict this law or belong to a different experiment. Only one statement is the one Complex Phasors & Superposition requires.",
+      "solution": "The required statement is: Destructive interference ⇒ zero."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which statement does Complex Phasors & Superposition actually require?",
+      "choices": [
+        "The law requires: $\\sigma$ is an effective area for scattering.",
+        "wavelength-dependent refraction",
+        "The law requires: Chain terminates at lead-206 after many $\\alpha$ and $\\beta$ steps.",
+        "The law requires: Superposition = add complex amplitudes."
+      ],
+      "answer": 3,
+      "explain": "The law requires: Superposition = add complex amplitudes.",
+      "reason": "Which statement does Complex Phasors & Superposition actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Complex Phasors & Superposition requires.",
+      "solution": "The law requires: Superposition = add complex amplitudes."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

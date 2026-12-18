@@ -1,0 +1,214 @@
+{
+  "moduleId": "schrodinger_discovery",
+  "title": "Time-Dependent Schrödinger Equation — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Schrödinger’s equation governs the evolution of:",
+      "choices": [
+        "nuclear binding always",
+        "the wavefunction $\\psi$",
+        "only classical trajectories",
+        "temperature fields"
+      ],
+      "answer": 1,
+      "explain": "iħ ∂ψ/∂t = Ĥψ.",
+      "reason": "Schrödinger’s equation governs the evolution of:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Time-Dependent Schrödinger Equation requires.",
+      "solution": "The required statement is: the wavefunction $\\psi$. $i\\hbar \\partial\\psi/\\partial t =$ Ĥ$\\psi$."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Stationary states have time factor e^(-iEt/____).",
+      "answer": "ħ",
+      "accept": [
+        "ħ",
+        "hbar",
+        "h-bar"
+      ],
+      "explain": "Phase E t / ħ.",
+      "reason": "Stationary states have time factor e^(-iEt/____). The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is $\\hbar$. Phase E t / $\\hbar$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "For a stationary state, |$\\psi$|$^{2}$ is ____ in time (0 = changing, 1 = constant).",
+      "answer": 1,
+      "tolerance": 0,
+      "unit": "",
+      "explain": "Probability density is time-independent.",
+      "reason": "For a stationary state, |$\\psi$|$^{2}$ is ____ in time (0 = changing, 1 = constant).. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. Probability density is time-independent. The value is 1."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Schrödinger’s equation governs the evolution of. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: only classical trajectories",
+        "The law requires: $i\\hbar \\partial\\psi/\\partial t =$ Ĥ$\\psi$.",
+        "The law requires: nuclear binding always",
+        "The law requires: temperature fields"
+      ],
+      "answer": 1,
+      "explain": "iħ ∂ψ/∂t = Ĥψ.",
+      "reason": "Harder follow-up. Schrödinger’s equation governs the evolution of. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Time-Dependent Schrödinger Equation requires.",
+      "solution": "The law requires: $i\\hbar \\partial\\psi/\\partial t =$ Ĥ$\\psi$. $i\\hbar \\partial\\psi/\\partial t =$ Ĥ$\\psi$."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Time-Dependent Schrödinger Equation?",
+      "choices": [
+        "Radioactivity is random for each nucleus but predictable for a large sample.",
+        "The time-dependent Schrödinger equation predicts how the complex wavefunction $\\psi(x,t)$ evolves.",
+        "Each pump has one small fault tree with every way it can fail.",
+        "Turn a magnetic field on and that colour becomes three: one unchanged, and one on each side."
+      ],
+      "answer": 1,
+      "explain": "The time-dependent Schrödinger equation predicts how the complex wavefunction ψ(x,t) evolves.",
+      "reason": "The principle of Time-Dependent Schrödinger Equation is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The time-dependent Schrödinger equation predicts how the complex wavefunction $\\psi(x,t)$ evolves."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Time-Dependent Schrödinger Equation?",
+      "choices": [
+        "$\\sigma_fission$ ↑ as E → 0.025 eV $\\cdot$ N collisions ~ $ln(E/E_th)/\\xi$",
+        "i ( )/( t)=- $^22m ^2 x^2+V(x)$",
+        "$\\lambda_min =$ hc / (eV) $\\cdot E_max =$ eV",
+        "Wave: I $\\propto cos^{2}(\\delta) \\cdot$ Particle: E = $h\\nu \\cdot$ Observe path → no fringes"
+      ],
+      "answer": 1,
+      "explain": "i ( )/( t)=- ^22m ^2 x^2+V(x)",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Time-Dependent Schrödinger Equation uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: i ( )/( t)=- $^22m ^2 x^2+V(x)$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Time-Dependent Schrödinger Equation?",
+      "choices": [
+        "2D: cyan $Re(\\psi)$ above purple |$\\psi$|$^{2}$.",
+        "The bottom card follows the field slider.",
+        "Eigenstates only change colour (global phase).",
+        "2D: photons strike the metal plate; green flash = ejection."
+      ],
+      "answer": 2,
+      "explain": "Eigenstates only change colour (global phase).",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Eigenstates only change colour (global phase)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Time-Dependent Schrödinger Equation, what does “Potential V(x)” change?",
+      "choices": [
+        "Heavier nuclei scatter more often.",
+        "Shape of the energy landscape the particle feels.",
+        "Gaussian width. Larger $\\sigma$ → wider in x, narrower in p.",
+        "How fast phasors rotate $(\\omega \\propto n^{2})$."
+      ],
+      "answer": 1,
+      "explain": "Shape of the energy landscape the particle feels.",
+      "reason": "In Time-Dependent Schrödinger Equation, what does “Potential V(x)” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Time-Dependent Schrödinger Equation requires.",
+      "solution": "The required statement is: Shape of the energy landscape the particle feels."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Time-Dependent Schrödinger Equation actually require?",
+      "choices": [
+        "The curve peaks near $A\\approx56$ — most stable per nucleon.",
+        "Probability density is time-independent.",
+        "Fission (among other channels)",
+        "Larger gaps let more of the external field leak through, so the shielding factor S drops and the interior field rises."
+      ],
+      "answer": 1,
+      "explain": "Probability density is time-independent.",
+      "reason": "Which statement does Time-Dependent Schrödinger Equation actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Time-Dependent Schrödinger Equation requires.",
+      "solution": "The required statement is: Probability density is time-independent."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Time-Dependent Schrödinger Equation?",
+      "choices": [
+        "Transient gas-gap breakdown at the Paschen voltage $V_b(p\\cdot d)$; RC relaxation oscillator charges a capacitor toward $V_supply$ and sparks over each time it reaches $V_b$, producing a…",
+        "Choose an isotope (C-14…), set $N_{0}$ up to 10,000, and watch probabilistic decay — green bars vs the ideal exponential law.",
+        "Numerically evolve $\\psi(x,t)$ in 1D — choose a potential and initial state, watch |$\\psi$| and phase, and see probability flow.",
+        "AI recovers g from resonance field $B_{0}$."
+      ],
+      "answer": 2,
+      "explain": "Numerically evolve ψ(x,t) in 1D — choose a potential and initial state, watch |ψ| and phase, and see probability flow.",
+      "reason": "Which description matches Time-Dependent Schrödinger Equation? The other choices contradict this law or belong to a different experiment. Only one statement is the one Time-Dependent Schrödinger Equation requires.",
+      "solution": "The required statement is: Numerically evolve $\\psi(x,t)$ in 1D — choose a potential and initial state, watch |$\\psi$| and phase, and see probability flow."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Time-Dependent Schrödinger Equation use the measured law?",
+      "choices": [
+        "Each diffraction peak links electron wavelength (from V) to scattering angle via Bragg's law.",
+        "Energies in a box scale as $E_n \\propto n^{2}/a^{2}$.",
+        "The AI tries temperatures and minimises relative error vs noisy $u(\\lambda)$ measurements.",
+        "Each emission line's screen position depends on wavelength and the prism index n."
+      ],
+      "answer": 1,
+      "explain": "Energies in a box scale as E_n ∝ n²/a².",
+      "reason": "How does Time-Dependent Schrödinger Equation use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Time-Dependent Schrödinger Equation requires.",
+      "solution": "The required statement is: Energies in a box scale as $E_n \\propto n^{2}/a^{2}$. Energies in a box scale as $E_n \\propto n^{2}/a^{2}$."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Time-Dependent Schrödinger Equation?",
+      "choices": [
+        "Counts where ions land. The bar heights build the mass spectrum fingerprint.",
+        "Grey curve — the particle feels this energy landscape.",
+        "Wave theory: continuous energy delivery — no threshold frequency.",
+        "Bottom plate. With the top plate positive, an E field points downward between the plates."
+      ],
+      "answer": 1,
+      "explain": "Grey curve — the particle feels this energy landscape.",
+      "reason": "Which detail is true in Time-Dependent Schrödinger Equation? The other choices contradict this law or belong to a different experiment. Only one statement is the one Time-Dependent Schrödinger Equation requires.",
+      "solution": "The required statement is: Grey curve — the particle feels this energy landscape."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Time-Dependent Schrödinger Equation make?",
+      "choices": [
+        "A liquid at a high-voltage nozzle faces a grounded collector.",
+        "Hard X-rays behave as discrete photons.",
+        "Classical computers move definite bits through logic gates.",
+        "Height of the curve is |$\\psi$|; colour is the phase $arg(\\psi)$."
+      ],
+      "answer": 3,
+      "explain": "Height of the curve is |ψ|; colour is the phase arg(ψ).",
+      "reason": "The principle of Time-Dependent Schrödinger Equation is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Height of the curve is |$\\psi$|; colour is the phase $arg(\\psi)$."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Time-Dependent Schrödinger Equation?",
+      "choices": [
+        "Heavier isotopes swing wider; raise B or lower V shrinks every radius.",
+        "A Gaussian packet spreads, reflects, and can tunnel through a barrier.",
+        "Bottom plot: red barrier vs green KE from temperature.",
+        "Raise T → peak shifts left and brightens."
+      ],
+      "answer": 1,
+      "explain": "A Gaussian packet spreads, reflects, and can tunnel through a barrier.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: A Gaussian packet spreads, reflects, and can tunnel through a barrier."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

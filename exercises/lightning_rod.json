@@ -1,0 +1,230 @@
+{
+  "moduleId": "lightning_rod",
+  "title": "Lightning Rod (Franklin Rod) — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "A grounded lightning rod protects a structure by:",
+      "choices": [
+        "Preventing thunderclouds from forming overhead",
+        "Concentrating field to reduce local strike risk, and giving strikes a safe low-impedance path to ground",
+        "Repelling lightning away from the whole area electrostatically",
+        "Absorbing the strike energy permanently inside the rod"
+      ],
+      "answer": 1,
+      "explain": "The sharp point's field concentration can bleed off charge (mild corona) and reduce the chance a strike starts right at the structure; more importantly, the grounded rod offers the preferred attachment point and conducts the current safely to earth.",
+      "reason": "A grounded lightning rod protects a structure by:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Lightning Rod (Franklin Rod) requires.",
+      "solution": "The required statement is: Concentrating field to reduce local strike risk, and giving strikes a safe low-impedance path to ground. The sharp point's field concentration can bleed off charge (mild corona) and reduce the chance a strike starts right at the structure; more importantly, the grounded rod offers the preferred attachment point and conducts the current safely to earth."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "The rolling-sphere method estimates protection by imagining:",
+      "choices": [
+        "The rod's own physical radius defining the protected zone",
+        "A cone of fixed 45° angle below the rod tip, independent of stroke current",
+        "A sphere of radius equal to the striking distance rolled over the structure and ground; anywhere it can't touch without first touching the rod tip is protected",
+        "A sphere of fixed 1 m radius centered on the rod base"
+      ],
+      "answer": 2,
+      "explain": "The rolling sphere's radius is the striking distance r_s, which depends on the prospective stroke current; the sphere's motion traces the boundary of the protected zone.",
+      "reason": "The rolling-sphere method estimates protection by imagining:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Lightning Rod (Franklin Rod) requires.",
+      "solution": "The required statement is: A sphere of radius equal to the striking distance rolled over the structure and ground; anywhere it can't touch without first touching the rod tip is protected. The rolling sphere's radius is the striking distance $r_s$, which depends on the prospective stroke current; the sphere's motion traces the boundary of the protected zone."
+    },
+    {
+      "id": "q3",
+      "type": "blank",
+      "prompt": "For a fixed striking distance $r_s$, increasing the rod height h makes the protection radius $R_p$ ____ (increase/decrease), until h $\\ge r_s$ where the geometry saturates.",
+      "answer": "increase",
+      "accept": [
+        "increase",
+        "increases",
+        "larger",
+        "grow"
+      ],
+      "explain": "R_p = sqrt(r_s² − (r_s − h)²) grows monotonically with h for h ≤ r_s, then simplifies to R_p ≈ r_s once h ≥ r_s.",
+      "reason": "For a fixed striking distance $r_s$, increasing the rod height h makes the protection radius $R_p$ ____ (increase/decrease), until h $\\ge r_s$ where the geometry saturates. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is increase. $R_p = sqrt(r_s^{2} - (r_s - h)^{2})$ grows monotonically with h for h $\\le r_s$, then simplifies to $R_p \\approx r_s$ once h $\\ge r_s$."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "Using $r_s = 10\\cdot I^0.65 (I$ in kA, $r_s$ in m), estimate the striking distance for a prospective stroke current I = 10 kA.",
+      "answer": 44.7,
+      "tolerance": 2,
+      "unit": "m",
+      "explain": "r_s = 10 · 10^0.65 ≈ 10 · 4.47 ≈ 44.7 m.",
+      "reason": "Using $r_s = 10\\cdot I^0.65 (I$ in kA, $r_s$ in m), estimate the striking distance for a prospective stroke current I = 10 kA.. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $r_s = 10 \\cdot 10^0.65 \\approx 10 \\cdot 4.47 \\approx 44.7$ m."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. A grounded lightning rod protects a structure by. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: Absorbing the strike energy permanently inside the rod",
+        "The law requires: Preventing thunderclouds from forming overhead",
+        "The law requires: The sharp point's field concentration can bleed off charge (mild corona) and reduce the chance a strike starts right at the structure; more importantly, the grounded rod offers the preferred attachment point and conducts",
+        "The law requires: Repelling lightning away from the whole area electrostatically"
+      ],
+      "answer": 2,
+      "explain": "The sharp point's field concentration can bleed off charge (mild corona) and reduce the chance a strike starts right at the structure; more importantly, the grounded rod offers the preferred attachment point and conducts",
+      "reason": "Harder follow-up. A grounded lightning rod protects a structure by. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Lightning Rod (Franklin Rod) requires.",
+      "solution": "The law requires: The sharp point's field concentration can bleed off charge (mild corona) and reduce the chance a strike starts right at the structure; more importantly, the grounded rod offers the preferred attachment point and conducts."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Lightning Rod (Franklin Rod)?",
+      "choices": [
+        "Because charge comes in whole electrons, the balancing charges of many drops are all multiples of one smallest value — the elementary charge.",
+        "A lightning rod is a sharp, grounded conductor.",
+        "The atoms land in two piles: spin up and spin down, ms = $+\\frac{1}{2}$ and ms = $-\\frac{1}{2}$.",
+        "When that equals $n\\lambda$, reflected waves are in phase — Bragg diffraction — proof that X-rays are waves (OSP Bragg's Law style)."
+      ],
+      "answer": 1,
+      "explain": "A lightning rod is a sharp, grounded conductor.",
+      "reason": "The principle of Lightning Rod (Franklin Rod) is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A lightning rod is a sharp, grounded conductor."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Lightning Rod (Franklin Rod)?",
+      "choices": [
+        "Efficiency curve peaks at thermal.",
+        "Info panel shows charge time and spark frequency.",
+        "2D: cyan $Re(\\psi)$ above purple |$\\psi$|$^{2}$.",
+        "Dashed arc = rolling sphere; shaded triangle = protected zone; gold marker = (I, $R_p)$."
+      ],
+      "answer": 3,
+      "explain": "Dashed arc = rolling sphere; shaded triangle = protected zone; gold marker = (I, R_p).",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Dashed arc = rolling sphere; shaded triangle = protected zone; gold marker = (I, $R_p)$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Lightning Rod (Franklin Rod), what does “Rod height h” change?",
+      "choices": [
+        "Classical theory ties KE to brightness; experiment does not.",
+        "Higher energy → smaller scattering angles (faster alphas).",
+        "Height of the rod tip above the structure's peak.",
+        "How many PDE steps run per frame."
+      ],
+      "answer": 2,
+      "explain": "Height of the rod tip above the structure's peak.",
+      "reason": "In Lightning Rod (Franklin Rod), what does “Rod height h” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Lightning Rod (Franklin Rod) requires.",
+      "solution": "The required statement is: Height of the rod tip above the structure's peak."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Lightning Rod (Franklin Rod) actually require?",
+      "choices": [
+        "A copper anode oxidizes and dissolves at the same rate copper deposits on the cathode, transferring copper from anode to cathode without depleting the solution — the basis of…",
+        "Concentrating field to reduce local strike risk, and giving strikes a safe low-impedance path to ground",
+        "The negative glow (bright, near cathode) and positive column (long, dim, extends to anode) are luminous regions; dark spaces (Crookes, Faraday) are where electrons accelerate…",
+        "Absorbs neutrons and lowers fission power"
+      ],
+      "answer": 1,
+      "explain": "Concentrating field to reduce local strike risk, and giving strikes a safe low-impedance path to ground",
+      "reason": "Which statement does Lightning Rod (Franklin Rod) actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Lightning Rod (Franklin Rod) requires.",
+      "solution": "The required statement is: Concentrating field to reduce local strike risk, and giving strikes a safe low-impedance path to ground."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Lightning Rod (Franklin Rod)?",
+      "choices": [
+        "Detect neutrons via capture charged products; thermal ≫ fast efficiency; optional moderator and wall effect.",
+        "AI recovers g from resonance field $B_{0}$.",
+        "An AI discovers the prism refractive index n from line positions.",
+        "Sharp grounded rod: field concentration + preferred strike attachment + safe path to ground; rolling-sphere protection radius."
+      ],
+      "answer": 3,
+      "explain": "Sharp grounded rod: field concentration + preferred strike attachment + safe path to ground; rolling-sphere protection radius.",
+      "reason": "Which description matches Lightning Rod (Franklin Rod)? The other choices contradict this law or belong to a different experiment. Only one statement is the one Lightning Rod (Franklin Rod) requires.",
+      "solution": "The required statement is: Sharp grounded rod: field concentration + preferred strike attachment + safe path to ground; rolling-sphere protection radius."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Lightning Rod (Franklin Rod) make?",
+      "choices": [
+        "It splits uranium atoms (fission).",
+        "The tip concentrates the field (mild corona can bleed some charge), but the critical job is preferential attachment: a nearby strike prefers the rod’s low-impedance path to earth…",
+        "Raising the plate voltage increases the upward electric force; when it exactly balances gravity the drop floats.",
+        "Bohr kept Rutherford's nucleus but added quantization: only certain orbits are allowed (principal quantum number n)."
+      ],
+      "answer": 1,
+      "explain": "The tip concentrates the field (mild corona can bleed some charge), but the critical job is preferential attachment: a nearby strike prefers the rod’s low-impedance path to earth instead of the building.",
+      "reason": "The principle of Lightning Rod (Franklin Rod) is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The tip concentrates the field (mild corona can bleed some charge), but the critical job is preferential attachment: a nearby strike prefers the rod’s low-impedance path to earth…."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "In Lightning Rod (Franklin Rod), what does “Design stroke current I” change?",
+      "choices": [
+        "Peak width in mT (homogeneous broadening).",
+        "Angle between incident and scattered photon.",
+        "Prospective peak current of the strike being protected against.",
+        "Electrode separation — changes $p\\cdot d$ and thus $V_b$."
+      ],
+      "answer": 2,
+      "explain": "Prospective peak current of the strike being protected against.",
+      "reason": "In Lightning Rod (Franklin Rod), what does “Design stroke current I” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Lightning Rod (Franklin Rod) requires.",
+      "solution": "The required statement is: Prospective peak current of the strike being protected against."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Lightning Rod (Franklin Rod)?",
+      "choices": [
+        "The law requires: P(x) = |$\\psi(x)$|$^{2}$.",
+        "The law requires: Z = 92 protons. A = 238 or 235 labels isotopes.",
+        "Products are closer to the iron peak.",
+        "The sharp point's field concentration can bleed off charge (mild corona) and reduce the chance a strike starts right at the structure; more importantly, the grounded rod offers…"
+      ],
+      "answer": 3,
+      "explain": "The sharp point's field concentration can bleed off charge (mild corona) and reduce the chance a strike starts right at the structure; more importantly, the grounded rod offers the preferred attachment point and conducts the current safely to earth.",
+      "reason": "Which full statement fits Lightning Rod (Franklin Rod)? The other choices contradict this law or belong to a different experiment. Only one statement is the one Lightning Rod (Franklin Rod) requires.",
+      "solution": "The required statement is: The sharp point's field concentration can bleed off charge (mild corona) and reduce the chance a strike starts right at the structure; more importantly, the grounded rod offers…."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Lightning Rod (Franklin Rod) require?",
+      "choices": [
+        "Born rule: you never see $\\psi$ itself — detections sample |$\\psi$|$^{2}$ one hit at a time.",
+        "The rolling-sphere method estimates the protected zone: a sphere of radius equal to the striking distance $r_s$ rolled over the structure must not touch the building without first…",
+        "Thermal neutrons are much more likely to cause another fission in enriched uranium — the heart of reactor physics.",
+        "Charge Z and mass number A are conserved (photons carry neither)."
+      ],
+      "answer": 1,
+      "explain": "The rolling-sphere method estimates the protected zone: a sphere of radius equal to the striking distance r_s rolled over the structure must not touch the building without first touching the rod.",
+      "reason": "The principle of Lightning Rod (Franklin Rod) is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The rolling-sphere method estimates the protected zone: a sphere of radius equal to the striking distance $r_s$ rolled over the structure must not touch the building without first…."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Lightning Rod (Franklin Rod)?",
+      "choices": [
+        "The law requires: Flux $\\propto 1/r^{2}$ → rate $\\propto 1/r^{2}$.",
+        "A sphere of radius equal to the striking distance rolled over the structure and ground; anywhere it can't touch without first touching the rod tip is protected",
+        "A glow discharge relies on a cold cathode and a large cathode-fall voltage to liberate electrons; an arc's cathode spot is hot enough for thermionic emission, so it sustains high…",
+        "The law requires: v is eigenvector, $\\lambda$ is eigenvalue."
+      ],
+      "answer": 1,
+      "explain": "A sphere of radius equal to the striking distance rolled over the structure and ground; anywhere it can't touch without first touching the rod tip is protected",
+      "reason": "Which of these is the law used in Lightning Rod (Franklin Rod)? The other choices contradict this law or belong to a different experiment. Only one statement is the one Lightning Rod (Franklin Rod) requires.",
+      "solution": "The required statement is: A sphere of radius equal to the striking distance rolled over the structure and ground; anywhere it can't touch without first touching the rod tip is protected."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

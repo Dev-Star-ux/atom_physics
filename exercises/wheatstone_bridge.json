@@ -1,0 +1,229 @@
+{
+  "moduleId": "wheatstone_bridge",
+  "title": "Wheatstone Bridge — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "A Wheatstone bridge (R1, R2 top arms; R3, Rx bottom arms) is balanced when:",
+      "choices": [
+        "R1/Rx = R3 + R2",
+        "$R1\\cdot R2 = R3\\cdot Rx$",
+        "$R1\\cdot Rx = R2\\cdot R3$",
+        "R1 + Rx = R2 + R3"
+      ],
+      "answer": 2,
+      "explain": "Balance requires the two voltage-divider ratios to match: R3/(R1+R3) = Rx/(R2+Rx), which simplifies to R1·Rx = R2·R3.",
+      "reason": "A Wheatstone bridge (R1, R2 top arms; R3, Rx bottom arms) is balanced when:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Wheatstone Bridge requires.",
+      "solution": "The required statement is: $R1\\cdot Rx = R2\\cdot R3$."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "At balance, the current through the galvanometer is ____.",
+      "answer": "zero",
+      "accept": [
+        "zero",
+        "0",
+        "none"
+      ],
+      "explain": "Balance is defined as the null condition: no potential difference between the bridge's two middle nodes, so no current flows through the galvanometer.",
+      "reason": "At balance, the current through the galvanometer is ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is zero. Balance is defined as the null condition: no potential difference between the bridge's two middle nodes, so no current flows through the galvanometer."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "Why is the Wheatstone bridge method considered precise and self-calibrating for measuring an unknown resistance?",
+      "choices": [
+        "It requires a very accurate voltmeter to read Vg",
+        "The battery voltage must be measured to high precision",
+        "It only works for one specific resistance value",
+        "Balance is a null (zero-current) condition, so the result does not depend on knowing the battery voltage or galvanometer sensitivity precisely"
+      ],
+      "answer": 3,
+      "explain": "Because you only need to detect zero current (a null), the method is insensitive to battery voltage drift or galvanometer calibration — only the ratio of the known resistors matters at balance.",
+      "reason": "Why is the Wheatstone bridge method considered precise and self-calibrating for measuring an unknown resistance? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wheatstone Bridge requires.",
+      "solution": "The required statement is: Balance is a null (zero-current) condition, so the result does not depend on knowing the battery voltage or galvanometer sensitivity precisely. Because you only need to detect zero current (a null), the method is insensitive to battery voltage drift or galvanometer calibration — only the ratio of the known resistors matters at balance."
+    },
+    {
+      "id": "q4",
+      "type": "calculation",
+      "prompt": "If R1 = 100 $\\Omega$, R2 = 200 $\\Omega$, and R3 = 150 $\\Omega$, what value of Rx balances the bridge (in $\\Omega)$?",
+      "answer": 300,
+      "tolerance": 5,
+      "unit": "Ω",
+      "explain": "Rx = R2·R3 / R1 = (200 × 150) / 100 = 300 Ω.",
+      "reason": "If R1 = 100 $\\Omega$, R2 = 200 $\\Omega$, and R3 = 150 $\\Omega$, what value of Rx balances the bridge (in $\\Omega)$. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. Rx = R2·R3 / R1 = (200 $\\times 150) / 100 = 300 \\Omega$."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. A Wheatstone bridge (R1, R2 top arms; R3, Rx bottom arms) is balanced when. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: R1 + Rx = R2 + R3",
+        "The law requires: Balance requires the two voltage-divider ratios to match: R3/(R1+R3) = Rx/(R2+Rx), which simplifies to $R1\\cdot Rx = R2\\cdot R3.$",
+        "The law requires: R1/Rx = R3 + R2",
+        "The law requires: $R1\\cdot R2 = R3\\cdot Rx$"
+      ],
+      "answer": 1,
+      "explain": "Balance requires the two voltage-divider ratios to match: R3/(R1+R3) = Rx/(R2+Rx), which simplifies to R1·Rx = R2·R3.",
+      "reason": "Harder follow-up. A Wheatstone bridge (R1, R2 top arms; R3, Rx bottom arms) is balanced when. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wheatstone Bridge requires.",
+      "solution": "The law requires: Balance requires the two voltage-divider ratios to match: R3/(R1+R3) = Rx/(R2+Rx), which simplifies to $R1\\cdot Rx = R2\\cdot R3.$."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Wheatstone Bridge Resistance Measurement?",
+      "choices": [
+        "When that equals $n\\lambda$, reflected waves are in phase — Bragg diffraction — proof that X-rays are waves (OSP Bragg's Law style).",
+        "A Wheatstone bridge is two voltage dividers sharing one battery.",
+        "Charge transferred is Q = It.",
+        "It splits uranium atoms (fission)."
+      ],
+      "answer": 1,
+      "explain": "A Wheatstone bridge is two voltage dividers sharing one battery.",
+      "reason": "The principle of Wheatstone Bridge is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A Wheatstone bridge is two voltage dividers sharing one battery."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Wheatstone Bridge Resistance Measurement?",
+      "choices": [
+        "(1)/( $)=R_H ( 1n_1^2- 1n_2^2 )$",
+        "$\\lambda = h/\\sqrt{2meV} \\cdot n\\lambda =$ D sin $\\theta$",
+        "$R_1 R_x = R_2 R_3 R_x = (R_2 R_3)/(R_1)$",
+        "B/A(A) peak $\\approx 8.8$ MeV at Fe $\\cdot \\Delta E$ from moving up the curve"
+      ],
+      "answer": 2,
+      "explain": "R_1 R_x = R_2 R_3 R_x = (R_2 R_3)/(R_1)",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Wheatstone Bridge uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $R_1 R_x = R_2 R_3 R_x = (R_2 R_3)/(R_1)$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Wheatstone Bridge Resistance Measurement?",
+      "choices": [
+        "Use topic chips: start with “Basic principles & theories”, then constants, atoms, QM, nuclei, decay, fission.",
+        "A gold flash marks the nucleus at the kink.",
+        "Gold dot = operating point on the falling V-I curve.",
+        "Needle centers + green = balanced."
+      ],
+      "answer": 3,
+      "explain": "Needle centers + green = balanced.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Needle centers + green = balanced."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Wheatstone Bridge Resistance Measurement, what does “R1 (top-left arm)” change?",
+      "choices": [
+        "$\\approx -1.6$ is thermal (~0.025 eV). Positive → keV-MeV (fast).",
+        "Wider spacing weakens the field E = V/d for the same voltage.",
+        "Known reference resistor in the top-left arm.",
+        "Fraction of incident photons that eject a photoelectron."
+      ],
+      "answer": 2,
+      "explain": "Known reference resistor in the top-left arm.",
+      "reason": "In Wheatstone Bridge Resistance Measurement, what does “R1 (top-left arm)” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wheatstone Bridge requires.",
+      "solution": "The required statement is: Known reference resistor in the top-left arm."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Wheatstone Bridge Resistance Measurement actually require?",
+      "choices": [
+        "It has no free charges that can redistribute to cancel the field",
+        "Balance requires the two voltage-divider ratios to match: R3/(R1+R3) = Rx/(R2+Rx), which simplifies to $R1\\cdot Rx = R2\\cdot R3.$",
+        "partial energy deposit when products hit the wall",
+        "This is the Rayleigh limit, $q_R = 8\\pi\\sqrt{\\varepsilon_{0}\\gamma R^{3}}$."
+      ],
+      "answer": 1,
+      "explain": "Balance requires the two voltage-divider ratios to match: R3/(R1+R3) = Rx/(R2+Rx), which simplifies to R1·Rx = R2·R3.",
+      "reason": "Which statement does Wheatstone Bridge Resistance Measurement actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wheatstone Bridge requires.",
+      "solution": "The required statement is: Balance requires the two voltage-divider ratios to match: R3/(R1+R3) = Rx/(R2+Rx), which simplifies to $R1\\cdot Rx = R2\\cdot R3.$."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Wheatstone Bridge Resistance Measurement?",
+      "choices": [
+        "Count rate vs distance (inverse square) and lead shielding — Poisson ticks on a teaching GM tube model.",
+        "Balance a four-arm resistor bridge (R1, R2, R3, Rx) with a galvanometer null to measure an unknown resistance precisely.",
+        "Classical u $\\propto 1/\\lambda^{4}$ diverges in the UV.",
+        "Photons eject photoelectrons at a photocathode; a dynode cascade multiplies the electron cloud stage by stage into a huge anode current — G = $\\delta^{n}$."
+      ],
+      "answer": 1,
+      "explain": "Balance a four-arm resistor bridge (R1, R2, R3, Rx) with a galvanometer null to measure an unknown resistance precisely.",
+      "reason": "Which description matches Wheatstone Bridge Resistance Measurement? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wheatstone Bridge requires.",
+      "solution": "The required statement is: Balance a four-arm resistor bridge (R1, R2, R3, Rx) with a galvanometer null to measure an unknown resistance precisely."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Wheatstone Bridge Resistance Measurement make?",
+      "choices": [
+        "That electron is accelerated into the first dynode and knocks out several secondary electrons (yield $\\delta$, which rises with inter-dynode voltage).",
+        "A galvanometer connects the midpoints.",
+        "A nuclear power plant does not burn fuel like coal.",
+        "Fission emits fast neutrons (~MeV)."
+      ],
+      "answer": 1,
+      "explain": "A galvanometer connects the midpoints.",
+      "reason": "The principle of Wheatstone Bridge is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A galvanometer connects the midpoints."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which formula is the one Wheatstone Bridge Resistance Measurement uses?",
+      "choices": [
+        "dM/dt = $\\gamma$ M $\\times$ B $- (M_x/T2$, $M_y/T2, (M_z-M_{0})/T1) \\cdot f_L = \\gamma B_{0}/2\\pi$",
+        "PMT gain $\\approx \\delta^N \\cdot$ Solar: I $\\propto$ light intensity",
+        "$V_g$ V $((R_3)/(R_1+R_3) - (R_x)/(R_2+R_x) )$",
+        "$\\sigma_fission$ ↑ as E → 0.025 eV $\\cdot$ N collisions ~ $ln(E/E_th)/\\xi$"
+      ],
+      "answer": 2,
+      "explain": "V_g V ((R_3)/(R_1+R_3) - (R_x)/(R_2+R_x) )",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Wheatstone Bridge uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $V_g$ V $((R_3)/(R_1+R_3) - (R_x)/(R_2+R_x) )$."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Wheatstone Bridge Resistance Measurement?",
+      "choices": [
+        "The sentence under the cards gives the real size.",
+        "Lower plot: Vg vs Rx crosses zero at the balance point.",
+        "Pull rods OUT to raise power; push IN to shut down.",
+        "Solid: lines end on the cage with induced +/-."
+      ],
+      "answer": 1,
+      "explain": "Lower plot: Vg vs Rx crosses zero at the balance point.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Lower plot: Vg vs Rx crosses zero at the balance point."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In Wheatstone Bridge Resistance Measurement, what does “R2 (top-right arm)” change?",
+      "choices": [
+        "How fast random detections fire in Detections view.",
+        "Known reference resistor in the top-right arm.",
+        "Wider spacing weakens the field E = V/d for the same voltage.",
+        "More incident photons means a larger photocathode current."
+      ],
+      "answer": 1,
+      "explain": "Known reference resistor in the top-right arm.",
+      "reason": "In Wheatstone Bridge Resistance Measurement, what does “R2 (top-right arm)” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wheatstone Bridge requires.",
+      "solution": "The required statement is: Known reference resistor in the top-right arm."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

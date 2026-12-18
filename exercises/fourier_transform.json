@@ -1,0 +1,218 @@
+{
+  "moduleId": "fourier_transform",
+  "title": "Fourier Transform Explorer — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "A narrow time pulse typically has:",
+      "choices": [
+        "zero bandwidth",
+        "broad frequency spectrum",
+        "single frequency only",
+        "no transform"
+      ],
+      "answer": 1,
+      "explain": "Δt·Δω uncertainty.",
+      "reason": "A narrow time pulse typically has:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Fourier Transform Explorer requires.",
+      "solution": "The required statement is: broad frequency spectrum. $\\Delta t\\cdot\\Delta\\omega$ uncertainty."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "$F(\\omega)=\\int$ f(t) $e^{-____ t}$ dt (sign convention).",
+      "answer": "iω",
+      "accept": [
+        "iω",
+        "i omega",
+        "iwt"
+      ],
+      "explain": "Standard physics convention e^{-iωt}.",
+      "reason": "$F(\\omega)=\\int$ f(t) $e^{-____ t}$ dt (sign convention). The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is $i\\omega$. Standard physics convention $e^{-i\\omega t}$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If $\\sigma$ doubles in Gaussian, bandwidth halves (roughly). $\\sigma$→$2\\sigma$ gives width in $\\omega$ about what factor?",
+      "answer": 0.5,
+      "tolerance": 0.1,
+      "unit": "×",
+      "explain": "Fourier width ∝ 1/σ.",
+      "reason": "If $\\sigma$ doubles in Gaussian, bandwidth halves (roughly). $\\sigma$→$2\\sigma$ gives width in $\\omega$ about what factor. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. Fourier width $\\propto 1/\\sigma$. The value is 0.5 $\\times$."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. A narrow time pulse typically has. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: no transform",
+        "The law requires: $\\Delta t\\cdot\\Delta\\omega$ uncertainty.",
+        "The law requires: single frequency only",
+        "The law requires: zero bandwidth"
+      ],
+      "answer": 1,
+      "explain": "Δt·Δω uncertainty.",
+      "reason": "Harder follow-up. A narrow time pulse typically has. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Fourier Transform Explorer requires.",
+      "solution": "The law requires: $\\Delta t\\cdot\\Delta\\omega$ uncertainty."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Fourier Transform Explorer?",
+      "choices": [
+        "Moderators slow them by elastic collisions.",
+        "The Fourier transform maps time ↔ frequency.",
+        "An ESP cleans gas in three steps.",
+        "(3) Develop: charged toner sticks to the discharged latent image."
+      ],
+      "answer": 1,
+      "explain": "The Fourier transform maps time ↔ frequency.",
+      "reason": "The principle of Fourier Transform Explorer is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The Fourier transform maps time ↔ frequency."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "In Fourier Transform Explorer, what does “Width $\\sigma$ or w” change?",
+      "choices": [
+        "Supply voltage across the top-bottom diagonal. At true balance, V does not change the null.",
+        "Barrier / step height (arb. units).",
+        "Narrower in time → wider spectrum (uncertainty).",
+        "Gaussian width in ångströms $(\\approx \\Delta x)$."
+      ],
+      "answer": 2,
+      "explain": "Narrower in time → wider spectrum (uncertainty).",
+      "reason": "In Fourier Transform Explorer, what does “Width $\\sigma$ or w” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Fourier Transform Explorer requires.",
+      "solution": "The required statement is: Narrower in time → wider spectrum (uncertainty)."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "Which statement does Fourier Transform Explorer actually require?",
+      "choices": [
+        "Secondary emission multiplies the cloud by $\\delta$ at every dynode, so the stages compound multiplicatively: G = $\\delta^n$.",
+        "The law requires: The atoms landed in two piles: spin $+\\frac{1}{2}$ and spin $-\\frac{1}{2}$.",
+        "Shielding relies on mobile free charges rearranging on a conductor's surface; an insulator's charges are bound and cannot move to cancel the interior field, so the external field…",
+        "Standard physics convention $e^-i\\omega t$."
+      ],
+      "answer": 3,
+      "explain": "Standard physics convention e^-iωt.",
+      "reason": "Which statement does Fourier Transform Explorer actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Fourier Transform Explorer requires.",
+      "solution": "The required statement is: Standard physics convention $e^-i\\omega t$."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which description matches Fourier Transform Explorer?",
+      "choices": [
+        "A prism disperses white light into a rainbow or separates gas-discharge lines.",
+        "Gaussian and pulse f(t) with |$F(\\omega)$| — width controls bandwidth.",
+        "Most go straight; rare kinks reveal a nucleus.",
+        "A single spectral line splits into three when the atom sits in a magnetic field."
+      ],
+      "answer": 1,
+      "explain": "Gaussian and pulse f(t) with |F(ω)| — width controls bandwidth.",
+      "reason": "Which description matches Fourier Transform Explorer? The other choices contradict this law or belong to a different experiment. Only one statement is the one Fourier Transform Explorer requires.",
+      "solution": "The required statement is: Gaussian and pulse f(t) with |$F(\\omega)$| — width controls bandwidth."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Fourier Transform Explorer make?",
+      "choices": [
+        "$\\beta^{+}$ annihilates with $e^{-}$ → two 511 keV $\\gamma$ in opposite directions — coincidence detection builds the scan.",
+        "Narrow pulses have broad spectra (uncertainty principle).",
+        "The tip concentrates the field (mild corona can bleed some charge), but the critical job is preferential attachment: a nearby strike prefers the rod’s low-impedance path to earth…",
+        "This plotter mirrors MatterWaveX: choose particle, velocity or kinetic energy, non-relativistic or relativistic."
+      ],
+      "answer": 1,
+      "explain": "Narrow pulses have broad spectra (uncertainty principle).",
+      "reason": "The principle of Fourier Transform Explorer is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Narrow pulses have broad spectra (uncertainty principle)."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which full statement fits Fourier Transform Explorer?",
+      "choices": [
+        "f = $\\gamma B_{0} \\approx 42.58 \\times 1.5 \\approx 64$ MHz.",
+        "The law requires: $\\Delta t\\cdot\\Delta\\omega$ uncertainty.",
+        "The law requires: Narrower packet ⇒ broader $\\Delta k$.",
+        "w = $qE/(6\\pi\\mu r)$ with q $\\propto r^{2}$ gives w $\\propto$ r, so bigger particles drift faster and are collected more easily in this model (very fine particles are the hardest to catch)."
+      ],
+      "answer": 1,
+      "explain": "The law requires: Δt·Δω uncertainty.",
+      "reason": "Which full statement fits Fourier Transform Explorer? The other choices contradict this law or belong to a different experiment. Only one statement is the one Fourier Transform Explorer requires.",
+      "solution": "The law requires: $\\Delta t\\cdot\\Delta\\omega$ uncertainty."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to Fourier Transform Explorer?",
+      "choices": [
+        "Standard physics convention $e^-i\\omega t$.",
+        "Gaussian and pulse f(t) with |$F(\\omega)$| — width controls bandwidth.",
+        "Left: eigenvectors from matrix.",
+        "The law requires: $\\Delta t\\cdot\\Delta\\omega$ uncertainty."
+      ],
+      "answer": 2,
+      "explain": "That statement is not the law of Fourier Transform Explorer.",
+      "reason": "Three of these statements are facts of Fourier Transform Explorer. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Left: eigenvectors from matrix. That statement is not the law of Fourier Transform Explorer."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which of these is about a different experiment, not Fourier Transform Explorer?",
+      "choices": [
+        "Gaussian and pulse f(t) with |$F(\\omega)$| — width controls bandwidth.",
+        "The law requires: $\\Delta t\\cdot\\Delta\\omega$ uncertainty.",
+        "Teaching model uses mT for field splitting.",
+        "Narrower in time → wider spectrum (uncertainty)."
+      ],
+      "answer": 2,
+      "explain": "That statement is not the law of Fourier Transform Explorer.",
+      "reason": "Three of these statements are facts of Fourier Transform Explorer. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Teaching model uses mT for field splitting. That statement is not the law of Fourier Transform Explorer."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which line is out of place for Fourier Transform Explorer?",
+      "choices": [
+        "Narrow pulses have broad spectra (uncertainty principle).",
+        "Ions pass through a voltage gap and all reach the same kinetic energy before entering the magnetic field.",
+        "The Fourier transform maps time ↔ frequency.",
+        "Narrower in time → wider spectrum (uncertainty)."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Fourier Transform Explorer.",
+      "reason": "Three of these statements are facts of Fourier Transform Explorer. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Ions pass through a voltage gap and all reach the same kinetic energy before entering the magnetic field. That statement is not the law of Fourier Transform Explorer."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which claim is not part of Fourier Transform Explorer?",
+      "choices": [
+        "Gaussian and pulse f(t) with |$F(\\omega)$| — width controls bandwidth.",
+        "Top capacitor plate. Positive charge pulls electrons on the drops upward when voltage is high enough.",
+        "The law requires: $\\Delta t\\cdot\\Delta\\omega$ uncertainty.",
+        "Narrower in time → wider spectrum (uncertainty)."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Fourier Transform Explorer.",
+      "reason": "Three of these statements are facts of Fourier Transform Explorer. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Top capacitor plate. Positive charge pulls electrons on the drops upward when voltage is high enough. That statement is not the law of Fourier Transform Explorer."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,214 @@
+{
+  "moduleId": "frank_hertz",
+  "title": "Frank–Hertz — Quantized Excitation — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Franck-Hertz shows atomic energy levels are:",
+      "choices": [
+        "continuous only",
+        "quantized",
+        "classical orbits forever",
+        "unobservable"
+      ],
+      "answer": 1,
+      "explain": "Inelastic collisions at discrete voltages.",
+      "reason": "Franck-Hertz shows atomic energy levels are:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Frank–Hertz — Quantized Excitation requires.",
+      "solution": "The required statement is: quantized. Inelastic collisions at discrete voltages."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Current drops when electrons lose energy in ____ collisions with atoms.",
+      "answer": "inelastic",
+      "accept": [
+        "inelastic",
+        "exciting",
+        "excitation"
+      ],
+      "explain": "Excitation costs fixed ΔE.",
+      "reason": "Current drops when electrons lose energy in ____ collisions with atoms. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is inelastic. Excitation costs fixed $\\Delta E$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If the first excitation is 4.9 eV, the voltage spacing between dips is about how many volts?",
+      "answer": 4.9,
+      "tolerance": 0.1,
+      "unit": "V",
+      "explain": "eΔV ≈ 4.9 eV ⇒ ΔV ≈ 4.9 V.",
+      "reason": "If the first excitation is 4.9 eV, the voltage spacing between dips is about how many volts. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $e\\Delta V \\approx 4.9$ eV ⇒ $\\Delta V \\approx 4.9$ V."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Franck-Hertz shows atomic energy levels are. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: continuous only",
+        "The law requires: Inelastic collisions at discrete voltages.",
+        "The law requires: classical orbits forever",
+        "The law requires: unobservable"
+      ],
+      "answer": 1,
+      "explain": "Inelastic collisions at discrete voltages.",
+      "reason": "Harder follow-up. Franck-Hertz shows atomic energy levels are. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Frank–Hertz — Quantized Excitation requires.",
+      "solution": "The law requires: Inelastic collisions at discrete voltages."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Frank-Hertz — Quantized Excitation?",
+      "choices": [
+        "Inspired by QEntangle’s quantum-computers lab — expanded here with fuller step-by-step Learn.",
+        "Electrons boiled off the cathode are accelerated toward a collector through low-pressure gas.",
+        "A rare sharp kink is a close encounter with a tiny nucleus.",
+        "Symplectic leapfrog preserves energy better than Euler."
+      ],
+      "answer": 1,
+      "explain": "Electrons boiled off the cathode are accelerated toward a collector through low-pressure gas.",
+      "reason": "The principle of Frank–Hertz — Quantized Excitation is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Electrons boiled off the cathode are accelerated toward a collector through low-pressure gas."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Frank-Hertz — Quantized Excitation?",
+      "choices": [
+        "$I_CL V^3/2 (space-charge$ limited)",
+        "Rutherford scatter: rare close hits bend +2 $\\alpha$ away from +Z nucleus",
+        "E = $hc/\\lambda =$ W + $KE_photoelectron$",
+        "KE = $e\\cdot V \\cdot$ dips at V = $n\\cdot E_{0}/e$"
+      ],
+      "answer": 3,
+      "explain": "KE = e·V · dips at V = n·E₀/e",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Frank–Hertz — Quantized Excitation uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: KE = $e\\cdot V \\cdot$ dips at V = $n\\cdot E_{0}/e$. KE = e·V · dips at V = $n\\cdot E_{0}/e$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Frank-Hertz — Quantized Excitation?",
+      "choices": [
+        "Switch to Hydrogen — only bright lines remain.",
+        "Gold marker on the Rayleigh curve.",
+        "Sweep voltage and watch I-V dips line up at $E_{0}, 2E_{0}$, … Switch gas to see a different $E_{0}$.",
+        "Switch to Nuclear atom and Gold — watch back-scatter in the histogram."
+      ],
+      "answer": 2,
+      "explain": "Sweep voltage and watch I–V dips line up at E₀, 2E₀, … Switch gas to see a different E₀.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Sweep voltage and watch I-V dips line up at $E_{0}, 2E_{0}$, … Switch gas to see a different $E_{0}$. Sweep voltage and watch I–V dips line up at $E_{0}, 2E_{0}$, … Switch gas to see a different $E_{0}$."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Frank-Hertz — Quantized Excitation, what does “Accelerating voltage” change?",
+      "choices": [
+        "3D view: drag to orbit $\\cdot$ scroll to zoom $\\cdot$ click nucleus, beam, or $\\alpha$ for scattering angle $\\theta$ and impact parameter b.",
+        "Electron energy rises with V. Dips appear when KE crosses $n\\cdot E_{0}$.",
+        "Percent of nuclei that are fissile U-235 (rest mostly U-238).",
+        "Gas pressure between the electrodes — changes $p\\cdot d$ and thus $V_b$."
+      ],
+      "answer": 1,
+      "explain": "Electron energy rises with V. Dips appear when KE crosses n·E₀.",
+      "reason": "In Frank-Hertz — Quantized Excitation, what does “Accelerating voltage” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Frank–Hertz — Quantized Excitation requires.",
+      "solution": "The required statement is: Electron energy rises with V. Dips appear when KE crosses $n\\cdot E_{0}$."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Frank-Hertz — Quantized Excitation actually require?",
+      "choices": [
+        "Planck / Wien / Stefan-Boltzmann all involve T.",
+        "Inelastic collisions at discrete voltages.",
+        "After a noble gas, the next electron opens the next period of the table.",
+        "Negative differential resistance (dV/dI < 0) means a small rise in current lowers the arc's voltage requirement, leaving more source voltage to drive still more current — hence…"
+      ],
+      "answer": 1,
+      "explain": "Inelastic collisions at discrete voltages.",
+      "reason": "Which statement does Frank-Hertz — Quantized Excitation actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Frank–Hertz — Quantized Excitation requires.",
+      "solution": "The required statement is: Inelastic collisions at discrete voltages."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Frank-Hertz — Quantized Excitation?",
+      "choices": [
+        "Low-pressure DC gas tube: below Paschen breakdown voltage no current flows; above it, a self-maintained glow with cathode glow, negative glow, and positive column bands.",
+        "An AI measures the Compton wavelength $\\lambda_C$ from shift data.",
+        "Accelerate electrons through a gas-filled tube.",
+        "Hollow conductor in an external field $E_{0}$: induced surface charges cancel the field inside — solid conductor shields fully, mesh leaks a little, insulator not at all."
+      ],
+      "answer": 2,
+      "explain": "Accelerate electrons through a gas-filled tube.",
+      "reason": "Which description matches Frank-Hertz — Quantized Excitation? The other choices contradict this law or belong to a different experiment. Only one statement is the one Frank–Hertz — Quantized Excitation requires.",
+      "solution": "The required statement is: Accelerate electrons through a gas-filled tube."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Frank-Hertz — Quantized Excitation use the measured law?",
+      "choices": [
+        "The AI receives noisy amplitude samples vs time.",
+        "The I-V curve has dips whenever V is a multiple of the unknown $E_{0}$.",
+        "For each measurement the AI predicts $\\Delta y$ from a candidate d.",
+        "At fixed temperature, the Planck spectral shape depends on h."
+      ],
+      "answer": 1,
+      "explain": "The I–V curve has dips whenever V is a multiple of the unknown E₀.",
+      "reason": "How does Frank-Hertz — Quantized Excitation use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Frank–Hertz — Quantized Excitation requires.",
+      "solution": "The required statement is: The I-V curve has dips whenever V is a multiple of the unknown $E_{0}$."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Frank-Hertz — Quantized Excitation?",
+      "choices": [
+        "Position-space wavefunction. Phase colour matches the wheel; only |$\\psi$|$^{2}$ is measured.",
+        "Boils off electrons into the tube when heated.",
+        "A tiny charged drop. Colour shows how many electron charges it carries. Motion reveals the balance voltage.",
+        "Fourier partner of |$\\psi(x)$|$^{2}$. Narrower in x ⇒ broader in p."
+      ],
+      "answer": 1,
+      "explain": "Boils off electrons into the tube when heated.",
+      "reason": "Which detail is true in Frank-Hertz — Quantized Excitation? The other choices contradict this law or belong to a different experiment. Only one statement is the one Frank–Hertz — Quantized Excitation requires.",
+      "solution": "The required statement is: Boils off electrons into the tube when heated."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Frank-Hertz — Quantized Excitation make?",
+      "choices": [
+        "The chance of failing in the next 24 hours grows as a part gets older.",
+        "When an electron's kinetic energy reaches the first excitation energy $E_{0}$, inelastic collisions drain energy and fewer electrons arrive — a dip in current.",
+        "Heisenberg (1927): you cannot know position and momentum sharply at once.",
+        "If those neutrons cause more fissions, you get a chain reaction."
+      ],
+      "answer": 1,
+      "explain": "When an electron's kinetic energy reaches the first excitation energy E₀, inelastic collisions drain energy and fewer electrons arrive — a dip in current.",
+      "reason": "The principle of Frank–Hertz — Quantized Excitation is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: When an electron's kinetic energy reaches the first excitation energy $E_{0}$, inelastic collisions drain energy and fewer electrons arrive — a dip in current. When an electron's kinetic energy reaches the first excitation energy $E_{0}$, inelastic collisions drain energy and fewer electrons arrive — a dip in current."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which full statement fits Frank-Hertz — Quantized Excitation?",
+      "choices": [
+        "The sharp point's field concentration can bleed off charge (mild corona) and reduce the chance a strike starts right at the structure; more importantly, the grounded rod offers…",
+        "The law requires: Inelastic collisions at discrete voltages.",
+        "wA/Q = $0.08\\times4/0.5 = 0.64$; $\\eta = 1 -$ e^$(-0.64) \\approx 1 - 0.527 \\approx 0.473.$",
+        "CNOT is a standard entangling two-qubit gate."
+      ],
+      "answer": 1,
+      "explain": "The law requires: Inelastic collisions at discrete voltages.",
+      "reason": "Which full statement fits Frank-Hertz — Quantized Excitation? The other choices contradict this law or belong to a different experiment. Only one statement is the one Frank–Hertz — Quantized Excitation requires.",
+      "solution": "The law requires: Inelastic collisions at discrete voltages."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

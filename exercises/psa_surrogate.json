@@ -1,0 +1,82 @@
+{
+  "moduleId": "psa_surrogate",
+  "title": "CDF surrogate — Exercises",
+  "choiceOrder": "shuffled-v1",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "A fast stand-in for the model: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "It is useful near the point where it was fitted. Far from that point it drifts away from the model.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "It is useful near the point where it was fitted. Far from that point it drifts away from the model.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "It is useful near the point where it was fitted. Far from that point it drifts away from the model."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "A fast stand-in for the model: which statement belongs to this experiment?",
+      "choices": [
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function.",
+        "It is useful near the point where it was fitted. Far from that point it drifts away from the model.",
+        "The plant is safe whenever the reactor is shut down."
+      ],
+      "answer": 2,
+      "explain": "It is useful near the point where it was fitted. Far from that point it drifts away from the model.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "It is useful near the point where it was fitted. Far from that point it drifts away from the model."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "A fast stand-in for the model: which statement belongs to this experiment?",
+      "choices": [
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters.",
+        "The plant is safe whenever the reactor is shut down.",
+        "It is useful near the point where it was fitted. Far from that point it drifts away from the model."
+      ],
+      "answer": 3,
+      "explain": "It is useful near the point where it was fitted. Far from that point it drifts away from the model.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "It is useful near the point where it was fitted. Far from that point it drifts away from the model."
+    },
+    {
+      "id": "q4",
+      "type": "selection",
+      "prompt": "A fast stand-in for the model: which statement belongs to this experiment?",
+      "choices": [
+        "It is useful near the point where it was fitted. Far from that point it drifts away from the model.",
+        "The plant is safe whenever the reactor is shut down.",
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function."
+      ],
+      "answer": 0,
+      "explain": "It is useful near the point where it was fitted. Far from that point it drifts away from the model.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "It is useful near the point where it was fitted. Far from that point it drifts away from the model."
+    },
+    {
+      "id": "q5",
+      "type": "selection",
+      "prompt": "A fast stand-in for the model: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "It is useful near the point where it was fitted. Far from that point it drifts away from the model.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "It is useful near the point where it was fitted. Far from that point it drifts away from the model.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "It is useful near the point where it was fitted. Far from that point it drifts away from the model."
+    }
+  ]
+}

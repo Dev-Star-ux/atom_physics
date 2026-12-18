@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8" /><title>Component reliability — Learn</title>
+<style>body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;color:#1e293b;background:#fff;line-height:1.6}.learn-doc{padding:8px 6px 28px;max-width:700px}h1{font-size:1.4rem;margin:0 0 10px;color:#0f172a}h2{font-size:.95rem;margin:22px 0 8px;color:#0369a1}.formula{margin:10px 0 14px;padding:14px 16px;border-radius:12px;background:#f0f9ff;border:1px solid #bae6fd;color:#0c4a6e}.step{padding:12px 14px;margin:8px 0;border-left:3px solid #38bdf8;background:#f8fafc;color:#334155}.tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#0369a1;background:#e0f2fe;padding:4px 10px;border-radius:999px;margin-bottom:12px}p{color:#475569}</style>
+</head><body><article class="learn-doc" data-module="psa_reliability"><div class="tag">PSA experiment</div>
+<h1>From failure rate to unavailability</h1>
+<p>A fault tree needs a probability. Reliability models turn a failure rate, a test interval, and a repair time into that probability.</p>
+<h2>1. Principle</h2>
+<div class="step">A standby component tested every tau hours has average unavailability near lambda times tau over 2, plus the chance it fails on demand.</div>
+<h2>2. Key formula</h2>
+<div class="formula">$$q \approx q_d + \lambda \tau / 2$$</div>
+<h2>3. What to try</h2>
+<div class="step">Raise the test interval and watch unavailability rise. Raise common cause and watch redundancy stop helping.</div>
+</article></body></html>

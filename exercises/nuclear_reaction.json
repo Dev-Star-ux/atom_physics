@@ -1,0 +1,214 @@
+{
+  "moduleId": "nuclear_reaction",
+  "title": "Nuclear Reaction Simulator — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "A thermal neutron on $^{235}U$ can induce:",
+      "choices": [
+        "Only elastic scatter off electrons",
+        "Only $\\beta^{+}$ decay of the neutron",
+        "Fission (among other channels)",
+        "Only pair production"
+      ],
+      "answer": 2,
+      "explain": "²³⁵U is fissile — thermal n capture can lead to fission with ~200 MeV released.",
+      "reason": "A thermal neutron on $^{235}U$ can induce:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Reaction Simulator requires.",
+      "solution": "The required statement is: Fission (among other channels). $^{235}U$ is fissile — thermal n capture can lead to fission with ~200 MeV released."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "The Q-value is the energy from the ____ defect (converted with $\\approx931.5$ MeV/u).",
+      "answer": "mass",
+      "accept": [
+        "mass",
+        "Mass",
+        "mass defect"
+      ],
+      "explain": "Q = (m_reactants − m_products)c².",
+      "reason": "The Q-value is the energy from the ____ defect (converted with $\\approx931.5$ MeV/u). The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is mass. Q = (m_reactants − m_$products)c^{2}$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If Q = -1.88 MeV for $^{7}Li(p,n)^{7}Be$, is $E_lab = 1.0$ MeV above threshold? Enter 0 for no, 1 for yes.",
+      "answer": 0,
+      "tolerance": 0,
+      "unit": "",
+      "explain": "Need E ≳ threshold (~1.88 MeV); 1.0 MeV is below — channel closed.",
+      "reason": "If Q = -1.88 MeV for $^{7}Li(p,n)^{7}Be$, is $E_lab = 1.0$ MeV above threshold? Enter 0 for no, 1 for yes.. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. Need E ≳ threshold (~1.88 MeV); 1.0 MeV is below — channel closed."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. A thermal neutron on $^{235}U$ can induce. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: Only elastic scatter off electrons",
+        "The law requires: $^{235}U$ is fissile — thermal n capture can lead to fission with ~200 MeV released.",
+        "The law requires: Only pair production",
+        "The law requires: Only $\\beta^{+}$ decay of the neutron"
+      ],
+      "answer": 1,
+      "explain": "²³⁵U is fissile — thermal n capture can lead to fission with ~200 MeV released.",
+      "reason": "Harder follow-up. A thermal neutron on $^{235}U$ can induce. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Reaction Simulator requires.",
+      "solution": "The law requires: $^{235}U$ is fissile — thermal n capture can lead to fission with ~200 MeV released."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Nuclear Reaction Simulator?",
+      "choices": [
+        "EPR identifies radicals, defects, and spin labels in chemistry and materials.",
+        "A nuclear reaction rearranges nucleons.",
+        "Energies are equally spaced.",
+        "The energy diagram and spectrum strip are linked."
+      ],
+      "answer": 1,
+      "explain": "A nuclear reaction rearranges nucleons.",
+      "reason": "The principle of Nuclear Reaction Simulator is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A nuclear reaction rearranges nucleons."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Nuclear Reaction Simulator?",
+      "choices": [
+        "Needle centers + green = balanced.",
+        "Try neutron + U-235 at thermal energy — fission channels open with $Q\\approx200$ MeV.",
+        "Green dashed = vacuum line energies.",
+        "2D: cyan $Re(\\psi)$ above purple |$\\psi$|$^{2}$."
+      ],
+      "answer": 1,
+      "explain": "Try neutron + U-235 at thermal energy — fission channels open with Q≈200 MeV.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Try neutron + U-235 at thermal energy — fission channels open with $Q\\approx200$ MeV."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Nuclear Reaction Simulator, what does “Lab energy E” change?",
+      "choices": [
+        "Hotter filament → bluer peak in the rainbow.",
+        "Second phasor $e^i\\phi_{2}$. Watch constructive / destructive sum.",
+        "Total angular momentum quantum number (0…4).",
+        "Change energy to open or close endothermic channels. Use presets for thermal → 14 MeV."
+      ],
+      "answer": 3,
+      "explain": "Change energy to open or close endothermic channels. Use presets for thermal → 14 MeV.",
+      "reason": "In Nuclear Reaction Simulator, what does “Lab energy E” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Reaction Simulator requires.",
+      "solution": "The required statement is: Change energy to open or close endothermic channels. Use presets for thermal → 14 MeV."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Nuclear Reaction Simulator actually require?",
+      "choices": [
+        "So it dissolves (Cu → $Cu^{2+} + 2e^{-})$, replenishing $Cu^{2+}$ and keeping the bath concentration roughly constant",
+        "concentrated in a tiny nucleus",
+        "Fission (among other channels)",
+        "The law requires: Exponential law with linear attenuation coefficient $\\mu$."
+      ],
+      "answer": 2,
+      "explain": "Fission (among other channels)",
+      "reason": "Which statement does Nuclear Reaction Simulator actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Reaction Simulator requires.",
+      "solution": "The required statement is: Fission (among other channels)."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Nuclear Reaction Simulator?",
+      "choices": [
+        "Dual 2D|3D Bloch lab: RF 90°/180° pulses, T1/T2 relaxation, Larmor precession, FID trace, tissue presets.",
+        "AI recovers g from resonance field $B_{0}$.",
+        "Offline reaction engine — choose projectile, target, and energy; see channels, products, Q-value, thresholds, and conservation.",
+        "Count rate vs distance (inverse square) and lead shielding — Poisson ticks on a teaching GM tube model."
+      ],
+      "answer": 2,
+      "explain": "Offline reaction engine — choose projectile, target, and energy; see channels, products, Q-value, thresholds, and conservation.",
+      "reason": "Which description matches Nuclear Reaction Simulator? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Reaction Simulator requires.",
+      "solution": "The required statement is: Offline reaction engine — choose projectile, target, and energy; see channels, products, Q-value, thresholds, and conservation."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Nuclear Reaction Simulator make?",
+      "choices": [
+        "The natural linewidth $\\Gamma \\approx \\hbar/\\tau (or \\Delta E \\approx \\hbar/2\\tau)$ widens as $\\tau$ shortens — the energy-time uncertainty relation.",
+        "The Q-value is the mass-energy released (or absorbed).",
+        "Different radiations and materials have very different $\\mu$: $\\alpha/\\beta$ stop easily; $\\gamma$ needs dense high-Z; neutrons favor hydrogenous / borated materials.",
+        "Electrons striking a metal target produce bremsstrahlung X-rays whose shortest wavelength is set by the tube voltage."
+      ],
+      "answer": 1,
+      "explain": "The Q-value is the mass-energy released (or absorbed).",
+      "reason": "The principle of Nuclear Reaction Simulator is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The Q-value is the mass-energy released (or absorbed)."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Nuclear Reaction Simulator?",
+      "choices": [
+        "Grey = U-238 (usually absorbs/scatters).",
+        "Raise energy on $^{7}Li(p,n)$ to cross the ~1.88 MeV threshold.",
+        "Info panel shows charge time and spark frequency.",
+        "Top: target (dashed) vs partial sum."
+      ],
+      "answer": 1,
+      "explain": "Raise energy on ⁷Li(p,n) to cross the ~1.88 MeV threshold.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Raise energy on $^{7}Li(p,n)$ to cross the ~1.88 MeV threshold. Raise energy on $^{7}Li(p,n)$ to cross the ~1.88 MeV threshold."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Nuclear Reaction Simulator?",
+      "choices": [
+        "The law requires: A spark is a brief, transient breakdown event that self-extinguishes once the capacitor/charge source discharges; glow and arc discharges are continuously…",
+        "$^{235}U$ is fissile — thermal n capture can lead to fission with ~200 MeV released.",
+        "The law requires: Positive charges → Coulomb barrier.",
+        "Rutherford-Bohr era “solar system” picture of the atom."
+      ],
+      "answer": 1,
+      "explain": "²³⁵U is fissile — thermal n capture can lead to fission with ~200 MeV released.",
+      "reason": "Which full statement fits Nuclear Reaction Simulator? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Reaction Simulator requires.",
+      "solution": "The required statement is: $^{235}U$ is fissile — thermal n capture can lead to fission with ~200 MeV released."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Nuclear Reaction Simulator require?",
+      "choices": [
+        "Discretise $-\\hbar^{2}/2m d^{2}/dx^{2}$ on a grid inside V=0 well.",
+        "$\\beta^{+}$ annihilates with $e^{-}$ → two 511 keV $\\gamma$ in opposite directions — coincidence detection builds the scan.",
+        "Endothermic channels need enough beam energy to pass threshold.",
+        "U-238 decays through a long chain of $\\alpha$ and $\\beta$ steps."
+      ],
+      "answer": 2,
+      "explain": "Endothermic channels need enough beam energy to pass threshold.",
+      "reason": "The principle of Nuclear Reaction Simulator is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Endothermic channels need enough beam energy to pass threshold."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Nuclear Reaction Simulator?",
+      "choices": [
+        "energy is shared with a neutrino",
+        "Q = $(m_reactants - m_products)c^{2}$.",
+        "The law requires: Neutrons on fissile U-235 can induce fission; detectors count outgoing particles/energy.",
+        "Rutherford-Bohr era “solar system” picture of the atom."
+      ],
+      "answer": 1,
+      "explain": "Q = (m_reactants − m_products)c².",
+      "reason": "Which of these is the law used in Nuclear Reaction Simulator? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Reaction Simulator requires.",
+      "solution": "The required statement is: Q = $(m_reactants - m_products)c^{2}$."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,215 @@
+{
+  "moduleId": "lab_canvas",
+  "title": "Nuclear Lab Canvas — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "In the Lab Canvas, connecting a neutron source → U-235 target → detector is meant to demonstrate:",
+      "choices": [
+        "Only photoelectric effect",
+        "Induced fission and detection of products/neutrons",
+        "Only chemical bonding",
+        "Only sound waves"
+      ],
+      "answer": 1,
+      "explain": "Neutrons on fissile U-235 can induce fission; detectors count outgoing particles/energy.",
+      "reason": "In the Lab Canvas, connecting a neutron source → U-235 target → detector is meant to demonstrate:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Lab Canvas requires.",
+      "solution": "The required statement is: Induced fission and detection of products/neutrons. Neutrons on fissile U-235 can induce fission; detectors count outgoing particles/energy."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "To reduce beam intensity before a detector, place ____ on the path.",
+      "answer": "shielding",
+      "accept": [
+        "shielding",
+        "shield",
+        "Shielding",
+        "a shield"
+      ],
+      "explain": "Shielding attenuates radiation between source and detector.",
+      "reason": "To reduce beam intensity before a detector, place ____ on the path. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is shielding. Shielding attenuates radiation between source and detector."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If a source emits 40 particles/s and a shield transmits 30%, about how many reach the detector per second (ideal, no other losses)?",
+      "answer": 12,
+      "tolerance": 0.5,
+      "unit": "/s",
+      "explain": "40 × 0.30 = 12 /s.",
+      "reason": "If a source emits 40 particles/s and a shield transmits 30%, about how many reach the detector per second (ideal, no other losses). Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. 40 $\\times 0.30 = 12 /s$."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. In the Lab Canvas, connecting a neutron source → U-235 target → detector is meant to demonstrate. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: Only sound waves",
+        "The law requires: Neutrons on fissile U-235 can induce fission; detectors count outgoing particles/energy.",
+        "The law requires: Only chemical bonding",
+        "The law requires: Only photoelectric effect"
+      ],
+      "answer": 1,
+      "explain": "Neutrons on fissile U-235 can induce fission; detectors count outgoing particles/energy.",
+      "reason": "Harder follow-up. In the Lab Canvas, connecting a neutron source → U-235 target → detector is meant to demonstrate. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Lab Canvas requires.",
+      "solution": "The law requires: Neutrons on fissile U-235 can induce fission; detectors count outgoing particles/energy."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Nuclear Lab Canvas?",
+      "choices": [
+        "Different finite-difference schemes trade accuracy vs stability.",
+        "A real nuclear lab is a graph of emitters, matter, fields, and sensors.",
+        "Stimulated emission: a photon hits an already excited atom, the electron falls, and two identical photons leave together.",
+        "Classical wave theory says electron energy should grow with light intensity, any frequency should work if bright enough, and dim light needs time to accumulate energy."
+      ],
+      "answer": 1,
+      "explain": "A real nuclear lab is a graph of emitters, matter, fields, and sensors.",
+      "reason": "The principle of Nuclear Lab Canvas is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A real nuclear lab is a graph of emitters, matter, fields, and sensors."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Nuclear Lab Canvas?",
+      "choices": [
+        "3D: Bohr orbits + ladder + spectrum panel.",
+        "Raise intensity — classical bar grows, quantum bar unchanged.",
+        "Open “Match detector to particle”.",
+        "3D: fire detections — spheres rain into the bright lobes and build the same pattern."
+      ],
+      "answer": 2,
+      "explain": "Open “Match detector to particle”.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Open “Match detector to particle”."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "Which statement does Nuclear Lab Canvas actually require?",
+      "choices": [
+        "It discharges that pixel, lowering its surface potential",
+        "Induced fission and detection of products/neutrons",
+        "The law requires: B = $\\Delta m c^{2}$ from the mass defect relative to free nucleons.",
+        "$x/\\lambda_L = 2$, so B = $20\\cdot e^(-2) \\approx 20 \\times 0.1353 \\approx 2.71$ mT."
+      ],
+      "answer": 1,
+      "explain": "Induced fission and detection of products/neutrons",
+      "reason": "Which statement does Nuclear Lab Canvas actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Lab Canvas requires.",
+      "solution": "The required statement is: Induced fission and detection of products/neutrons."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which description matches Nuclear Lab Canvas?",
+      "choices": [
+        "Discrete $\\alpha$ lines (Am-241, Pu-239, …) with excellent vacuum resolution; air path shifts and smears peaks.",
+        "Every moving particle has wavelength $\\lambda =$ h/p.",
+        "Build your own experiment: drag sources, nuclei, fields, shields, and detectors — connect them, run locally, and let the AI explain what is happening.",
+        "Build complex waves from harmonics — square, saw, triangle; Gibbs ringing."
+      ],
+      "answer": 2,
+      "explain": "Build your own experiment: drag sources, nuclei, fields, shields, and detectors — connect them, run locally, and let the AI explain what is happening.",
+      "reason": "Which description matches Nuclear Lab Canvas? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Lab Canvas requires.",
+      "solution": "The required statement is: Build your own experiment: drag sources, nuclei, fields, shields, and detectors — connect them, run locally, and let the AI explain what is happening."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Nuclear Lab Canvas make?",
+      "choices": [
+        "(2) Drift: the electric field pulls charged particles sideways to grounded plates (drift speed w balances qE against Stokes drag).",
+        "After n stages the gain is G = $\\delta^{n}$, so a single photon can become a large anode pulse — $I_out = I_cathode \\cdot$ G.",
+        "Charge transferred is Q = It.",
+        "Pick an experiment from the list to load a ready layout with basic knowledge, or build your own from the parts tray."
+      ],
+      "answer": 3,
+      "explain": "Pick an experiment from the list to load a ready layout with basic knowledge, or build your own from the parts tray.",
+      "reason": "The principle of Nuclear Lab Canvas is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Pick an experiment from the list to load a ready layout with basic knowledge, or build your own from the parts tray."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Nuclear Lab Canvas?",
+      "choices": [
+        "Insulator/OFF: lines go straight through.",
+        "Green badges show what each sensor sees.",
+        "Efficiency curve peaks at thermal.",
+        "Lower h scale → Planck curve approaches classical (diverges in UV)."
+      ],
+      "answer": 1,
+      "explain": "Green badges show what each sensor sees.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Green badges show what each sensor sees."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which full statement fits Nuclear Lab Canvas?",
+      "choices": [
+        "Zero resistance alone would trap (freeze) any pre-existing field. The Meissner effect actively pushes the field out of the bulk below $T_c$, regardless of field history — a…",
+        "Neutrons on fissile U-235 can induce fission; detectors count outgoing particles/energy.",
+        "Decreases — the arc has a negative differential resistance, dV/dI < 0",
+        "The law requires: Standard weight on [-1,1]."
+      ],
+      "answer": 1,
+      "explain": "Neutrons on fissile U-235 can induce fission; detectors count outgoing particles/energy.",
+      "reason": "Which full statement fits Nuclear Lab Canvas? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Lab Canvas requires.",
+      "solution": "The required statement is: Neutrons on fissile U-235 can induce fission; detectors count outgoing particles/energy."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Nuclear Lab Canvas require?",
+      "choices": [
+        "Almost every track is straight — the atom is mostly empty.",
+        "In air, $\\alpha$ particles lose energy (dE/dx) and straggle — peaks shift to lower energy and broaden.",
+        "With the magnet off, the atom emits one colour.",
+        "Particles flow along your wires; the AI observer explains the setup."
+      ],
+      "answer": 3,
+      "explain": "Particles flow along your wires; the AI observer explains the setup.",
+      "reason": "The principle of Nuclear Lab Canvas is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Particles flow along your wires; the AI observer explains the setup."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Nuclear Lab Canvas?",
+      "choices": [
+        "The law requires: Electron diffraction from Ni crystal.",
+        "If the electron's magnet could point anywhere, every deflection between the extremes would show up.",
+        "the product $p\\cdot d (pressure \\times$ electrode spacing)",
+        "Shielding attenuates radiation between source and detector."
+      ],
+      "answer": 3,
+      "explain": "Shielding attenuates radiation between source and detector.",
+      "reason": "Which of these is the law used in Nuclear Lab Canvas? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Lab Canvas requires.",
+      "solution": "The required statement is: Shielding attenuates radiation between source and detector."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which statement does Nuclear Lab Canvas actually require?",
+      "choices": [
+        "The law requires: Inelastic collisions at discrete voltages.",
+        "Reduction happens at the cathode: $Cu^{2+}$ ions gain two electrons and deposit as solid copper.",
+        "The law requires: Neutrons on fissile U-235 can induce fission; detectors count outgoing particles/energy.",
+        "Neutrino carries variable energy → electron energy spectrum is continuous."
+      ],
+      "answer": 2,
+      "explain": "The law requires: Neutrons on fissile U-235 can induce fission; detectors count outgoing particles/energy.",
+      "reason": "Which statement does Nuclear Lab Canvas actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Nuclear Lab Canvas requires.",
+      "solution": "The law requires: Neutrons on fissile U-235 can induce fission; detectors count outgoing particles/energy."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

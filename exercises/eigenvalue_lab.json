@@ -1,0 +1,218 @@
+{
+  "moduleId": "eigenvalue_lab",
+  "title": "Eigenvalues & Eigenmodes — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "For $Av=\\lambda v$, v is an:",
+      "choices": [
+        "trace only",
+        "eigenvector",
+        "determinant",
+        "eigenvalue"
+      ],
+      "answer": 1,
+      "explain": "v is eigenvector, λ is eigenvalue.",
+      "reason": "For $Av=\\lambda v$, v is an:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Eigenvalues & Eigenmodes requires.",
+      "solution": "The required statement is: eigenvector."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "String fixed at both ends: mode n has wavelength $\\lambda_{n} =$ ____ L.",
+      "answer": "2/n",
+      "accept": [
+        "2L/n",
+        "2/n L",
+        "2L/n"
+      ],
+      "explain": "λₙ=2L/n.",
+      "reason": "String fixed at both ends: mode n has wavelength $\\lambda_{n} =$ ____ L. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is 2/n. $\\lambda_{n}=2L/n$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "$2\\times2$ matrix [[2,0],[0,3]] has eigenvalues?",
+      "answer": 2,
+      "tolerance": 0,
+      "unit": "and 3",
+      "explain": "Diagonal ⇒ 2 and 3.",
+      "reason": "$2\\times2$ matrix [[2,0],[0,3]] has eigenvalues. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. Diagonal ⇒ 2 and 3."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. For $Av=\\lambda v$, v is an. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: trace only",
+        "The law requires: v is eigenvector, $\\lambda$ is eigenvalue.",
+        "The law requires: determinant",
+        "The law requires: eigenvalue"
+      ],
+      "answer": 1,
+      "explain": "v is eigenvector, λ is eigenvalue.",
+      "reason": "Harder follow-up. For $Av=\\lambda v$, v is an. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Eigenvalues & Eigenmodes requires.",
+      "solution": "The law requires: v is eigenvector, $\\lambda$ is eigenvalue."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Eigenvalues & Eigenmodes?",
+      "choices": [
+        "The current state turns the modes that cannot happen off, leaves the real mode on, or marks the pump certain if it is already down.",
+        "Diagonalising gives approximate quantized energies.",
+        "Stimulated emission: a photon hits an already excited atom, the electron falls, and two identical photons leave together.",
+        "$Av=\\lambda v$ defines special directions unchanged by A."
+      ],
+      "answer": 3,
+      "explain": "Av=λv defines special directions unchanged by A.",
+      "reason": "The principle of Eigenvalues & Eigenmodes is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: $Av=\\lambda v$ defines special directions unchanged by A."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Eigenvalues & Eigenmodes?",
+      "choices": [
+        "Watch continuous white trails.",
+        "Left: eigenvectors from matrix.",
+        "3D: cavity aperture emits; the sphere shows the thermal colour.",
+        "Bottom plot is Einstein KE vs f."
+      ],
+      "answer": 1,
+      "explain": "Left: eigenvectors from matrix.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Left: eigenvectors from matrix."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "Which statement does Eigenvalues & Eigenmodes actually require?",
+      "choices": [
+        "N across, Z vertical — each cell is one (Z, N) nuclide.",
+        "The law requires: $\\sigma$ is an effective area for scattering.",
+        "v is eigenvector, $\\lambda$ is eigenvalue.",
+        "thermal efficiency is much higher"
+      ],
+      "answer": 2,
+      "explain": "v is eigenvector, λ is eigenvalue.",
+      "reason": "Which statement does Eigenvalues & Eigenmodes actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Eigenvalues & Eigenmodes requires.",
+      "solution": "The required statement is: v is eigenvector, $\\lambda$ is eigenvalue."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which description matches Eigenvalues & Eigenmodes?",
+      "choices": [
+        "Source → shield → detector: $\\alpha/\\beta/\\gamma/n$ attenuation by lead, concrete, water, borated poly; live $I/I_{0}$ curve.",
+        "The square root of that frequency is a straight line in atomic number.",
+        "One photon can eject one photoelectron — let an AI discover hc.",
+        "$2\\times2$ matrix eigenvectors + string modes $sin(n\\pi x/L)$."
+      ],
+      "answer": 3,
+      "explain": "2×2 matrix eigenvectors + string modes sin(nπx/L).",
+      "reason": "Which description matches Eigenvalues & Eigenmodes? The other choices contradict this law or belong to a different experiment. Only one statement is the one Eigenvalues & Eigenmodes requires.",
+      "solution": "The required statement is: $2\\times2$ matrix eigenvectors + string modes $sin(n\\pi x/L)$."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Eigenvalues & Eigenmodes make?",
+      "choices": [
+        "So the $K\\alpha$ frequency follows $\\sqrt{f} \\propto (Z-1)$.",
+        "Sturm-Liouville problems yield orthogonal eigenmodes on strings.",
+        "A nuclear power plant does not burn fuel like coal.",
+        "Height of the curve is |$\\psi$|; colour is the phase $arg(\\psi)$."
+      ],
+      "answer": 1,
+      "explain": "Sturm–Liouville problems yield orthogonal eigenmodes on strings.",
+      "reason": "The principle of Eigenvalues & Eigenmodes is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Sturm-Liouville problems yield orthogonal eigenmodes on strings."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which full statement fits Eigenvalues & Eigenmodes?",
+      "choices": [
+        "The law requires: 90° tips M from +z into the xy plane — FID is detected.",
+        "The law requires: Curvature concentrates the field near the sharp tip (Peek's law sets the local onset threshold), so ionization ignites only in a small volume around the point…",
+        "The law requires: Semiconductor HPGe peaks are far sharper than scintillator NaI peaks.",
+        "The law requires: v is eigenvector, $\\lambda$ is eigenvalue."
+      ],
+      "answer": 3,
+      "explain": "The law requires: v is eigenvector, λ is eigenvalue.",
+      "reason": "Which full statement fits Eigenvalues & Eigenmodes? The other choices contradict this law or belong to a different experiment. Only one statement is the one Eigenvalues & Eigenmodes requires.",
+      "solution": "The law requires: v is eigenvector, $\\lambda$ is eigenvalue."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to Eigenvalues & Eigenmodes?",
+      "choices": [
+        "The law requires: v is eigenvector, $\\lambda$ is eigenvalue.",
+        "The law requires: $\\sigma_fission$ is largest near thermal energies (~0.025 eV).",
+        "Sturm-Liouville problems yield orthogonal eigenmodes on strings.",
+        "v is eigenvector, $\\lambda$ is eigenvalue."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Eigenvalues & Eigenmodes.",
+      "reason": "Three of these statements are facts of Eigenvalues & Eigenmodes. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: The law requires: $\\sigma_fission$ is largest near thermal energies (~0.025 eV). That statement is not the law of Eigenvalues & Eigenmodes."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which of these is about a different experiment, not Eigenvalues & Eigenmodes?",
+      "choices": [
+        "$Av=\\lambda v$ defines special directions unchanged by A.",
+        "(2) Expose: a laser discharges only the pixels of the image, leaving a residual voltage — contrast $\\Delta V = V_charge - V_residual$.",
+        "Left: eigenvectors from matrix.",
+        "v is eigenvector, $\\lambda$ is eigenvalue."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Eigenvalues & Eigenmodes.",
+      "reason": "Three of these statements are facts of Eigenvalues & Eigenmodes. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: (2) Expose: a laser discharges only the pixels of the image, leaving a residual voltage — contrast $\\Delta V = V_charge - V_residual$. That statement is not the law of Eigenvalues & Eigenmodes."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which line is out of place for Eigenvalues & Eigenmodes?",
+      "choices": [
+        "Left: eigenvectors from matrix.",
+        "A gold flash marks the nucleus at the kink.",
+        "v is eigenvector, $\\lambda$ is eigenvalue.",
+        "$2\\times2$ matrix eigenvectors + string modes $sin(n\\pi x/L)$."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Eigenvalues & Eigenmodes.",
+      "reason": "Three of these statements are facts of Eigenvalues & Eigenmodes. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: A gold flash marks the nucleus at the kink. That statement is not the law of Eigenvalues & Eigenmodes."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which claim is not part of Eigenvalues & Eigenmodes?",
+      "choices": [
+        "$Av=\\lambda v$ defines special directions unchanged by A.",
+        "Force balance: eE = evB ⇒ v = E/B.",
+        "The law requires: v is eigenvector, $\\lambda$ is eigenvalue.",
+        "$2\\times2$ matrix eigenvectors + string modes $sin(n\\pi x/L)$."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Eigenvalues & Eigenmodes.",
+      "reason": "Three of these statements are facts of Eigenvalues & Eigenmodes. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Force balance: eE = evB ⇒ v = E/B. That statement is not the law of Eigenvalues & Eigenmodes."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

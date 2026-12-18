@@ -1,0 +1,217 @@
+{
+  "moduleId": "variational_method",
+  "title": "Variational Method (Rayleigh–Ritz) — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Variational estimate of ground energy is always:",
+      "choices": [
+        "zero",
+        "$\\ge$ true $E_{0}$",
+        "$\\le$ true $E_{0}$",
+        "exact"
+      ],
+      "answer": 1,
+      "explain": "Rayleigh–Ritz upper bound.",
+      "reason": "Variational estimate of ground energy is always:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Variational Method (Rayleigh–Ritz) requires.",
+      "solution": "The required statement is: $\\ge$ true $E_{0}$. Rayleigh–Ritz upper bound."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Minimise $\\langle\\psi$|____|$\\psi\\rangle$ over trial parameters.",
+      "answer": "H",
+      "accept": [
+        "H",
+        "Hamiltonian"
+      ],
+      "explain": "Expectation of Hamiltonian.",
+      "reason": "Minimise $\\langle\\psi$|____|$\\psi\\rangle$ over trial parameters. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is H. Expectation of Hamiltonian."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "For trial $exp(-\\alpha x^{2})$ on HO, optimal $\\alpha=0.5$ gives $\\langle H\\rangle=0.25$ in units where exact $E_{0}=0.5$ — ratio estimate/exact?",
+      "answer": 0.5,
+      "tolerance": 0.02,
+      "unit": "",
+      "explain": "0.25/0.5=0.5 (teaching model numbers).",
+      "reason": "For trial $exp(-\\alpha x^{2})$ on HO, optimal $\\alpha=0.5$ gives $\\langle H\\rangle=0.25$ in units where exact $E_{0}=0.5$ — ratio estimate/exact. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. 0.25/0.5=0.5 (teaching model numbers)."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Variational estimate of ground energy is always. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: $\\le$ true $E_{0}$",
+        "The law requires: Rayleigh-Ritz upper bound.",
+        "The law requires: zero",
+        "The law requires: exact"
+      ],
+      "answer": 1,
+      "explain": "Rayleigh–Ritz upper bound.",
+      "reason": "Harder follow-up. Variational estimate of ground energy is always. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Variational Method (Rayleigh–Ritz) requires.",
+      "solution": "The law requires: Rayleigh-Ritz upper bound."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Variational Method (Rayleigh-Ritz)?",
+      "choices": [
+        "Thomson tuned the two forces to cancel — a straight beam means the electric and magnetic pushes are equal, which fixes the speed.",
+        "Any trial wavefunction gives an upper bound on ground-state energy.",
+        "Diffusion smooths sharp temperature gradients.",
+        "As $\\lambda$→0 it predicts infinite energy — the ultraviolet catastrophe."
+      ],
+      "answer": 1,
+      "explain": "Any trial wavefunction gives an upper bound on ground-state energy.",
+      "reason": "The principle of Variational Method (Rayleigh–Ritz) is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Any trial wavefunction gives an upper bound on ground-state energy."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "In Variational Method (Rayleigh-Ritz), what does “Trial width $\\alpha$” change?",
+      "choices": [
+        "Sets v = $\\sqrt{2E/m}$. Higher E → shorter $\\lambda$.",
+        "Infinite square well — walls at x=0 and x=L.",
+        "Known, adjustable resistor used to null the bridge.",
+        "Gaussian trial $\\psi \\propto exp(-\\alpha x^{2})$. Minimize $\\langle H\\rangle$ vs $\\alpha$."
+      ],
+      "answer": 3,
+      "explain": "Gaussian trial ψ ∝ exp(−αx²). Minimize ⟨H⟩ vs α.",
+      "reason": "In Variational Method (Rayleigh-Ritz), what does “Trial width $\\alpha$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Variational Method (Rayleigh–Ritz) requires.",
+      "solution": "The required statement is: Gaussian trial $\\psi \\propto exp(-\\alpha x^{2})$. Minimize $\\langle H\\rangle$ vs $\\alpha$. Gaussian trial $\\psi \\propto exp(-\\alpha x^{2})$. Minimize $\\langle H\\rangle$ vs $\\alpha$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "Which statement does Variational Method (Rayleigh-Ritz) actually require?",
+      "choices": [
+        "The jump that does not change m stays put. The outer lines move apart as the field grows.",
+        "Decreases — the arc has a negative differential resistance, dV/dI < 0",
+        "0.25/0.5=0.5 (teaching model numbers).",
+        "The law requires: The sharp point's field concentration can bleed off charge (mild corona) and reduce the chance a strike starts right at the structure; more importantly, the…"
+      ],
+      "answer": 2,
+      "explain": "0.25/0.5=0.5 (teaching model numbers).",
+      "reason": "Which statement does Variational Method (Rayleigh-Ritz) actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Variational Method (Rayleigh–Ritz) requires.",
+      "solution": "The required statement is: 0.25/0.5=0.5 (teaching model numbers)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which description matches Variational Method (Rayleigh-Ritz)?",
+      "choices": [
+        "Electrons orbit a tiny nucleus.",
+        "Below $T_c$ a superconductor actively expels magnetic field via surface screening currents; field decays as $B(x)=B0\\cdot e^(-x/\\lambda_L)$; demo: magnet levitation.",
+        "Trial $\\psi(\\alpha)=e^-\\alpha x^{2}$ for HO ground state — minimise $\\langle H\\rangle$.",
+        "Sharp grounded rod: field concentration + preferred strike attachment + safe path to ground; rolling-sphere protection radius."
+      ],
+      "answer": 2,
+      "explain": "Trial ψ(α)=e^-αx² for HO ground state — minimise ⟨H⟩.",
+      "reason": "Which description matches Variational Method (Rayleigh-Ritz)? The other choices contradict this law or belong to a different experiment. Only one statement is the one Variational Method (Rayleigh–Ritz) requires.",
+      "solution": "The required statement is: Trial $\\psi(\\alpha)=e^-\\alpha x^{2}$ for HO ground state — minimise $\\langle H\\rangle$. Trial $\\psi(\\alpha)=e^-\\alpha x^{2}$ for HO ground state — minimise $\\langle H\\rangle$."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Variational Method (Rayleigh-Ritz) make?",
+      "choices": [
+        "Nuclear spins align with $B_{0} (longitudinal M_z)$.",
+        "Particles flow along your wires; the AI observer explains the setup.",
+        "Minimising $\\langle\\psi$|H|$\\psi\\rangle$ improves the estimate.",
+        "Each time a shell fills, the next electron opens a new shell and the outer pattern starts over — the periods of the table."
+      ],
+      "answer": 2,
+      "explain": "Minimising ⟨ψ|H|ψ⟩ improves the estimate.",
+      "reason": "The principle of Variational Method (Rayleigh–Ritz) is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Minimising $\\langle\\psi$|H|$\\psi\\rangle$ improves the estimate."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which full statement fits Variational Method (Rayleigh-Ritz)?",
+      "choices": [
+        "The outer shell repeats down a group. Li and Na are both one electron past a noble gas.",
+        "The law requires: Rayleigh-Ritz upper bound.",
+        "The law requires: Zero resistance alone would trap (freeze) any pre-existing field. The Meissner effect actively pushes the field out of the bulk below $T_c$, regardless of field…",
+        "The law requires: Rutherford-Bohr era “solar system” picture of the atom."
+      ],
+      "answer": 1,
+      "explain": "The law requires: Rayleigh–Ritz upper bound.",
+      "reason": "Which full statement fits Variational Method (Rayleigh-Ritz)? The other choices contradict this law or belong to a different experiment. Only one statement is the one Variational Method (Rayleigh–Ritz) requires.",
+      "solution": "The law requires: Rayleigh-Ritz upper bound."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to Variational Method (Rayleigh-Ritz)?",
+      "choices": [
+        "The law requires: Rayleigh-Ritz upper bound.",
+        "Ions hitting the cathode free more electrons $(\\gamma)$.",
+        "Minimising $\\langle\\psi$|H|$\\psi\\rangle$ improves the estimate.",
+        "Trial $\\psi(\\alpha)=e^-\\alpha x^{2}$ for HO ground state — minimise $\\langle H\\rangle$."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Variational Method (Rayleigh–Ritz).",
+      "reason": "Three of these statements are facts of Variational Method (Rayleigh–Ritz). One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Ions hitting the cathode free more electrons $(\\gamma)$. That statement is not the law of Variational Method (Rayleigh–Ritz)."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which of these is about a different experiment, not Variational Method (Rayleigh-Ritz)?",
+      "choices": [
+        "Trial $\\psi(\\alpha)=e^-\\alpha x^{2}$ for HO ground state — minimise $\\langle H\\rangle$.",
+        "0.25/0.5=0.5 (teaching model numbers).",
+        "t = $(1e6)(10e-9)\\cdot ln(600/300) = (1e-2)\\cdot ln(2) \\approx 0.01\\cdot0.693 = 0.00693$ s = 6.93 ms. (Note: $R\\cdot C = 1e-2$ s, so t $\\approx 6.93$ ms.)",
+        "Any trial wavefunction gives an upper bound on ground-state energy."
+      ],
+      "answer": 2,
+      "explain": "That statement is not the law of Variational Method (Rayleigh–Ritz).",
+      "reason": "Three of these statements are facts of Variational Method (Rayleigh–Ritz). One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: t = $(1e6)(10e-9)\\cdot ln(600/300) = (1e-2)\\cdot ln(2) \\approx 0.01\\cdot0.693 = 0.00693$ s = 6.93 ms. (Note: $R\\cdot C = 1e-2$ s, so t $\\approx 6.93$ ms.). That statement is not the law of Variational Method (Rayleigh–Ritz)."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which line is out of place for Variational Method (Rayleigh-Ritz)?",
+      "choices": [
+        "Any trial wavefunction gives an upper bound on ground-state energy.",
+        "The pattern of landing positions — the mass spectrum — shows each isotope's mass and abundance, a fingerprint unique to the element.",
+        "Gaussian trial $\\psi \\propto exp(-\\alpha x^{2})$. Minimize $\\langle H\\rangle$ vs $\\alpha$.",
+        "Trial $\\psi(\\alpha)=e^-\\alpha x^{2}$ for HO ground state — minimise $\\langle H\\rangle$."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Variational Method (Rayleigh–Ritz).",
+      "reason": "Three of these statements are facts of Variational Method (Rayleigh–Ritz). One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: The pattern of landing positions — the mass spectrum — shows each isotope's mass and abundance, a fingerprint unique to the element. That statement is not the law of Variational Method (Rayleigh–Ritz)."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which claim is not part of Variational Method (Rayleigh-Ritz)?",
+      "choices": [
+        "Any trial wavefunction gives an upper bound on ground-state energy.",
+        "The law requires: Rayleigh-Ritz upper bound.",
+        "Gaussian trial $\\psi \\propto exp(-\\alpha x^{2})$. Minimize $\\langle H\\rangle$ vs $\\alpha$.",
+        "Every element has a unique isotope 'fingerprint' — a set of peaks at particular masses with particular heights."
+      ],
+      "answer": 3,
+      "explain": "That statement is not the law of Variational Method (Rayleigh–Ritz).",
+      "reason": "Three of these statements are facts of Variational Method (Rayleigh–Ritz). One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Every element has a unique isotope 'fingerprint' — a set of peaks at particular masses with particular heights. That statement is not the law of Variational Method (Rayleigh–Ritz)."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

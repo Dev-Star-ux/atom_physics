@@ -1,0 +1,214 @@
+{
+  "moduleId": "mass_spec",
+  "title": "Mass Spectrometer — Isotopes — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "In a magnetic mass spectrometer, radius of the ion path is proportional to:",
+      "choices": [
+        "temperature",
+        "only charge q",
+        "q/m only",
+        "m/q (at fixed v, B)"
+      ],
+      "answer": 3,
+      "explain": "r = mv/(qB) ⇒ r ∝ m/q for fixed v, B.",
+      "reason": "In a magnetic mass spectrometer, radius of the ion path is proportional to:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Mass Spectrometer — Isotopes requires.",
+      "solution": "The required statement is: m/q (at fixed v, B). r = mv/(qB) ⇒ r $\\propto$ m/q for fixed v, B."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "The Lorentz force magnitude on a charge q with speed v in field B (⊥) is F = ____.",
+      "answer": "qvB",
+      "accept": [
+        "qvB",
+        "q v B",
+        "evB"
+      ],
+      "explain": "F = qvB when v ⊥ B.",
+      "reason": "The Lorentz force magnitude on a charge q with speed v in field B (⊥) is F = ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is qvB. F = qvB when v ⊥ B."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "For r = mv/(qB), if m doubles and q, v, B stay fixed, r becomes how many times larger?",
+      "answer": 2,
+      "tolerance": 0.01,
+      "unit": "×",
+      "explain": "r ∝ m ⇒ doubles.",
+      "reason": "For r = mv/(qB), if m doubles and q, v, B stay fixed, r becomes how many times larger. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. r $\\propto$ m ⇒ doubles. The value is 2 $\\times$."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. In a magnetic mass spectrometer, radius of the ion path is proportional to. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: temperature",
+        "The law requires: r = mv/(qB) ⇒ r $\\propto$ m/q for fixed v, B.",
+        "The law requires: only charge q",
+        "The law requires: q/m only"
+      ],
+      "answer": 1,
+      "explain": "r = mv/(qB) ⇒ r ∝ m/q for fixed v, B.",
+      "reason": "Harder follow-up. In a magnetic mass spectrometer, radius of the ion path is proportional to. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Mass Spectrometer — Isotopes requires.",
+      "solution": "The law requires: r = mv/(qB) ⇒ r $\\propto$ m/q for fixed v, B."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Mass Spectrometer — Isotopes?",
+      "choices": [
+        "Fringe spacing $\\Delta y = \\lambda L/d$ — change $\\lambda$, d, or L and watch the I(y) plot.",
+        "The sample is ionised and accelerated to the same energy, then a magnetic field bends each ion into a semicircle.",
+        "A PMT: one photon frees one electron at the photocathode; each dynode emits $\\delta$ secondary electrons, so gain $\\approx \\delta^N$.",
+        "After one half-life, about half remain; after two, about a quarter — with random statistical variation around that average."
+      ],
+      "answer": 1,
+      "explain": "The sample is ionised and accelerated to the same energy, then a magnetic field bends each ion into a semicircle.",
+      "reason": "The principle of Mass Spectrometer — Isotopes is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The sample is ionised and accelerated to the same energy, then a magnetic field bends each ion into a semicircle."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Mass Spectrometer — Isotopes?",
+      "choices": [
+        "$h\\nu =$ g $\\mu_B$ B $\\cdot \\Delta B_hf =$ A $\\cdot m_I \\cdot 2^{n}$ lines (n equiv. $I=\\frac{1}{2})$",
+        "r = $\\sqrt{2\\cdot m\\cdot V }$ q) / B → r $\\propto \\sqrt{m}$",
+        "$\\partial u/\\partial t = D_{u}\\nabla^{2}u - uv^{2} + F(1-u)$",
+        "Heat from fission → steam → spinning turbine → electricity"
+      ],
+      "answer": 1,
+      "explain": "r = √(2·m·V / q) / B → r ∝ √m",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Mass Spectrometer — Isotopes uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: r = $\\sqrt{2\\cdot m\\cdot V }$ q) / B → r $\\propto \\sqrt{m}$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Mass Spectrometer — Isotopes?",
+      "choices": [
+        "Bars: true / scatter / random rates vs activity and window.",
+        "2D: accelerator → velocity selector → B-field arcs → detector.",
+        "3D: spin precession in microwave cavity.",
+        "Time plot + phase-space spirals (Euler) vs closed loops (leapfrog)."
+      ],
+      "answer": 1,
+      "explain": "2D: accelerator → velocity selector → B-field arcs → detector.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: 2D: accelerator → velocity selector → B-field arcs → detector."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Mass Spectrometer — Isotopes, what does “Accelerating voltage” change?",
+      "choices": [
+        "The uniform field approaching the cage from outside.",
+        "Sets the ion energy. Higher V → wider arcs.",
+        "Heavier nuclei scatter more often.",
+        "Energy level of the particle in the box (changes node count)."
+      ],
+      "answer": 1,
+      "explain": "Sets the ion energy. Higher V → wider arcs.",
+      "reason": "In Mass Spectrometer — Isotopes, what does “Accelerating voltage” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Mass Spectrometer — Isotopes requires.",
+      "solution": "The required statement is: Sets the ion energy. Higher V → wider arcs."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Mass Spectrometer — Isotopes actually require?",
+      "choices": [
+        "The law requires: hf $\\ge \\phi$ for emission.",
+        "Magnet off is one line. Magnet on is three. Compare the two cards.",
+        "The law requires: The normal Zeeman effect is a triplet: shorter, original, and longer.",
+        "r = mv/(qB) ⇒ r $\\propto$ m/q for fixed v, B."
+      ],
+      "answer": 3,
+      "explain": "r = mv/(qB) ⇒ r ∝ m/q for fixed v, B.",
+      "reason": "Which statement does Mass Spectrometer — Isotopes actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Mass Spectrometer — Isotopes requires.",
+      "solution": "The required statement is: r = mv/(qB) ⇒ r $\\propto$ m/q for fixed v, B."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Mass Spectrometer — Isotopes?",
+      "choices": [
+        "High-current, low-voltage, thermally-sustained arc between two electrodes: negative differential resistance, live falling V-I characteristic.",
+        "A hot gas makes bright lines.",
+        "Ions are separated by mass in a magnetic field.",
+        "One photon frees one electron: $KE_max = h\\nu -$ W."
+      ],
+      "answer": 2,
+      "explain": "Ions are separated by mass in a magnetic field.",
+      "reason": "Which description matches Mass Spectrometer — Isotopes? The other choices contradict this law or belong to a different experiment. Only one statement is the one Mass Spectrometer — Isotopes requires.",
+      "solution": "The required statement is: Ions are separated by mass in a magnetic field."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Mass Spectrometer — Isotopes use the measured law?",
+      "choices": [
+        "Every drop's charge should be a whole-number multiple of one quantum e — but we don't know e.",
+        "Every element has a unique isotope 'fingerprint' — a set of peaks at particular masses with particular heights.",
+        "Rutherford's law says the count at each angle follows N $\\propto Z^{2}/sin^{4}(\\theta/2)$ — the only unknown is the nuclear charge Z.",
+        "PMT gain grows as $\\delta$ raised to the number of dynodes."
+      ],
+      "answer": 1,
+      "explain": "Every element has a unique isotope 'fingerprint' — a set of peaks at particular masses with particular heights.",
+      "reason": "How does Mass Spectrometer — Isotopes use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Mass Spectrometer — Isotopes requires.",
+      "solution": "The required statement is: Every element has a unique isotope 'fingerprint' — a set of peaks at particular masses with particular heights."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Mass Spectrometer — Isotopes?",
+      "choices": [
+        "Heisenberg: Delta E Delta t >= hbar/2.",
+        "Each allowed transition appears as a sharp coloured line at its wavelength.",
+        "Height = |$\\psi$|; colour = quantum phase.",
+        "The sample is ionised here. Atoms lose electrons and become charged ions."
+      ],
+      "answer": 3,
+      "explain": "The sample is ionised here. Atoms lose electrons and become charged ions.",
+      "reason": "Which detail is true in Mass Spectrometer — Isotopes? The other choices contradict this law or belong to a different experiment. Only one statement is the one Mass Spectrometer — Isotopes requires.",
+      "solution": "The required statement is: The sample is ionised here. Atoms lose electrons and become charged ions."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Mass Spectrometer — Isotopes make?",
+      "choices": [
+        "Wavefunctions are Hermite polynomials $\\times$ Gaussian.",
+        "$Y_{l}$ᵐ are eigenfunctions of $L^{2}$ and $L_z$ on the sphere.",
+        "Heavier ions are harder to bend, so they travel a wider arc and land farther along the detector.",
+        "When that feedback sustains the avalanche, the gas breaks down — a self-maintained glow."
+      ],
+      "answer": 2,
+      "explain": "Heavier ions are harder to bend, so they travel a wider arc and land farther along the detector.",
+      "reason": "The principle of Mass Spectrometer — Isotopes is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Heavier ions are harder to bend, so they travel a wider arc and land farther along the detector."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Mass Spectrometer — Isotopes?",
+      "choices": [
+        "The teal path highlights the series on the chart.",
+        "3D: tube view of the same physics.",
+        "Watch continuous white trails.",
+        "Heavier isotopes swing wider; raise B or lower V shrinks every radius."
+      ],
+      "answer": 3,
+      "explain": "Heavier isotopes swing wider; raise B or lower V shrinks every radius.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Heavier isotopes swing wider; raise B or lower V shrinks every radius."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

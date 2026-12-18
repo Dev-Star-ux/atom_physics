@@ -1,0 +1,213 @@
+{
+  "moduleId": "light_duality",
+  "title": "Wave–Particle Duality of Light — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Wave-particle duality means light can show:",
+      "choices": [
+        "only particles",
+        "neither",
+        "both interference and photoelectric hits",
+        "only waves"
+      ],
+      "answer": 2,
+      "explain": "Interference vs photon detection.",
+      "reason": "Wave-particle duality means light can show:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave–Particle Duality of Light requires.",
+      "solution": "The required statement is: both interference and photoelectric hits. Interference vs photon detection."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Young’s double slit demonstrates the ____ nature of light.",
+      "answer": "wave",
+      "accept": [
+        "wave",
+        "waves"
+      ],
+      "explain": "Interference fringes.",
+      "reason": "Young’s double slit demonstrates the ____ nature of light. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is wave. Interference fringes."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If fringe spacing doubles when slit separation halves (small-angle), spacing becomes what factor?",
+      "answer": 2,
+      "tolerance": 0.01,
+      "unit": "×",
+      "explain": "Δy ∝ 1/d.",
+      "reason": "If fringe spacing doubles when slit separation halves (small-angle), spacing becomes what factor. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $\\Delta y \\propto 1/d$. The value is 2 $\\times$."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Wave-particle duality means light can show. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: only waves",
+        "The law requires: Interference vs photon detection.",
+        "The law requires: neither",
+        "The law requires: only particles"
+      ],
+      "answer": 1,
+      "explain": "Interference vs photon detection.",
+      "reason": "Harder follow-up. Wave-particle duality means light can show. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave–Particle Duality of Light requires.",
+      "solution": "The law requires: Interference vs photon detection."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Wave-Particle Duality of Light?",
+      "choices": [
+        "Electroosmosis (EO): the field drags the wall’s electric double layer, so the fluid itself plugs along (same formula with wall $\\zeta)$ and carries particles with it.",
+        "Light is neither purely wave nor purely particle.",
+        "A gas absorbs the same wavelengths it emits.",
+        "(4) Transfer: another field pulls toner onto paper."
+      ],
+      "answer": 1,
+      "explain": "Light is neither purely wave nor purely particle.",
+      "reason": "The principle of Wave–Particle Duality of Light is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Light is neither purely wave nor purely particle."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Wave-Particle Duality of Light?",
+      "choices": [
+        "$n\\lambda = 2d$ sin $\\theta \\cdot \\delta = 2d$ sin $\\theta$",
+        "$N(\\theta) \\propto Z^{2} / sin^{4}(\\theta/2) \\cdot$ b = $(D/2)\\cdot cot(\\theta/2)$",
+        "Wave: I $\\propto cos^{2}(\\delta) \\cdot$ Particle: E = $h\\nu \\cdot$ Observe path → no fringes",
+        "$h\\nu =$ g $\\mu_B$ B $\\cdot \\Delta B_hf =$ A $\\cdot m_I \\cdot 2^{n}$ lines (n equiv. $I=\\frac{1}{2})$"
+      ],
+      "answer": 2,
+      "explain": "Wave: I ∝ cos²(δ) · Particle: E = hν · Observe path → no fringes",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Wave–Particle Duality of Light uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: Wave: I $\\propto cos^{2}(\\delta) \\cdot$ Particle: E = $h\\nu \\cdot$ Observe path → no fringes. Wave: I $\\propto cos^{2}(\\delta) \\cdot$ Particle: E = $h\\nu \\cdot$ Observe path → no fringes."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Wave-Particle Duality of Light?",
+      "choices": [
+        "Gold dot = current thickness on the transmission curve.",
+        "2D and 3D: source → slits → screen.",
+        "Left: eigenvectors from matrix.",
+        "Energy view: flat bars vs proportional rising bars."
+      ],
+      "answer": 1,
+      "explain": "2D and 3D: source → slits → screen.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: 2D and 3D: source → slits → screen."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Wave-Particle Duality of Light, what does “Light frequency $\\nu$” change?",
+      "choices": [
+        "Mean momentum $\\langle p\\rangle$ — controls drift speed and carrier wavelength.",
+        "Sets wavelength (fringe spacing) and photon energy E = $h\\nu$.",
+        "How well we keep particles together (tokamak-style boost).",
+        "Sets the point marked on the Rayleigh charge-limit curve below."
+      ],
+      "answer": 1,
+      "explain": "Sets wavelength (fringe spacing) and photon energy E = hν.",
+      "reason": "In Wave-Particle Duality of Light, what does “Light frequency $\\nu$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave–Particle Duality of Light requires.",
+      "solution": "The required statement is: Sets wavelength (fringe spacing) and photon energy E = $h\\nu$."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Wave-Particle Duality of Light actually require?",
+      "choices": [
+        "The law requires: Planck / Wien / Stefan-Boltzmann all involve T.",
+        "both interference and photoelectric hits",
+        "where that gas would glow if it were hot",
+        "The law requires: $L^{2}$ and $L_z$ on sphere."
+      ],
+      "answer": 1,
+      "explain": "both interference and photoelectric hits",
+      "reason": "Which statement does Wave-Particle Duality of Light actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave–Particle Duality of Light requires.",
+      "solution": "The required statement is: both interference and photoelectric hits."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Wave-Particle Duality of Light?",
+      "choices": [
+        "Localized self-sustained ionization at a sharp point or thin wire once the local field exceeds Peek's-law threshold — even when the average gap field stays low.",
+        "Interactive $N\\times Z$ chart — click a nuclide for properties, then show its decay chain $(\\alpha / \\beta^{-}$ steps).",
+        "lookang-style double slit: wave fringes, photon hits that build interference, or which-path detectors that destroy it.",
+        "Turn the field up and watch the side lines walk apart."
+      ],
+      "answer": 2,
+      "explain": "lookang-style double slit: wave fringes, photon hits that build interference, or which-path detectors that destroy it.",
+      "reason": "Which description matches Wave-Particle Duality of Light? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave–Particle Duality of Light requires.",
+      "solution": "The required statement is: lookang-style double slit: wave fringes, photon hits that build interference, or which-path detectors that destroy it."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Wave-Particle Duality of Light use the measured law?",
+      "choices": [
+        "The AI receives noisy shift measurements at different angles.",
+        "In the particle picture, photon energy is E = $h\\nu$ — one constant links every frequency.",
+        "Born's rule says the hit density follows |$\\psi$|$^{2} \\propto exp(-x^{2}/\\sigma^{2})$.",
+        "For a Gaussian packet the product $\\Delta x\\cdot\\Delta p$ equals $\\hbar/2$ exactly."
+      ],
+      "answer": 1,
+      "explain": "In the particle picture, photon energy is E = hν — one constant links every frequency.",
+      "reason": "How does Wave-Particle Duality of Light use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave–Particle Duality of Light requires.",
+      "solution": "The required statement is: In the particle picture, photon energy is E = $h\\nu$ — one constant links every frequency."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Wave-Particle Duality of Light?",
+      "choices": [
+        "Stream of alpha particles fired at the foil target from the left.",
+        "Coherent source. Frequency sets $\\lambda$ and photon energy E = $h\\nu$.",
+        "Emits photons at the chosen frequency. Higher frequency = more energetic light quanta.",
+        "Compton scattering: photon collides with electron like a particle collision."
+      ],
+      "answer": 1,
+      "explain": "Coherent source. Frequency sets λ and photon energy E = hν.",
+      "reason": "Which detail is true in Wave-Particle Duality of Light? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave–Particle Duality of Light requires.",
+      "solution": "The required statement is: Coherent source. Frequency sets $\\lambda$ and photon energy E = $h\\nu$."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Wave-Particle Duality of Light make?",
+      "choices": [
+        "A spark is a brief, self-extinguishing breakdown of a gas gap when voltage reaches the Paschen threshold $V_b(p\\cdot d)$.",
+        "Unobserved photons through a double slit build an interference pattern (wave).",
+        "AC and wave optics use $e^i\\omega t$ phasors.",
+        "Like the École Polytechnique free-wavepacket lab: momentum $\\phi(p)$ sits above position $\\psi(x)$."
+      ],
+      "answer": 1,
+      "explain": "Unobserved photons through a double slit build an interference pattern (wave).",
+      "reason": "The principle of Wave–Particle Duality of Light is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Unobserved photons through a double slit build an interference pattern (wave)."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Wave-Particle Duality of Light?",
+      "choices": [
+        "Below threshold: photons arrive but no electrons.",
+        "Wave mode shows continuous fringes.",
+        "Raise the gradient and the two piles move apart.",
+        "3D: watch electrons scatter; detector glows at a Bragg peak."
+      ],
+      "answer": 1,
+      "explain": "Wave mode shows continuous fringes.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Wave mode shows continuous fringes."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

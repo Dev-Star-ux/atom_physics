@@ -1,0 +1,219 @@
+{
+  "moduleId": "sturm_liouville",
+  "title": "Orthogonal Functions — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Legendre polynomials are orthogonal on:",
+      "choices": [
+        "complex plane",
+        "[-1,1]",
+        "[$0,\\infty)$",
+        "only integers"
+      ],
+      "answer": 1,
+      "explain": "Standard weight on [-1,1].",
+      "reason": "Legendre polynomials are orthogonal on:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Orthogonal Functions requires.",
+      "solution": "The required statement is: [-1,1]. Standard weight on [-1,1]."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Bessel functions $J_n$ appear in ____ geometry problems.",
+      "answer": "cylindrical",
+      "accept": [
+        "cylindrical",
+        "circular",
+        "radial"
+      ],
+      "explain": "Cylindrical symmetry.",
+      "reason": "Bessel functions $J_n$ appear in ____ geometry problems. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is cylindrical. Cylindrical symmetry."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "$P_{0}(x)$ is constant = 1. $P_{1}(x)=x$. At x=0, $P_{1}$ equals?",
+      "answer": 0,
+      "tolerance": 0,
+      "unit": "",
+      "explain": "P₁(0)=0.",
+      "reason": "$P_{0}(x)$ is constant = 1. $P_{1}(x)=x$. At x=0, $P_{1}$ equals. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $P_{1}(0)=0.$"
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Legendre polynomials are orthogonal on. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: only integers",
+        "The law requires: Standard weight on [-1,1].",
+        "The law requires: complex plane",
+        "The law requires: [$0,\\infty)$"
+      ],
+      "answer": 1,
+      "explain": "Standard weight on [-1,1].",
+      "reason": "Harder follow-up. Legendre polynomials are orthogonal on. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Orthogonal Functions requires.",
+      "solution": "The law requires: Standard weight on [-1,1]."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Orthogonal Functions?",
+      "choices": [
+        "Below threshold frequency nothing happens no matter how bright the light — brightness only adds more photons.",
+        "SL problems d/dx[p(x)y']$+(\\lambda w-q)y=0$ yield complete orthogonal sets used in PDE separation.",
+        "This plotter mirrors MatterWaveX: choose particle, velocity or kinetic energy, non-relativistic or relativistic.",
+        "Charge transferred is Q = It."
+      ],
+      "answer": 1,
+      "explain": "SL problems d/dx[p(x)y']+(λw−q)y=0 yield complete orthogonal sets used in PDE separation.",
+      "reason": "The principle of Orthogonal Functions is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: SL problems d/dx[p(x)y']$+(\\lambda w-q)y=0$ yield complete orthogonal sets used in PDE separation."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Orthogonal Functions?",
+      "choices": [
+        "A 1+2 superposition breathes as relative phase evolves.",
+        "Plotted functions; product shows orthogonality when distinct.",
+        "Plum pudding keeps angles small.",
+        "Insulator/OFF: lines go straight through."
+      ],
+      "answer": 1,
+      "explain": "Plotted functions; product shows orthogonality when distinct.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Plotted functions; product shows orthogonality when distinct."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Orthogonal Functions, what does “Order $_{2}$” change?",
+      "choices": [
+        "Increase x to see exponential drop in count rate.",
+        "Second index — compare orthogonality when the two orders differ.",
+        "Animation clock (seconds). Physical half-life is shown below — e.g. C-14 is 5,730 years.",
+        "Higher T (up to 600 MK) → faster nuclei → frequent fusion. At low T they bounce."
+      ],
+      "answer": 1,
+      "explain": "Second index — compare orthogonality when the two orders differ.",
+      "reason": "In Orthogonal Functions, what does “Order $_{2}$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Orthogonal Functions requires.",
+      "solution": "The required statement is: Second index — compare orthogonality when the two orders differ."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Orthogonal Functions actually require?",
+      "choices": [
+        "Z = 92 protons. A = 238 or 235 labels isotopes.",
+        "fission cross-section peaks at low energy",
+        "The law requires: Standard weight on [-1,1].",
+        "Decreases — the arc has a negative differential resistance, dV/dI < 0"
+      ],
+      "answer": 2,
+      "explain": "The law requires: Standard weight on [-1,1].",
+      "reason": "Which statement does Orthogonal Functions actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Orthogonal Functions requires.",
+      "solution": "The law requires: Standard weight on [-1,1]."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Orthogonal Functions?",
+      "choices": [
+        "Electrons sit on fixed circular orbits (n = 1, 2, 3…).",
+        "Legendre $P_{l}(x)$ and Bessel $J_{n}(x)$ — orthogonality on intervals.",
+        "Polytechnique-style $\\psi(x)$ and $\\phi(p)$: phase-coloured packet, |$\\psi$|$^{2}$, and Born-rule detections.",
+        "Their charges are all multiples of one quantum — let an AI discover the elementary charge e."
+      ],
+      "answer": 1,
+      "explain": "Legendre Pₗ(x) and Bessel Jₙ(x) — orthogonality on intervals.",
+      "reason": "Which description matches Orthogonal Functions? The other choices contradict this law or belong to a different experiment. Only one statement is the one Orthogonal Functions requires.",
+      "solution": "The required statement is: Legendre $P_{l}(x)$ and Bessel $J_{n}(x)$ — orthogonality on intervals. Legendre $P_{l}(x)$ and Bessel $J_{n}(x)$ — orthogonality on intervals."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to Orthogonal Functions?",
+      "choices": [
+        "SL problems d/dx[p(x)y']$+(\\lambda w-q)y=0$ yield complete orthogonal sets used in PDE separation.",
+        "Light is neither purely wave nor purely particle.",
+        "Plotted functions; product shows orthogonality when distinct.",
+        "The law requires: Standard weight on [-1,1]."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Orthogonal Functions.",
+      "reason": "Three of these statements are facts of Orthogonal Functions. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Light is neither purely wave nor purely particle. That statement is not the law of Orthogonal Functions."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which of these is about a different experiment, not Orthogonal Functions?",
+      "choices": [
+        "Legendre $P_{l}(x)$ and Bessel $J_{n}(x)$ — orthogonality on intervals.",
+        "3D: watch electrons scatter; detector glows at a Bragg peak.",
+        "Plotted functions; product shows orthogonality when distinct.",
+        "The law requires: Standard weight on [-1,1]."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Orthogonal Functions.",
+      "reason": "Three of these statements are facts of Orthogonal Functions. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: 3D: watch electrons scatter; detector glows at a Bragg peak. That statement is not the law of Orthogonal Functions."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which line is out of place for Orthogonal Functions?",
+      "choices": [
+        "The law requires: Standard weight on [-1,1].",
+        "Plotted functions; product shows orthogonality when distinct.",
+        "Second index — compare orthogonality when the two orders differ.",
+        "Electron drops from $n_{2}$ to the series ground level $n_{1}$."
+      ],
+      "answer": 3,
+      "explain": "That statement is not the law of Orthogonal Functions.",
+      "reason": "Three of these statements are facts of Orthogonal Functions. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Electron drops from $n_{2}$ to the series ground level $n_{1}$. That statement is not the law of Orthogonal Functions."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which claim is not part of Orthogonal Functions?",
+      "choices": [
+        "The law requires: Standard weight on [-1,1].",
+        "Switch Electron → Fullerene $C_{60}$ — $\\lambda$ collapses.",
+        "SL problems d/dx[p(x)y']$+(\\lambda w-q)y=0$ yield complete orthogonal sets used in PDE separation.",
+        "Legendre $P_{l}(x)$ and Bessel $J_{n}(x)$ — orthogonality on intervals."
+      ],
+      "answer": 1,
+      "explain": "That statement is not the law of Orthogonal Functions.",
+      "reason": "Three of these statements are facts of Orthogonal Functions. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Switch Electron → Fullerene $C_{60}$ — $\\lambda$ collapses. That statement is not the law of Orthogonal Functions."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Which statement does not belong to Orthogonal Functions?",
+      "choices": [
+        "Legendre $P_{l}(x)$ and Bessel $J_{n}(x)$ — orthogonality on intervals.",
+        "Plotted functions; product shows orthogonality when distinct.",
+        "Angle between incident and scattered photon.",
+        "The law requires: Standard weight on [-1,1]."
+      ],
+      "answer": 2,
+      "explain": "That statement is not the law of Orthogonal Functions.",
+      "reason": "Three of these statements are facts of Orthogonal Functions. One is taken from a different experiment. The task is to recognise the line that is not part of this law.",
+      "solution": "The statement that does not belong is: Angle between incident and scattered photon. That statement is not the law of Orthogonal Functions."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

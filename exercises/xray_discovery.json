@@ -1,0 +1,214 @@
+{
+  "moduleId": "xray_discovery",
+  "title": "Discovery of X-Rays — Röntgen — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Röntgen discovered X-rays while studying:",
+      "choices": [
+        "radioactivity of uranium only",
+        "cathode rays / discharge tubes",
+        "NMR",
+        "only sunlight"
+      ],
+      "answer": 1,
+      "explain": "1895 cathode-ray experiments.",
+      "reason": "Röntgen discovered X-rays while studying:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Discovery of X-Rays — Röntgen requires.",
+      "solution": "The required statement is: cathode rays / discharge tubes. 1895 cathode-ray experiments."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "X-rays are a form of ____ radiation.",
+      "answer": "electromagnetic",
+      "accept": [
+        "electromagnetic",
+        "EM",
+        "em"
+      ],
+      "explain": "High-energy EM waves/photons.",
+      "reason": "X-rays are a form of ____ radiation. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is electromagnetic. High-energy EM waves/photons."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If tube voltage is 50 kV, max photon energy in keV is about?",
+      "answer": 50,
+      "tolerance": 1,
+      "unit": "keV",
+      "explain": "E_max ≈ eV_tube.",
+      "reason": "If tube voltage is 50 kV, max photon energy in keV is about. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $E_max \\approx$ eV_tube. The value is 50 keV."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Röntgen discovered X-rays while studying. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: NMR",
+        "The law requires: 1895 cathode-ray experiments.",
+        "The law requires: only sunlight",
+        "The law requires: radioactivity of uranium only"
+      ],
+      "answer": 1,
+      "explain": "1895 cathode-ray experiments.",
+      "reason": "Harder follow-up. Röntgen discovered X-rays while studying. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Discovery of X-Rays — Röntgen requires.",
+      "solution": "The law requires: 1895 cathode-ray experiments."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Discovery of X-Rays — Röntgen?",
+      "choices": [
+        "Classical equipartition gives u = $8\\pi kT/\\lambda^{4}$, matching experiment only at long wavelengths.",
+        "Röntgen (1895) found that cathode-ray tubes made nearby screens glow through opaque wrapping.",
+        "A classroom diffusion cloud chamber has a cold black plate and alcohol vapour.",
+        "Gas proportional counters detect them through capture reactions that yield charged particles: $^{3}He(n,p)^{3}H$ or $^{10}B(n,\\alpha)^{7}Li$."
+      ],
+      "answer": 1,
+      "explain": "Röntgen (1895) found that cathode-ray tubes made nearby screens glow through opaque wrapping.",
+      "reason": "The principle of Discovery of X-Rays — Röntgen is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Röntgen (1895) found that cathode-ray tubes made nearby screens glow through opaque wrapping."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Discovery of X-Rays — Röntgen?",
+      "choices": [
+        "$E_{n}=(n+\\frac{1}{2})\\hbar\\omega \\cdot \\psi_{n} \\propto H_{n}(x)e^-x^{2}/2$",
+        "$f(t)=\\Sigma a_{n} sin(n\\omega t)+b_{n} cos(n\\omega t)$",
+        "|$\\psi\\rangle = \\alpha$|$0\\rangle + \\beta$|$1\\rangle \\cdot$ P(0)=|$\\alpha$|$^{2} \\cdot$ H|$0\\rangle =$ |$+\\rangle$",
+        "$\\lambda_min =$ hc / (eV) $\\cdot E_max =$ eV"
+      ],
+      "answer": 3,
+      "explain": "λ_min = hc / (eV) · E_max = eV",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Discovery of X-Rays — Röntgen uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $\\lambda_min =$ hc / (eV) $\\cdot E_max =$ eV."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Discovery of X-Rays — Röntgen?",
+      "choices": [
+        "Green badges show what each sensor sees.",
+        "2D: cyan $Re(\\psi)$ above purple |$\\psi$|$^{2}$.",
+        "Raise voltage → shorter $\\lambda_min$ and harder, more penetrating X-rays.",
+        "Raising n adds shells; raising $\\ell$ adds lobes."
+      ],
+      "answer": 2,
+      "explain": "Raise voltage → shorter λ_min and harder, more penetrating X-rays.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Raise voltage → shorter $\\lambda_min$ and harder, more penetrating X-rays."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Discovery of X-Rays — Röntgen, what does “Tube voltage” change?",
+      "choices": [
+        "Only affects the mesh material — smaller holes shield better.",
+        "Accelerating potential in kV. Sets maximum photon energy and cutoff wavelength.",
+        "Excited-state lifetime in femtoseconds. Shorter $\\tau$ → larger $\\Delta E$.",
+        "Electron drops from $n_{2}$ to the series ground level $n_{1}$."
+      ],
+      "answer": 1,
+      "explain": "Accelerating potential in kV. Sets maximum photon energy and cutoff wavelength.",
+      "reason": "In Discovery of X-Rays — Röntgen, what does “Tube voltage” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Discovery of X-Rays — Röntgen requires.",
+      "solution": "The required statement is: Accelerating potential in kV. Sets maximum photon energy and cutoff wavelength."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Discovery of X-Rays — Röntgen actually require?",
+      "choices": [
+        "The law requires: B = $\\Delta m c^{2}$ from the mass defect relative to free nucleons.",
+        "Neutrons on fissile U-235 can induce fission; detectors count outgoing particles/energy.",
+        "cathode rays / discharge tubes",
+        "The photocathode converts incoming photons into a photocurrent of photoelectrons, the starting point of the cascade."
+      ],
+      "answer": 2,
+      "explain": "cathode rays / discharge tubes",
+      "reason": "Which statement does Discovery of X-Rays — Röntgen actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Discovery of X-Rays — Röntgen requires.",
+      "solution": "The required statement is: cathode rays / discharge tubes."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Discovery of X-Rays — Röntgen?",
+      "choices": [
+        "Numerically evolve $\\psi(x,t)$ in 1D — choose a potential and initial state, watch |$\\psi$| and phase, and see probability flow.",
+        "Electrons accelerated in a high-voltage tube produce penetrating X-rays.",
+        "$\\lambda = h/\\sqrt{2meV}$ — let an AI discover crystal spacing d.",
+        "Three classical failures: radiative collapse, continuous spectra, no stable radius."
+      ],
+      "answer": 1,
+      "explain": "Electrons accelerated in a high-voltage tube produce penetrating X-rays.",
+      "reason": "Which description matches Discovery of X-Rays — Röntgen? The other choices contradict this law or belong to a different experiment. Only one statement is the one Discovery of X-Rays — Röntgen requires.",
+      "solution": "The required statement is: Electrons accelerated in a high-voltage tube produce penetrating X-rays."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Discovery of X-Rays — Röntgen use the measured law?",
+      "choices": [
+        "Each density gives a measured transmission fraction.",
+        "The AI tries different values of h and compares predicted $u(\\lambda,T)$ to noisy measurements.",
+        "The AI scores candidate widths by how well $\\psi_n(x,a)$ explains the hit histogram.",
+        "Duane-Hunt says the shortest X-ray wavelength depends only on tube voltage: $\\lambda_min =$ hc/V."
+      ],
+      "answer": 3,
+      "explain": "Duane–Hunt says the shortest X-ray wavelength depends only on tube voltage: λ_min = hc/V.",
+      "reason": "How does Discovery of X-Rays — Röntgen use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Discovery of X-Rays — Röntgen requires.",
+      "solution": "The required statement is: Duane-Hunt says the shortest X-ray wavelength depends only on tube voltage: $\\lambda_min =$ hc/V."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Discovery of X-Rays — Röntgen?",
+      "choices": [
+        "Nearly free electron at rest before collision.",
+        "Cold cathode emits electrons when struck — start of the discharge.",
+        "Top capacitor plate. Positive charge pulls electrons on the drops upward when voltage is high enough.",
+        "Helium nucleus (2 protons + 2 neutrons), +2 charge. Most pass with small angles; rare head-on hits bounce back."
+      ],
+      "answer": 1,
+      "explain": "Cold cathode emits electrons when struck — start of the discharge.",
+      "reason": "Which detail is true in Discovery of X-Rays — Röntgen? The other choices contradict this law or belong to a different experiment. Only one statement is the one Discovery of X-Rays — Röntgen requires.",
+      "solution": "The required statement is: Cold cathode emits electrons when struck — start of the discharge."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Discovery of X-Rays — Röntgen make?",
+      "choices": [
+        "If those neutrons cause more fissions, you get a chain reaction.",
+        "Electrons striking a metal target produce bremsstrahlung X-rays whose shortest wavelength is set by the tube voltage.",
+        "Light comes in packets (photons) of energy E = hf.",
+        "Below threshold frequency nothing happens no matter how bright the light — brightness only adds more photons."
+      ],
+      "answer": 1,
+      "explain": "Electrons striking a metal target produce bremsstrahlung X-rays whose shortest wavelength is set by the tube voltage.",
+      "reason": "The principle of Discovery of X-Rays — Röntgen is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Electrons striking a metal target produce bremsstrahlung X-rays whose shortest wavelength is set by the tube voltage."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In Discovery of X-Rays — Röntgen, what does “Beam intensity” change?",
+      "choices": [
+        "Spin-lattice recovery — $M_z$ returns to $M_{0}$.",
+        "Electric field between the plates — deflects the beam up.",
+        "Electron beam current — more electrons → more X-rays.",
+        "100-10,000 nuclei. Above ~400, the grid shows a subsample; the count is still fully probabilistic."
+      ],
+      "answer": 2,
+      "explain": "Electron beam current — more electrons → more X-rays.",
+      "reason": "In Discovery of X-Rays — Röntgen, what does “Beam intensity” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Discovery of X-Rays — Röntgen requires.",
+      "solution": "The required statement is: Electron beam current — more electrons → more X-rays."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

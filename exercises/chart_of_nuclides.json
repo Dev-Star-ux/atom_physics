@@ -1,0 +1,214 @@
+{
+  "moduleId": "chart_of_nuclides",
+  "title": "Offline Chart of Nuclides — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "On the chart of nuclides, the horizontal axis is usually:",
+      "choices": [
+        "Binding energy only",
+        "Neutron number N",
+        "Half-life in years",
+        "Atomic mass in grams"
+      ],
+      "answer": 1,
+      "explain": "N across, Z vertical — each cell is one (Z, N) nuclide.",
+      "reason": "On the chart of nuclides, the horizontal axis is usually:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Offline Chart of Nuclides requires.",
+      "solution": "The required statement is: Neutron number N. N across, Z vertical — each cell is one (Z, N) nuclide."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "$\\alpha$ decay of U-238 first produces Th-____.",
+      "answer": "234",
+      "accept": [
+        "234",
+        "Th-234",
+        "Th234"
+      ],
+      "explain": "α removes 2p+2n: A → A−4, Z → Z−2 → ²³⁴Th.",
+      "reason": "$\\alpha$ decay of U-238 first produces Th-____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is 234. $\\alpha$ removes 2p+2n: A → A−4, Z → Z−2 → $^{234}Th$."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "After U-238 → Th-234 $(\\alpha)$, two $\\beta^{-}$ decays raise Z by 2 at fixed A. What is A of the resulting uranium isotope?",
+      "answer": 234,
+      "tolerance": 0,
+      "unit": "",
+      "explain": "β⁻ keeps A; two β⁻: Th-234 → Pa-234 → U-234.",
+      "reason": "After U-238 → Th-234 $(\\alpha)$, two $\\beta^{-}$ decays raise Z by 2 at fixed A. What is A of the resulting uranium isotope. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $\\beta^{-}$ keeps A; two $\\beta^{-}$: Th-234 → Pa-234 → U-234."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. On the chart of nuclides, the horizontal axis is usually. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: Atomic mass in grams",
+        "The law requires: N across, Z vertical — each cell is one (Z, N) nuclide.",
+        "The law requires: Half-life in years",
+        "The law requires: Binding energy only"
+      ],
+      "answer": 1,
+      "explain": "N across, Z vertical — each cell is one (Z, N) nuclide.",
+      "reason": "Harder follow-up. On the chart of nuclides, the horizontal axis is usually. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Offline Chart of Nuclides requires.",
+      "solution": "The law requires: N across, Z vertical — each cell is one (Z, N) nuclide."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Offline Chart of Nuclides?",
+      "choices": [
+        "One photon frees at most one electron, and only if it carries more than the metal's work function $\\phi$.",
+        "The chart of nuclides maps every nucleus by neutron number N (horizontal) and proton number Z (vertical).",
+        "Above threshold, $KE_max =$ hf $- \\phi$, which a reverse stopping voltage can cancel.",
+        "The atoms land in two piles: spin up and spin down, ms = $+\\frac{1}{2}$ and ms = $-\\frac{1}{2}$."
+      ],
+      "answer": 1,
+      "explain": "The chart of nuclides maps every nucleus by neutron number N (horizontal) and proton number Z (vertical).",
+      "reason": "The principle of Offline Chart of Nuclides is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The chart of nuclides maps every nucleus by neutron number N (horizontal) and proton number Z (vertical)."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Offline Chart of Nuclides?",
+      "choices": [
+        "Grey = U-238 (usually absorbs/scatters).",
+        "Open U-238 → Show decay chain.",
+        "Every element from aluminium to zinc is on the board at once.",
+        "Gold marker on the Rayleigh curve."
+      ],
+      "answer": 1,
+      "explain": "Open U-238 → Show decay chain.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Open U-238 → Show decay chain."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "Which statement does Offline Chart of Nuclides actually require?",
+      "choices": [
+        "Because each stage multiplies the electron count by a factor $\\delta$, so G = $\\delta^n$ compounds stage after stage",
+        "Absorbs neutrons and lowers fission power",
+        "Low-viscosity liquids cannot sustain a continuous jet and break into droplets (electrospray); high-viscosity polymer solutions resist breakup and instead whip into a continuous…",
+        "N across, Z vertical — each cell is one (Z, N) nuclide."
+      ],
+      "answer": 3,
+      "explain": "N across, Z vertical — each cell is one (Z, N) nuclide.",
+      "reason": "Which statement does Offline Chart of Nuclides actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Offline Chart of Nuclides requires.",
+      "solution": "The required statement is: N across, Z vertical — each cell is one (Z, N) nuclide."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which description matches Offline Chart of Nuclides?",
+      "choices": [
+        "Blackbody $u(\\lambda,T)$ vs wavelength.",
+        "Interactive $N\\times Z$ chart — click a nuclide for properties, then show its decay chain $(\\alpha / \\beta^{-}$ steps).",
+        "Dual 2D|3D chain-reaction lab: k gauge, generation bars, U-235 grid, fragments & neutrons.",
+        "Nozzle at high voltage vs grounded collector: above onset the meniscus forms a Taylor cone — low-viscosity liquids electrospray into charged droplets, high-viscosity liquids…"
+      ],
+      "answer": 1,
+      "explain": "Interactive N×Z chart — click a nuclide for properties, then show its decay chain (α / β⁻ steps).",
+      "reason": "Which description matches Offline Chart of Nuclides? The other choices contradict this law or belong to a different experiment. Only one statement is the one Offline Chart of Nuclides requires.",
+      "solution": "The required statement is: Interactive $N\\times Z$ chart — click a nuclide for properties, then show its decay chain $(\\alpha / \\beta^{-}$ steps)."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Offline Chart of Nuclides make?",
+      "choices": [
+        "An ESP cleans gas in three steps.",
+        "Stable species form a valley of stability; radioactive ones decay by $\\alpha, \\beta^{-}, \\beta^{+}$, or other modes toward that valley.",
+        "Paschen’s law says the breakdown voltage $V_b$ depends only on the product $p\\cdot d (pressure \\times$ gap).",
+        "Electrons boiled off the cathode are accelerated, then pass between charged plates (electric field, pushes up) and through magnetic coils (pushes down)."
+      ],
+      "answer": 1,
+      "explain": "Stable species form a valley of stability; radioactive ones decay by α, β⁻, β⁺, or other modes toward that valley.",
+      "reason": "The principle of Offline Chart of Nuclides is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Stable species form a valley of stability; radioactive ones decay by $\\alpha, \\beta^{-}, \\beta^{+}$, or other modes toward that valley."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Offline Chart of Nuclides?",
+      "choices": [
+        "Raise energy on $^{7}Li(p,n)$ to cross the ~1.88 MeV threshold.",
+        "Follow $\\alpha$ then $\\beta^{-}$ → $\\beta^{-}$ → $\\alpha$ … down to stable Pb-206.",
+        "Shift is independent of initial wavelength.",
+        "Widen resolution % to smear peaks."
+      ],
+      "answer": 1,
+      "explain": "Follow α then β⁻ → β⁻ → α … down to stable Pb-206.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Follow $\\alpha$ then $\\beta^{-}$ → $\\beta^{-}$ → $\\alpha$ … down to stable Pb-206."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which full statement fits Offline Chart of Nuclides?",
+      "choices": [
+        "The law requires: The incoming photon is copied. Two matching photons leave.",
+        "wavelength-dependent refraction",
+        "$\\alpha$ removes 2p+2n: A → A-4, Z → Z-2 → $^{234}Th$.",
+        "Free charges redistribute on the conductor's surface until their field cancels the external field inside"
+      ],
+      "answer": 2,
+      "explain": "α removes 2p+2n: A → A−4, Z → Z−2 → ²³⁴Th.",
+      "reason": "Which full statement fits Offline Chart of Nuclides? The other choices contradict this law or belong to a different experiment. Only one statement is the one Offline Chart of Nuclides requires.",
+      "solution": "The required statement is: $\\alpha$ removes 2p+2n: A → A-4, Z → Z-2 → $^{234}Th$. $\\alpha$ removes 2p+2n: A → A−4, Z → Z−2 → $^{234}Th$."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Offline Chart of Nuclides require?",
+      "choices": [
+        "The natural linewidth $\\Gamma \\approx \\hbar/\\tau (or \\Delta E \\approx \\hbar/2\\tau)$ widens as $\\tau$ shortens — the energy-time uncertainty relation.",
+        "Major natural series (U-238, U-235, Th-232) are stored offline for classroom use.",
+        "Grey background is the potential V(x).",
+        "Neutrons are neutral and leave little direct ionization."
+      ],
+      "answer": 1,
+      "explain": "Major natural series (U-238, U-235, Th-232) are stored offline for classroom use.",
+      "reason": "The principle of Offline Chart of Nuclides is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Major natural series (U-238, U-235, Th-232) are stored offline for classroom use."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "What should you watch in Offline Chart of Nuclides?",
+      "choices": [
+        "Bottom: harmonic amplitudes.",
+        "Info panel shows charge time and spark frequency.",
+        "Switch to Nuclear atom and Gold — watch back-scatter in the histogram.",
+        "The teal path highlights the series on the chart."
+      ],
+      "answer": 3,
+      "explain": "The teal path highlights the series on the chart.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: The teal path highlights the series on the chart."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these is the law used in Offline Chart of Nuclides?",
+      "choices": [
+        "the same line with the magnet off",
+        "The law requires: Non-symplectic ⇒ energy drift.",
+        "samples a classical bit and collapses the state",
+        "$\\beta^{-}$ keeps A; two $\\beta^{-}$: Th-234 → Pa-234 → U-234."
+      ],
+      "answer": 3,
+      "explain": "β⁻ keeps A; two β⁻: Th-234 → Pa-234 → U-234.",
+      "reason": "Which of these is the law used in Offline Chart of Nuclides? The other choices contradict this law or belong to a different experiment. Only one statement is the one Offline Chart of Nuclides requires.",
+      "solution": "The required statement is: $\\beta^{-}$ keeps A; two $\\beta^{-}$: Th-234 → Pa-234 → U-234."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ledger</title>
+<script>
+try {
+  var raw = localStorage.getItem("ledger-v2") || "";
+  if (raw && raw.indexOf('"items"') !== -1) window.name = "ledger-migrate:" + raw;
+} catch (e) {}
+location.replace("index.html#buy");
+</script>
+</head>
+<body>
+<p><a href="index.html#buy">Open the ledger</a></p>
+</body>
+</html>

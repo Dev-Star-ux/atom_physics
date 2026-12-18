@@ -1,0 +1,213 @@
+{
+  "moduleId": "compton",
+  "title": "Compton Effect — Photon Momentum — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Compton shift $\\Delta\\lambda$ depends on:",
+      "choices": [
+        "temperature only",
+        "only slit width",
+        "scattering angle",
+        "only intensity"
+      ],
+      "answer": 2,
+      "explain": "Δλ = λ_C (1 − cos θ).",
+      "reason": "Compton shift $\\Delta\\lambda$ depends on:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Compton Effect — Photon Momentum requires.",
+      "solution": "The required statement is: scattering angle. $\\Delta\\lambda = \\lambda_C (1 -$ cos $\\theta)$."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Compton wavelength $\\lambda_C =$ h / $(m_e$ ____).",
+      "answer": "c",
+      "accept": [
+        "c",
+        "C"
+      ],
+      "explain": "λ_C = h/(m_e c).",
+      "reason": "Compton wavelength $\\lambda_C =$ h / $(m_e$ ____). The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is c. $\\lambda_C = h/(m_e$ c)."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "At $\\theta = 90$°, (1 - cos $\\theta) =$ ?",
+      "answer": 1,
+      "tolerance": 0.01,
+      "unit": "",
+      "explain": "cos 90° = 0 ⇒ 1 − 0 = 1.",
+      "reason": "At $\\theta = 90$°, (1 - cos $\\theta) =$ . Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. cos 90° = 0 ⇒ 1 − 0 = 1."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Compton shift $\\Delta\\lambda$ depends on. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: only slit width",
+        "The law requires: only intensity",
+        "The law requires: temperature only",
+        "The law requires: $\\Delta\\lambda = \\lambda_C (1 -$ cos $\\theta)$."
+      ],
+      "answer": 3,
+      "explain": "Δλ = λ_C (1 − cos θ).",
+      "reason": "Harder follow-up. Compton shift $\\Delta\\lambda$ depends on. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Compton Effect — Photon Momentum requires.",
+      "solution": "The law requires: $\\Delta\\lambda = \\lambda_C (1 -$ cos $\\theta)$. $\\Delta\\lambda = \\lambda_C (1 -$ cos $\\theta)$."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Compton Effect — Photon Momentum?",
+      "choices": [
+        "X-rays reflect from regularly spaced crystal planes.",
+        "Heat the cathode and the high-energy tail of the thermal distribution can escape — thermionic emission.",
+        "A tiny oil drop carrying a few extra electrons hangs between two charged plates.",
+        "When an X-ray photon collides with a nearly free electron, the scattered photon emerges at angle $\\theta$ with a longer wavelength."
+      ],
+      "answer": 3,
+      "explain": "When an X-ray photon collides with a nearly free electron, the scattered photon emerges at angle θ with a longer wavelength.",
+      "reason": "The principle of Compton Effect — Photon Momentum is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: When an X-ray photon collides with a nearly free electron, the scattered photon emerges at angle $\\theta$ with a longer wavelength."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Compton Effect — Photon Momentum?",
+      "choices": [
+        "Every element from aluminium to zinc is on the board at once.",
+        "Follow $\\alpha$ then $\\beta^{-}$ → $\\beta^{-}$ → $\\alpha$ … down to stable Pb-206.",
+        "Below the nozzle: droplet fan (spray) or whipping fiber (spin).",
+        "Larger scattering angle → bigger $\\Delta\\lambda$."
+      ],
+      "answer": 3,
+      "explain": "Larger scattering angle → bigger Δλ.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Larger scattering angle → bigger $\\Delta\\lambda$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Compton Effect — Photon Momentum, what does “Incident wavelength $\\lambda$” change?",
+      "choices": [
+        "Higher speed → larger p → shorter de Broglie wavelength.",
+        "Initial X-ray wavelength in picometres.",
+        "Cavity temperature for both curves.",
+        "Distance between parallel crystal planes."
+      ],
+      "answer": 1,
+      "explain": "Initial X-ray wavelength in picometres.",
+      "reason": "In Compton Effect — Photon Momentum, what does “Incident wavelength $\\lambda$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Compton Effect — Photon Momentum requires.",
+      "solution": "The required statement is: Initial X-ray wavelength in picometres."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Compton Effect — Photon Momentum actually require?",
+      "choices": [
+        "Path difference 2d $sin\\theta = n\\lambda$.",
+        "The law requires: $\\Delta\\lambda = \\lambda_C (1 -$ cos $\\theta)$.",
+        "bright zones of ionization/excitation activity separated by darker zones where electrons are gaining energy without much excitation",
+        "q = 2 $\\times 1.6\\times10^{-19} = 3.2\\times10^{-19}$ C."
+      ],
+      "answer": 1,
+      "explain": "The law requires: Δλ = λ_C (1 − cos θ).",
+      "reason": "Which statement does Compton Effect — Photon Momentum actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Compton Effect — Photon Momentum requires.",
+      "solution": "The law requires: $\\Delta\\lambda = \\lambda_C (1 -$ cos $\\theta)$."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Compton Effect — Photon Momentum?",
+      "choices": [
+        "An AI discovers h from the KE vs frequency line.",
+        "AI recovers g from resonance field $B_{0}$.",
+        "X-rays scatter off electrons with a wavelength shift $\\Delta\\lambda = \\lambda_C(1-cos \\theta)$.",
+        "Compare with the measured Planck curve."
+      ],
+      "answer": 2,
+      "explain": "X-rays scatter off electrons with a wavelength shift Δλ = λ_C(1−cos θ).",
+      "reason": "Which description matches Compton Effect — Photon Momentum? The other choices contradict this law or belong to a different experiment. Only one statement is the one Compton Effect — Photon Momentum requires.",
+      "solution": "The required statement is: X-rays scatter off electrons with a wavelength shift $\\Delta\\lambda = \\lambda_C(1-cos \\theta)$."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "How does Compton Effect — Photon Momentum use the measured law?",
+      "choices": [
+        "Pushing rods in does not cut power in a straight line.",
+        "Compton's formula is linear in $(1-cos \\theta)$ with slope $\\lambda_C$.",
+        "In the particle picture, photon energy is E = $h\\nu$ — one constant links every frequency.",
+        "A Gaussian packet has $\\Delta k$ inversely proportional to its width $\\Delta x$."
+      ],
+      "answer": 1,
+      "explain": "Compton's formula is linear in (1−cos θ) with slope λ_C.",
+      "reason": "How does Compton Effect — Photon Momentum use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Compton Effect — Photon Momentum requires.",
+      "solution": "The required statement is: Compton's formula is linear in $(1-cos \\theta)$ with slope $\\lambda_C$."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which detail is true in Compton Effect — Photon Momentum?",
+      "choices": [
+        "Electrons are majority carriers; photogenerated $e^{-}$ drift this way.",
+        "Black base cooled so alcohol vapour becomes supersaturated. White trails of droplets form on ions left by alphas.",
+        "Classical equipartition predicts u grows as $lambda^-4$ — UV catastrophe.",
+        "Nearly free electron at rest before collision."
+      ],
+      "answer": 3,
+      "explain": "Nearly free electron at rest before collision.",
+      "reason": "Which detail is true in Compton Effect — Photon Momentum? The other choices contradict this law or belong to a different experiment. Only one statement is the one Compton Effect — Photon Momentum requires.",
+      "solution": "The required statement is: Nearly free electron at rest before collision."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Compton Effect — Photon Momentum make?",
+      "choices": [
+        "When $E_photon$ exceeds a shell binding energy, one photon ejects at most one photoelectron: E = W + KE.",
+        "The shift $\\Delta\\lambda = (h/mc)(1-cos \\theta)$ depends only on $\\theta$ — proving photons carry momentum, not just energy.",
+        "2D is the Wavefiz-style plot; 3D is a chamber — glowing lobes mark likely regions, amber hits fall and stack on the detector.",
+        "Gas discharge lamps emit discrete lines characteristic of the element."
+      ],
+      "answer": 1,
+      "explain": "The shift Δλ = (h/mc)(1−cos θ) depends only on θ — proving photons carry momentum, not just energy.",
+      "reason": "The principle of Compton Effect — Photon Momentum is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The shift $\\Delta\\lambda = (h/mc)(1-cos \\theta)$ depends only on $\\theta$ — proving photons carry momentum, not just energy."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Compton Effect — Photon Momentum?",
+      "choices": [
+        "Try $\\lambda=100$ pm, d=200 pm, $\\theta=30$° (n=2).",
+        "Shift is independent of initial wavelength.",
+        "Green = photopeak $\\cdot$ orange band = Compton continuum $\\cdot$ pink = backscatter.",
+        "Raise pump flow to keep the core cool."
+      ],
+      "answer": 1,
+      "explain": "Shift is independent of initial wavelength.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Shift is independent of initial wavelength."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "In Compton Effect — Photon Momentum, what does “Scattering angle $\\theta$” change?",
+      "choices": [
+        "Distance between parallel crystal planes.",
+        "Azimuthal quantum number $(-\\ell$…$+\\ell)$.",
+        "Angle between incident and scattered photon.",
+        "Blackbody temperature in kelvin (Sun $\\approx 5800$ K)."
+      ],
+      "answer": 2,
+      "explain": "Angle between incident and scattered photon.",
+      "reason": "In Compton Effect — Photon Momentum, what does “Scattering angle $\\theta$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Compton Effect — Photon Momentum requires.",
+      "solution": "The required statement is: Angle between incident and scattered photon."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

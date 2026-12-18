@@ -1,0 +1,217 @@
+{
+  "moduleId": "moseley",
+  "title": "Moseley's Law — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "As atomic number increases, the $K\\alpha$ X-ray",
+      "choices": [
+        "turns into visible light",
+        "gets longer",
+        "gets shorter",
+        "stays at one wavelength"
+      ],
+      "answer": 2,
+      "explain": "The mark walks from aluminium toward zinc, from a longer X-ray to a shorter one.",
+      "reason": "As atomic number increases, the $K\\alpha$ X-ray. The other choices contradict this law or belong to a different experiment. Only one statement is the one Moseley's Law requires.",
+      "solution": "The required statement is: gets shorter. The mark walks from aluminium toward zinc, from a longer X-ray to a shorter one."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "Moseley ordered the elements by",
+      "choices": [
+        "the colour of the metal",
+        "atomic number",
+        "atomic weight",
+        "the melting point"
+      ],
+      "answer": 1,
+      "explain": "Equal steps in Z are equal steps along the straight line.",
+      "reason": "Moseley ordered the elements by. The other choices contradict this law or belong to a different experiment. Only one statement is the one Moseley's Law requires.",
+      "solution": "The required statement is: atomic number. Equal steps in Z are equal steps along the straight line."
+    },
+    {
+      "id": "q3",
+      "type": "blank",
+      "prompt": "The inner electron feels about Z minus ____, because one K electron is left behind.",
+      "answer": "1",
+      "accept": [
+        "1",
+        "one"
+      ],
+      "explain": "The screening in the Kα formula is 1, so the charge is Z − 1.",
+      "reason": "The inner electron feels about Z minus ____, because one K electron is left behind. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is 1. The screening in the $K\\alpha$ formula is 1, so the charge is Z − 1."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. As atomic number increases, the $K\\alpha$ X-ray. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: gets longer",
+        "The law requires: The mark walks from aluminium toward zinc, from a longer X-ray to a shorter one.",
+        "The law requires: turns into visible light",
+        "The law requires: stays at one wavelength"
+      ],
+      "answer": 1,
+      "explain": "The mark walks from aluminium toward zinc, from a longer X-ray to a shorter one.",
+      "reason": "Harder follow-up. As atomic number increases, the $K\\alpha$ X-ray. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Moseley's Law requires.",
+      "solution": "The law requires: The mark walks from aluminium toward zinc, from a longer X-ray to a shorter one."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Moseley's Law — X-rays and Atomic Number?",
+      "choices": [
+        "True coincidences map the line of response; scatter and randoms add noise.",
+        "A galvanometer connects the midpoints.",
+        "Knock out a K-shell electron and an L electron falls in, emitting one X-ray.",
+        "$Av=\\lambda v$ defines special directions unchanged by A."
+      ],
+      "answer": 2,
+      "explain": "Knock out a K-shell electron and an L electron falls in, emitting one X-ray.",
+      "reason": "The principle of Moseley's Law is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Knock out a K-shell electron and an L electron falls in, emitting one X-ray."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Moseley's Law — X-rays and Atomic Number?",
+      "choices": [
+        "The picture exaggerates a shift that is a tiny fraction of a nanometre.",
+        "Every element from aluminium to zinc is on the board at once.",
+        "3D: particle rides a glowing wave ribbon; yellow ticks mark one $\\lambda$.",
+        "2D: Bloch sphere side view + FID plot."
+      ],
+      "answer": 1,
+      "explain": "Every element from aluminium to zinc is on the board at once.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Every element from aluminium to zinc is on the board at once."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Moseley's Law — X-rays and Atomic Number, what does “Atomic number Z” change?",
+      "choices": [
+        "Photon energy = $h\\cdot f$. Below threshold → no electrons.",
+        "Aluminium is 13. Copper is 29. Zinc is 30.",
+        "Heavier nuclei scatter more often.",
+        "Sweep across $T_c$ to switch between superconducting and normal states."
+      ],
+      "answer": 1,
+      "explain": "Aluminium is 13. Copper is 29. Zinc is 30.",
+      "reason": "In Moseley's Law — X-rays and Atomic Number, what does “Atomic number Z” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Moseley's Law requires.",
+      "solution": "The required statement is: Aluminium is 13. Copper is 29. Zinc is 30."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Moseley's Law — X-rays and Atomic Number actually require?",
+      "choices": [
+        "Spreading scales ~$\\sqrt{Dt}$ ⇒ $2\\times$ D gives $\\sqrt{2}$ times faster spread in rms sense; teaching: linear D in rate.",
+        "Magnet off is one line. Magnet on is three. Compare the two cards.",
+        "Supersaturated vapor condenses along ion trails.",
+        "The mark walks from aluminium toward zinc, from a longer X-ray to a shorter one."
+      ],
+      "answer": 3,
+      "explain": "The mark walks from aluminium toward zinc, from a longer X-ray to a shorter one.",
+      "reason": "Which statement does Moseley's Law — X-rays and Atomic Number actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Moseley's Law requires.",
+      "solution": "The required statement is: The mark walks from aluminium toward zinc, from a longer X-ray to a shorter one."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Moseley's Law — X-rays and Atomic Number?",
+      "choices": [
+        "X-rays scatter off electrons with a wavelength shift $\\Delta\\lambda = \\lambda_C(1-cos \\theta)$.",
+        "Each element emits a characteristic $K\\alpha$ X-ray.",
+        "Photons eject photoelectrons at a photocathode; a dynode cascade multiplies the electron cloud stage by stage into a huge anode current — G = $\\delta^{n}$.",
+        "AI measures h from $V_s$ vs f."
+      ],
+      "answer": 1,
+      "explain": "Each element emits a characteristic Kα X-ray.",
+      "reason": "Which description matches Moseley's Law — X-rays and Atomic Number? The other choices contradict this law or belong to a different experiment. Only one statement is the one Moseley's Law requires.",
+      "solution": "The required statement is: Each element emits a characteristic $K\\alpha$ X-ray."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Moseley's Law — X-rays and Atomic Number make?",
+      "choices": [
+        "Stable species form a valley of stability; radioactive ones decay by $\\alpha, \\beta^{-}, \\beta^{+}$, or other modes toward that valley.",
+        "The inner electron feels a charge of about Z-1, because the other K electron screens the nucleus.",
+        "FDG $(^{18}F)$ is a common metabolic tracer.",
+        "The natural linewidth $\\Gamma \\approx \\hbar/\\tau (or \\Delta E \\approx \\hbar/2\\tau)$ widens as $\\tau$ shortens — the energy-time uncertainty relation."
+      ],
+      "answer": 1,
+      "explain": "The inner electron feels a charge of about Z−1, because the other K electron screens the nucleus.",
+      "reason": "The principle of Moseley's Law is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The inner electron feels a charge of about Z-1, because the other K electron screens the nucleus."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Moseley's Law — X-rays and Atomic Number?",
+      "choices": [
+        "Channel brightens/thickens as I rises.",
+        "Slide Z and the yellow mark walks toward the short-wavelength end, and the yellow dot climbs the straight line.",
+        "Solar: more sunlight → more carriers → higher µA.",
+        "Radiation OFF: orbits look stable (unphysical)."
+      ],
+      "answer": 1,
+      "explain": "Slide Z and the yellow mark walks toward the short-wavelength end, and the yellow dot climbs the straight line.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Slide Z and the yellow mark walks toward the short-wavelength end, and the yellow dot climbs the straight line."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Moseley's Law — X-rays and Atomic Number?",
+      "choices": [
+        "The law requires: Principal, angular, magnetic.",
+        "Equal steps in Z are equal steps along the straight line.",
+        "Alpha energies are typically several MeV.",
+        "Repel each other (Coulomb barrier)"
+      ],
+      "answer": 1,
+      "explain": "Equal steps in Z are equal steps along the straight line.",
+      "reason": "Which full statement fits Moseley's Law — X-rays and Atomic Number? The other choices contradict this law or belong to a different experiment. Only one statement is the one Moseley's Law requires.",
+      "solution": "The required statement is: Equal steps in Z are equal steps along the straight line."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which picture fits Moseley's Law — X-rays and Atomic Number?",
+      "choices": [
+        "An atom can swallow a photon, emit one on its own, or be nudged to emit a second photon that matches the first.",
+        "Rectangular barrier — $\\psi(x)$ and transmission T(E).",
+        "AI recovers g from resonance field $B_{0}$.",
+        "The square root of that frequency is a straight line in atomic number."
+      ],
+      "answer": 3,
+      "explain": "The square root of that frequency is a straight line in atomic number.",
+      "reason": "Which picture fits Moseley's Law — X-rays and Atomic Number? The other choices contradict this law or belong to a different experiment. Only one statement is the one Moseley's Law requires.",
+      "solution": "The required statement is: The square root of that frequency is a straight line in atomic number."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Moseley's Law — X-rays and Atomic Number require?",
+      "choices": [
+        "Born rule: each measurement finds the particle at one random x.",
+        "So the $K\\alpha$ frequency follows $\\sqrt{f} \\propto (Z-1)$.",
+        "Narrow pulses have broad spectra (uncertainty principle).",
+        "The energy diagram and spectrum strip are linked."
+      ],
+      "answer": 1,
+      "explain": "So the Kα frequency follows √f ∝ (Z−1).",
+      "reason": "The principle of Moseley's Law is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: So the $K\\alpha$ frequency follows $\\sqrt{f} \\propto (Z-1)$."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

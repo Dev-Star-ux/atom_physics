@@ -1,0 +1,82 @@
+{
+  "moduleId": "psa_fault_tree",
+  "title": "Fault trees — Exercises",
+  "choiceOrder": "shuffled-v1",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "How a system fails: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "A minimal cut set is the smallest combination of failures that fails the system. Order 1 is a single failure.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "A minimal cut set is the smallest combination of failures that fails the system. Order 1 is a single failure.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "A minimal cut set is the smallest combination of failures that fails the system. Order 1 is a single failure."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "How a system fails: which statement belongs to this experiment?",
+      "choices": [
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function.",
+        "A minimal cut set is the smallest combination of failures that fails the system. Order 1 is a single failure.",
+        "The plant is safe whenever the reactor is shut down."
+      ],
+      "answer": 2,
+      "explain": "A minimal cut set is the smallest combination of failures that fails the system. Order 1 is a single failure.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "A minimal cut set is the smallest combination of failures that fails the system. Order 1 is a single failure."
+    },
+    {
+      "id": "q3",
+      "type": "selection",
+      "prompt": "How a system fails: which statement belongs to this experiment?",
+      "choices": [
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters.",
+        "The plant is safe whenever the reactor is shut down.",
+        "A minimal cut set is the smallest combination of failures that fails the system. Order 1 is a single failure."
+      ],
+      "answer": 3,
+      "explain": "A minimal cut set is the smallest combination of failures that fails the system. Order 1 is a single failure.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "A minimal cut set is the smallest combination of failures that fails the system. Order 1 is a single failure."
+    },
+    {
+      "id": "q4",
+      "type": "selection",
+      "prompt": "How a system fails: which statement belongs to this experiment?",
+      "choices": [
+        "A minimal cut set is the smallest combination of failures that fails the system. Order 1 is a single failure.",
+        "The plant is safe whenever the reactor is shut down.",
+        "Only the weather off site matters.",
+        "A single probability replaces every safety function."
+      ],
+      "answer": 0,
+      "explain": "A minimal cut set is the smallest combination of failures that fails the system. Order 1 is a single failure.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "A minimal cut set is the smallest combination of failures that fails the system. Order 1 is a single failure."
+    },
+    {
+      "id": "q5",
+      "type": "selection",
+      "prompt": "How a system fails: which statement belongs to this experiment?",
+      "choices": [
+        "The plant is safe whenever the reactor is shut down.",
+        "A minimal cut set is the smallest combination of failures that fails the system. Order 1 is a single failure.",
+        "A single probability replaces every safety function.",
+        "Only the weather off site matters."
+      ],
+      "answer": 1,
+      "explain": "A minimal cut set is the smallest combination of failures that fails the system. Order 1 is a single failure.",
+      "reason": "The other statements do not follow the principle of this PSA experiment.",
+      "solution": "A minimal cut set is the smallest combination of failures that fails the system. Order 1 is a single failure."
+    }
+  ]
+}

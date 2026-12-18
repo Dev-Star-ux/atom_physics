@@ -1,0 +1,212 @@
+{
+  "moduleId": "orbital",
+  "title": "3D Orbital Explorer — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "A hydrogen orbital $\\psi_{nlm}$ is labeled by quantum numbers:",
+      "choices": [
+        "only n",
+        "n, $\\ell$, m",
+        "T, P, $\\mu$",
+        "only spin"
+      ],
+      "answer": 1,
+      "explain": "Principal, angular, magnetic.",
+      "reason": "A hydrogen orbital $\\psi_{nlm}$ is labeled by quantum numbers:. The other choices contradict this law or belong to a different experiment. Only one statement is the one 3D Orbital Explorer requires.",
+      "solution": "The required statement is: n, $\\ell$, m. Principal, angular, magnetic."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "Nodes (where $\\psi=0)$ total roughly n - ____.",
+      "answer": "1",
+      "accept": [
+        "1"
+      ],
+      "explain": "n − 1 nodes in the full wavefunction counting.",
+      "reason": "Nodes (where $\\psi=0)$ total roughly n - ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is 1. n − 1 nodes in the full wavefunction counting."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "For n=3, $E_{n} = -13.6/n^{2}$ eV. $E_{3}$ in eV $\\approx$?",
+      "answer": -1.51,
+      "tolerance": 0.05,
+      "unit": "eV",
+      "explain": "−13.6/9 ≈ −1.51 eV.",
+      "reason": "For n=3, $E_{n} = -13.6/n^{2}$ eV. $E_{3}$ in eV $\\approx$. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. −13.6/9 $\\approx -1.51$ eV. The value is -1.51 eV."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. A hydrogen orbital $\\psi_{nlm}$ is labeled by quantum numbers. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: T, P, $\\mu$",
+        "The law requires: only spin",
+        "The law requires: Principal, angular, magnetic.",
+        "The law requires: only n"
+      ],
+      "answer": 2,
+      "explain": "Principal, angular, magnetic.",
+      "reason": "Harder follow-up. A hydrogen orbital $\\psi_{nlm}$ is labeled by quantum numbers. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one 3D Orbital Explorer requires.",
+      "solution": "The law requires: Principal, angular, magnetic."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of 3D Orbital Explorer?",
+      "choices": [
+        "Particles flow along your wires; the AI observer explains the setup.",
+        "This module adds nuclear depth: isotopic composition, half-lives, decay modes, nuclear spin, binding energy per nucleon, and major decay series (especially for actinides like…",
+        "An electron in an atom isn't a dot on an orbit — it's a cloud of probability.",
+        "As $\\lambda$→0 it predicts infinite energy — the ultraviolet catastrophe."
+      ],
+      "answer": 2,
+      "explain": "An electron in an atom isn't a dot on an orbit — it's a cloud of probability.",
+      "reason": "The principle of 3D Orbital Explorer is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: An electron in an atom isn't a dot on an orbit — it's a cloud of probability."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to 3D Orbital Explorer?",
+      "choices": [
+        "accelerating charge radiates → spiral $\\cdot$ any r allowed → continuous spectrum",
+        "$\\sigma_fission$ ↑ as E → 0.025 eV $\\cdot$ N collisions ~ $ln(E/E_th)/\\xi$",
+        "$\\lambda = h/\\sqrt{2meV} \\cdot n\\lambda =$ D sin $\\theta$",
+        "$\\psi_{nlm}(r,\\theta,\\phi) = R_{nl}(r)\\cdot Y_{lm}(\\theta,\\phi) \\cdot E_{n} = -13.6 / n^{2}$ eV"
+      ],
+      "answer": 3,
+      "explain": "ψₙₗₘ(r,θ,φ) = Rₙₗ(r)·Yₗₘ(θ,φ) · Eₙ = −13.6 / n² eV",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one 3D Orbital Explorer uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $\\psi_{nlm}(r,\\theta,\\phi) = R_{nl}(r)\\cdot Y_{lm}(\\theta,\\phi) \\cdot E_{n} = -13.6 / n^{2}$ eV. $\\psi_{nlm}(r,\\theta,\\phi) = R_{nl}(r)\\cdot Y_{lm}(\\theta,\\phi) \\cdot E_{n} = -13.6 / n^{2}$ eV."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in 3D Orbital Explorer?",
+      "choices": [
+        "Activity plot shows approach to secular equilibrium.",
+        "2D: two rays + wavefronts; green $I(\\theta)$ peaks at Bragg angles.",
+        "Raising n adds shells; raising $\\ell$ adds lobes.",
+        "Needle centers + green = balanced."
+      ],
+      "answer": 2,
+      "explain": "Raising n adds shells; raising ℓ adds lobes.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Raising n adds shells; raising $\\ell$ adds lobes."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does 3D Orbital Explorer actually require?",
+      "choices": [
+        "energy is shared with a neutrino",
+        "High-energy EM waves/photons.",
+        "$\\lambda =$ h/p = h/(mv) non-relativistically.",
+        "Principal, angular, magnetic."
+      ],
+      "answer": 3,
+      "explain": "Principal, angular, magnetic.",
+      "reason": "Which statement does 3D Orbital Explorer actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one 3D Orbital Explorer requires.",
+      "solution": "The required statement is: Principal, angular, magnetic."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches 3D Orbital Explorer?",
+      "choices": [
+        "Fire a particle beam through a target slab.",
+        "Real hydrogen orbitals in GPU 3D, with a neural network that learns the wavefunction live.",
+        "Silver atoms fly through an uneven magnet.",
+        "Localized matter-wave packet: $Re(\\psi)$ rides inside |$\\psi$|$^{2}$, drifts with momentum, and spreads with dispersion."
+      ],
+      "answer": 1,
+      "explain": "Real hydrogen orbitals in GPU 3D, with a neural network that learns the wavefunction live.",
+      "reason": "Which description matches 3D Orbital Explorer? The other choices contradict this law or belong to a different experiment. Only one statement is the one 3D Orbital Explorer requires.",
+      "solution": "The required statement is: Real hydrogen orbitals in GPU 3D, with a neural network that learns the wavefunction live."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which detail is true in 3D Orbital Explorer?",
+      "choices": [
+        "Electrons are majority carriers; photogenerated $e^{-}$ drift this way.",
+        "Each dot is a sampled point where the electron is likely to be found. Blue = $\\psi$ > 0, red = $\\psi$ < 0.",
+        "Wave theory: continuous energy delivery — no threshold frequency.",
+        "Localized mass m moving with momentum p. The glowing ribbon is its de Broglie matter wave $\\lambda =$ h/p."
+      ],
+      "answer": 1,
+      "explain": "Each dot is a sampled point where the electron is likely to be found. Blue = ψ > 0, red = ψ < 0.",
+      "reason": "Which detail is true in 3D Orbital Explorer? The other choices contradict this law or belong to a different experiment. Only one statement is the one 3D Orbital Explorer requires.",
+      "solution": "The required statement is: Each dot is a sampled point where the electron is likely to be found. Blue = $\\psi$ > 0, red = $\\psi$ < 0."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which claim does the principle of 3D Orbital Explorer make?",
+      "choices": [
+        "When an X-ray photon collides with a nearly free electron, the scattered photon emerges at angle $\\theta$ with a longer wavelength.",
+        "Solving the Schrödinger equation for hydrogen gives these clouds, the orbitals $\\psi_{nlm}$.",
+        "Silicon charged-particle detectors measure $\\alpha$ energies with excellent resolution in vacuum.",
+        "Experiment shows KE depends only on frequency, there is a threshold, and emission is instantaneous."
+      ],
+      "answer": 1,
+      "explain": "Solving the Schrödinger equation for hydrogen gives these clouds, the orbitals ψₙₗₘ.",
+      "reason": "The principle of 3D Orbital Explorer is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Solving the Schrödinger equation for hydrogen gives these clouds, the orbitals $\\psi_{nlm}$."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits 3D Orbital Explorer?",
+      "choices": [
+        "v is eigenvector, $\\lambda$ is eigenvalue.",
+        "n - 1 nodes in the full wavefunction counting.",
+        "The law requires: Control rods are neutron absorbers; more insertion → lower reactivity → lower power.",
+        "The law requires: hf $\\ge \\phi$ for emission."
+      ],
+      "answer": 1,
+      "explain": "n − 1 nodes in the full wavefunction counting.",
+      "reason": "Which full statement fits 3D Orbital Explorer? The other choices contradict this law or belong to a different experiment. Only one statement is the one 3D Orbital Explorer requires.",
+      "solution": "The required statement is: n - 1 nodes in the full wavefunction counting."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which of these does the principle of 3D Orbital Explorer require?",
+      "choices": [
+        "(1) Charge: a corona (or charge roller) gives the drum a uniform surface voltage.",
+        "Each dot here is a place the electron is likely to be; blue and red mark where the wavefunction is positive or negative.",
+        "Narrow pulses have broad spectra (uncertainty principle).",
+        "Sturm-Liouville problems yield orthogonal eigenmodes on strings."
+      ],
+      "answer": 1,
+      "explain": "Each dot here is a place the electron is likely to be; blue and red mark where the wavefunction is positive or negative.",
+      "reason": "The principle of 3D Orbital Explorer is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Each dot here is a place the electron is likely to be; blue and red mark where the wavefunction is positive or negative."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these is the law used in 3D Orbital Explorer?",
+      "choices": [
+        "The law requires: $V_b$ is a function of the single variable $p\\cdot d$, not p or d individually.",
+        "The law requires: Principal, angular, magnetic.",
+        "Because you only need to detect zero current (a null), the method is insensitive to battery voltage drift or galvanometer calibration — only the ratio of the known resistors…",
+        "The law requires: One orbital holds at most two electrons, and those two must have opposite spins."
+      ],
+      "answer": 1,
+      "explain": "The law requires: Principal, angular, magnetic.",
+      "reason": "Which of these is the law used in 3D Orbital Explorer? The other choices contradict this law or belong to a different experiment. Only one statement is the one 3D Orbital Explorer requires.",
+      "solution": "The law requires: Principal, angular, magnetic."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,213 @@
+{
+  "moduleId": "fourier_waves",
+  "title": "Fourier Wave Synthesis — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Truncating a Fourier series at a jump causes overshoot called:",
+      "choices": [
+        "Compton shift",
+        "Gibbs phenomenon",
+        "Rayleigh scattering",
+        "Stark effect"
+      ],
+      "answer": 1,
+      "explain": "Ringing near discontinuities persists as N→∞.",
+      "reason": "Truncating a Fourier series at a jump causes overshoot called:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Fourier Wave Synthesis requires.",
+      "solution": "The required statement is: Gibbs phenomenon. Ringing near discontinuities persists as N→$\\infty$."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "A square wave contains only ____ harmonics (odd/even).",
+      "answer": "odd",
+      "accept": [
+        "odd",
+        "odd only"
+      ],
+      "explain": "Square wave symmetry ⇒ sine terms with n=1,3,5…",
+      "reason": "A square wave contains only ____ harmonics (odd/even). The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is odd. Square wave symmetry ⇒ sine terms with n=1,3,5…."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If fundamental frequency is f, the 3rd harmonic frequency is?",
+      "answer": 3,
+      "tolerance": 0.01,
+      "unit": "×f",
+      "explain": "Third harmonic = 3f.",
+      "reason": "If fundamental frequency is f, the 3rd harmonic frequency is. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. Third harmonic = 3f."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Truncating a Fourier series at a jump causes overshoot called. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: Compton shift",
+        "The law requires: Rayleigh scattering",
+        "The law requires: Stark effect",
+        "The law requires: Ringing near discontinuities persists as N→$\\infty$."
+      ],
+      "answer": 3,
+      "explain": "Ringing near discontinuities persists as N→∞.",
+      "reason": "Harder follow-up. Truncating a Fourier series at a jump causes overshoot called. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Fourier Wave Synthesis requires.",
+      "solution": "The law requires: Ringing near discontinuities persists as N→$\\infty$."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Fourier Wave Synthesis?",
+      "choices": [
+        "Because you only look for zero current, battery drift and galvanometer scale errors cancel out — that is why bridges are precise.",
+        "Any periodic function can be expanded in sin/cos harmonics.",
+        "A positron annihilates with an electron producing two 511 keV photons ~180° apart.",
+        "(2) Expose: a laser discharges only the pixels of the image, leaving a residual voltage — contrast $\\Delta V = V_charge - V_residual$."
+      ],
+      "answer": 1,
+      "explain": "Any periodic function can be expanded in sin/cos harmonics.",
+      "reason": "The principle of Fourier Wave Synthesis is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Any periodic function can be expanded in sin/cos harmonics."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Fourier Wave Synthesis?",
+      "choices": [
+        "P(x) = |$\\psi(x)$|$^{2} \\cdot \\Delta x \\Delta p \\ge \\hbar/2$",
+        "Each step: N → N e^$(-\\lambda t)$ with its own $T\\frac{1}{2}$",
+        "$f(t)=\\Sigma a_{n} sin(n\\omega t)+b_{n} cos(n\\omega t)$",
+        "dM/dt = $\\gamma$ M $\\times$ B $- (M_x/T2$, $M_y/T2, (M_z-M_{0})/T1) \\cdot f_L = \\gamma B_{0}/2\\pi$"
+      ],
+      "answer": 2,
+      "explain": "f(t)=Σ aₙ sin(nωt)+bₙ cos(nωt)",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Fourier Wave Synthesis uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: $f(t)=\\Sigma a_{n} sin(n\\omega t)+b_{n} cos(n\\omega t)$. $f(t)=\\Sigma a_{n} sin(n\\omega t)+b_{n} cos(n\\omega t)$."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Fourier Wave Synthesis?",
+      "choices": [
+        "Eigenstates only change colour (global phase).",
+        "Top: target (dashed) vs partial sum.",
+        "Insulator/OFF: lines go straight through.",
+        "2D: two rays + wavefronts; green $I(\\theta)$ peaks at Bragg angles."
+      ],
+      "answer": 1,
+      "explain": "Top: target (dashed) vs partial sum.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Top: target (dashed) vs partial sum."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Fourier Wave Synthesis, what does “Harmonics N” change?",
+      "choices": [
+        "Higher speed → larger p → shorter de Broglie wavelength.",
+        "More terms sharpen corners (Gibbs overshoot).",
+        "Gaussian width. Larger $\\sigma$ → wider in x, narrower in p.",
+        "Raise voltage to increase the field everywhere, including at the tip."
+      ],
+      "answer": 1,
+      "explain": "More terms sharpen corners (Gibbs overshoot).",
+      "reason": "In Fourier Wave Synthesis, what does “Harmonics N” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Fourier Wave Synthesis requires.",
+      "solution": "The required statement is: More terms sharpen corners (Gibbs overshoot)."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Fourier Wave Synthesis actually require?",
+      "choices": [
+        "The law requires: Electron diffraction from Ni crystal.",
+        "Ringing near discontinuities persists as N→$\\infty$.",
+        "Interference vs photon detection.",
+        "The law requires: Ions from the corona wire first charge the dust; the field then drifts charged particles sideways; they finally stick to a grounded plate."
+      ],
+      "answer": 1,
+      "explain": "Ringing near discontinuities persists as N→∞.",
+      "reason": "Which statement does Fourier Wave Synthesis actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Fourier Wave Synthesis requires.",
+      "solution": "The required statement is: Ringing near discontinuities persists as N→$\\infty$."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Fourier Wave Synthesis?",
+      "choices": [
+        "Ions are separated by mass in a magnetic field.",
+        "Build complex waves from harmonics — square, saw, triangle; Gibbs ringing.",
+        "Plot $\\lambda$ vs speed or energy (MatterWaveX-style), watch the matter wave, and let an AI discover h.",
+        "Each element emits a characteristic $K\\alpha$ X-ray."
+      ],
+      "answer": 1,
+      "explain": "Build complex waves from harmonics — square, saw, triangle; Gibbs ringing.",
+      "reason": "Which description matches Fourier Wave Synthesis? The other choices contradict this law or belong to a different experiment. Only one statement is the one Fourier Wave Synthesis requires.",
+      "solution": "The required statement is: Build complex waves from harmonics — square, saw, triangle; Gibbs ringing."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Fourier Wave Synthesis make?",
+      "choices": [
+        "Where the colour vanishes is a node.",
+        "A tiny oil drop carrying a few extra electrons hangs between two charged plates.",
+        "The series ends at stable lead-206.",
+        "Truncating the series causes overshoot near jumps (Gibbs phenomenon)."
+      ],
+      "answer": 3,
+      "explain": "Truncating the series causes overshoot near jumps (Gibbs phenomenon).",
+      "reason": "The principle of Fourier Wave Synthesis is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Truncating the series causes overshoot near jumps (Gibbs phenomenon)."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Fourier Wave Synthesis?",
+      "choices": [
+        "Sweep voltage and watch I-V dips line up at $E_{0}, 2E_{0}$, … Switch gas to see a different $E_{0}$.",
+        "Bottom: harmonic amplitudes.",
+        "The bottom one is the smear that was not seen.",
+        "3D: fire detections — spheres rain into the bright lobes and build the same pattern."
+      ],
+      "answer": 1,
+      "explain": "Bottom: harmonic amplitudes.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Bottom: harmonic amplitudes."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "In Fourier Wave Synthesis, what does “Animation speed” change?",
+      "choices": [
+        "Zero means the two piles sit together in the middle. A stronger gradient pushes them apart.",
+        "Phase velocity of each harmonic component.",
+        "Incident particle energy (teaching units).",
+        "Increase the electrode gap to see the V-I curve shift to higher voltage."
+      ],
+      "answer": 1,
+      "explain": "Phase velocity of each harmonic component.",
+      "reason": "In Fourier Wave Synthesis, what does “Animation speed” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Fourier Wave Synthesis requires.",
+      "solution": "The required statement is: Phase velocity of each harmonic component."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which full statement fits Fourier Wave Synthesis?",
+      "choices": [
+        "The law requires: $\\langle x\\rangle = \\int$ x|$\\psi$|$^{2}$ dx.",
+        "The law requires: B = $\\Delta m c^{2}$ from the mass defect relative to free nucleons.",
+        "High-energy EM waves/photons.",
+        "Square wave symmetry ⇒ sine terms with n=1,3,5…"
+      ],
+      "answer": 3,
+      "explain": "Square wave symmetry ⇒ sine terms with n=1,3,5…",
+      "reason": "Which full statement fits Fourier Wave Synthesis? The other choices contradict this law or belong to a different experiment. Only one statement is the one Fourier Wave Synthesis requires.",
+      "solution": "The required statement is: Square wave symmetry ⇒ sine terms with n=1,3,5…."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

@@ -1,0 +1,213 @@
+{
+  "moduleId": "wave_particle_probability",
+  "title": "Wave–Particle & Probability — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Born’s rule: probability density is related to:",
+      "choices": [
+        "$arg(\\psi)$ only",
+        "$\\nabla\\psi$ only",
+        "|$\\psi$|$^{2}$",
+        "$Re(\\psi)$ only"
+      ],
+      "answer": 2,
+      "explain": "P(x) = |ψ(x)|².",
+      "reason": "Born’s rule: probability density is related to:. The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave–Particle & Probability requires.",
+      "solution": "The required statement is: |$\\psi$|$^{2}$. P(x) = |$\\psi(x)$|$^{2}$."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "The wavefunction $\\psi$ is a ____ amplitude.",
+      "answer": "probability",
+      "accept": [
+        "probability",
+        "complex probability"
+      ],
+      "explain": "Probability amplitude.",
+      "reason": "The wavefunction $\\psi$ is a ____ amplitude. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is probability. Probability amplitude."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "If |$\\psi$| doubles everywhere in a normalized region (then renormalize later conceptually), |$\\psi$|$^{2}$ becomes what factor before renorm?",
+      "answer": 4,
+      "tolerance": 0.01,
+      "unit": "×",
+      "explain": "|ψ|² → 4|ψ|².",
+      "reason": "If |$\\psi$| doubles everywhere in a normalized region (then renormalize later conceptually), |$\\psi$|$^{2}$ becomes what factor before renorm. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. |$\\psi$|$^{2}$ → 4|$\\psi$|$^{2}$."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Born’s rule: probability density is related to. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: $\\nabla\\psi$ only",
+        "The law requires: P(x) = |$\\psi(x)$|$^{2}$.",
+        "The law requires: $Re(\\psi)$ only",
+        "The law requires: $arg(\\psi)$ only"
+      ],
+      "answer": 1,
+      "explain": "P(x) = |ψ(x)|².",
+      "reason": "Harder follow-up. Born’s rule: probability density is related to. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave–Particle & Probability requires.",
+      "solution": "The law requires: P(x) = |$\\psi(x)$|$^{2}$. P(x) = |$\\psi(x)$|$^{2}$."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Wave-Particle & Probability?",
+      "choices": [
+        "Light comes in packets (photons) of energy E = hf.",
+        "That electron is accelerated into the first dynode and knocks out several secondary electrons (yield $\\delta$, which rises with inter-dynode voltage).",
+        "On Earth we need huge temperatures because both nuclei are positively charged and repel until they get extremely close.",
+        "Like the École Polytechnique free-wavepacket lab: momentum $\\phi(p)$ sits above position $\\psi(x)$."
+      ],
+      "answer": 3,
+      "explain": "Like the École Polytechnique free-wavepacket lab: momentum φ(p) sits above position ψ(x).",
+      "reason": "The principle of Wave–Particle & Probability is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Like the École Polytechnique free-wavepacket lab: momentum $\\phi(p)$ sits above position $\\psi(x)$."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "Which relation belongs to Wave-Particle & Probability?",
+      "choices": [
+        "$\\omega \\propto r^-3/2 (Kepler-like) \\cdot$ radiating electron loses energy → spiral",
+        "$n\\lambda = 2d$ sin $\\theta \\cdot \\delta = 2d$ sin $\\theta$",
+        "P(x) = |$\\psi(x)$|$^{2} \\cdot \\Delta x \\Delta p \\ge \\hbar/2$",
+        "$I_CL V^3/2 (space-charge$ limited)"
+      ],
+      "answer": 2,
+      "explain": "P(x) = |ψ(x)|² · Δx Δp ≥ ħ/2",
+      "reason": "Several relations are true in other experiments. This asks which formula is the one Wave–Particle & Probability uses, so the symbols have to match the law and not only look scientific.",
+      "solution": "The required statement is: P(x) = |$\\psi(x)$|$^{2} \\cdot \\Delta x \\Delta p \\ge \\hbar/2$. P(x) = |$\\psi(x)$|$^{2} \\cdot \\Delta x \\Delta p \\ge \\hbar/2.$"
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "What should you watch in Wave-Particle & Probability?",
+      "choices": [
+        "Bottom plot is Einstein KE vs f.",
+        "Widen $\\sigma$: |$\\psi$| spreads in x while $\\phi(p)$ narrows.",
+        "Tube lights in bands only when V > $V_b$.",
+        "2D: traveling matter wave + $\\lambda(v)$ or $\\lambda(E)$ curve (green marker = now)."
+      ],
+      "answer": 1,
+      "explain": "Widen σ: |ψ| spreads in x while φ(p) narrows.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Widen $\\sigma$: |$\\psi$| spreads in x while $\\phi(p)$ narrows."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "In Wave-Particle & Probability, what does “Packet width $\\sigma$” change?",
+      "choices": [
+        "The unknown resistance you are trying to measure — find the balance point.",
+        "Gaussian width. Larger $\\sigma$ → wider in x, narrower in p.",
+        "Target for the generator. In 2D, match the green power line to this yellow demand.",
+        "About 1 tesla is a strong laboratory magnet. The drawing stretches the split so the three colours separate."
+      ],
+      "answer": 1,
+      "explain": "Gaussian width. Larger σ → wider in x, narrower in p.",
+      "reason": "In Wave-Particle & Probability, what does “Packet width $\\sigma$” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave–Particle & Probability requires.",
+      "solution": "The required statement is: Gaussian width. Larger $\\sigma$ → wider in x, narrower in p."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which statement does Wave-Particle & Probability actually require?",
+      "choices": [
+        "The law requires: Superposition = add complex amplitudes.",
+        "The law requires: P(x) = |$\\psi(x)$|$^{2}$.",
+        "Semiconductor HPGe peaks are far sharper than scintillator NaI peaks.",
+        "Fewer collisions in water → faster moderation in this teaching model."
+      ],
+      "answer": 1,
+      "explain": "The law requires: P(x) = |ψ(x)|².",
+      "reason": "Which statement does Wave-Particle & Probability actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave–Particle & Probability requires.",
+      "solution": "The law requires: P(x) = |$\\psi(x)$|$^{2}$."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which description matches Wave-Particle & Probability?",
+      "choices": [
+        "Build your own experiment: drag sources, nuclei, fields, shields, and detectors — connect them, run locally, and let the AI explain what is happening.",
+        "Short-lived $\\beta^{+}$ tracers (F-18 FDG) decay with known $T\\frac{1}{2}$; annihilation $\\gamma$ pairs detected in a PET ring.",
+        "Polytechnique-style $\\psi(x)$ and $\\phi(p)$: phase-coloured packet, |$\\psi$|$^{2}$, and Born-rule detections.",
+        "Blackbody $u(\\lambda,T)$ vs wavelength."
+      ],
+      "answer": 2,
+      "explain": "Polytechnique-style ψ(x) and φ(p): phase-coloured packet, |ψ|², and Born-rule detections.",
+      "reason": "Which description matches Wave-Particle & Probability? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave–Particle & Probability requires.",
+      "solution": "The required statement is: Polytechnique-style $\\psi(x)$ and $\\phi(p)$: phase-coloured packet, |$\\psi$|$^{2}$, and Born-rule detections. Polytechnique-style $\\psi(x)$ and $\\phi(p)$: phase-coloured packet, |$\\psi$|$^{2}$, and Born-rule detections."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "How does Wave-Particle & Probability use the measured law?",
+      "choices": [
+        "The AI sees noisy k at many enrichments and searches for the % that best gives k=1.",
+        "Photon energy and wavelength are linked by hc.",
+        "The AI scores a candidate $\\hbar$ by how well it predicts every measured $\\Delta E$ from $\\tau$.",
+        "Born's rule says the hit density follows |$\\psi$|$^{2} \\propto exp(-x^{2}/\\sigma^{2})$."
+      ],
+      "answer": 3,
+      "explain": "Born's rule says the hit density follows |ψ|² ∝ exp(−x²/σ²).",
+      "reason": "How does Wave-Particle & Probability use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave–Particle & Probability requires.",
+      "solution": "The required statement is: Born's rule says the hit density follows |$\\psi$|$^{2} \\propto exp(-x^{2}/\\sigma^{2})$. Born's rule says the hit density follows |$\\psi$|$^{2} \\propto exp(-x^{2}/\\sigma^{2})$."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which detail is true in Wave-Particle & Probability?",
+      "choices": [
+        "A charged atom moving through the instrument. Colour shows mass — lighter = cyan, heavier = pink.",
+        "Position-space wavefunction. Phase colour matches the wheel; only |$\\psi$|$^{2}$ is measured.",
+        "Bright bands = high probability. In Photons mode, hits accumulate into fringes.",
+        "Internal field separates photogenerated $e^{-}$ and $h^{+}$ — no battery needed."
+      ],
+      "answer": 1,
+      "explain": "Position-space wavefunction. Phase colour matches the wheel; only |ψ|² is measured.",
+      "reason": "Which detail is true in Wave-Particle & Probability? The other choices contradict this law or belong to a different experiment. Only one statement is the one Wave–Particle & Probability requires.",
+      "solution": "The required statement is: Position-space wavefunction. Phase colour matches the wheel; only |$\\psi$|$^{2}$ is measured. Position-space wavefunction. Phase colour matches the wheel; only |$\\psi$|$^{2}$ is measured."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Wave-Particle & Probability make?",
+      "choices": [
+        "Thomson tuned the two forces to cancel — a straight beam means the electric and magnetic pushes are equal, which fixes the speed.",
+        "Born rule: you never see $\\psi$ itself — detections sample |$\\psi$|$^{2}$ one hit at a time.",
+        "Grey background is the potential V(x).",
+        "Pick an experiment from the list to load a ready layout with basic knowledge, or build your own from the parts tray."
+      ],
+      "answer": 1,
+      "explain": "Born rule: you never see ψ itself — detections sample |ψ|² one hit at a time.",
+      "reason": "The principle of Wave–Particle & Probability is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Born rule: you never see $\\psi$ itself — detections sample |$\\psi$|$^{2}$ one hit at a time. Born rule: you never see $\\psi$ itself — detections sample |$\\psi$|$^{2}$ one hit at a time."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Wave-Particle & Probability?",
+      "choices": [
+        "The top strip is what a simple spectroscope shows.",
+        "Needle centers + green = balanced.",
+        "Green = photopeak $\\cdot$ orange band = Compton continuum $\\cdot$ pink = backscatter.",
+        "Switch to Detections — random dots rebuild the |$\\psi$|$^{2}$ envelope."
+      ],
+      "answer": 3,
+      "explain": "Switch to Detections — random dots rebuild the |ψ|² envelope.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Switch to Detections — random dots rebuild the |$\\psi$|$^{2}$ envelope. Switch to Detections — random dots rebuild the |$\\psi$|$^{2}$ envelope."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

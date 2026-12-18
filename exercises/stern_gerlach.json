@@ -1,0 +1,219 @@
+{
+  "moduleId": "stern_gerlach",
+  "title": "Stern–Gerlach — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "On the screen Stern and Gerlach recorded",
+      "choices": [
+        "no atoms at all",
+        "three piles",
+        "two separate piles",
+        "one smear from top to bottom"
+      ],
+      "answer": 2,
+      "explain": "The atoms landed in two piles: spin +½ and spin −½.",
+      "reason": "On the screen Stern and Gerlach recorded. The other choices contradict this law or belong to a different experiment. Only one statement is the one Stern–Gerlach requires.",
+      "solution": "The required statement is: two separate piles. The atoms landed in two piles: spin $+\\frac{1}{2}$ and spin $-\\frac{1}{2}$."
+    },
+    {
+      "id": "q2",
+      "type": "selection",
+      "prompt": "The bottom picture, a filled smear, is",
+      "choices": [
+        "the oven",
+        "what a classical magnet would have done",
+        "a third spin value",
+        "the result of the experiment"
+      ],
+      "answer": 1,
+      "explain": "If the electron's magnet could point anywhere, every deflection between the extremes would show up.",
+      "reason": "The bottom picture, a filled smear, is. The other choices contradict this law or belong to a different experiment. Only one statement is the one Stern–Gerlach requires.",
+      "solution": "The required statement is: what a classical magnet would have done. If the electron's magnet could point anywhere, every deflection between the extremes would show up."
+    },
+    {
+      "id": "q3",
+      "type": "blank",
+      "prompt": "The two spin values along the magnet are $+\\frac{1}{2}$ and ____.",
+      "answer": "-1/2",
+      "accept": [
+        "-1/2",
+        "−1/2",
+        "-0.5",
+        "minus 1/2"
+      ],
+      "explain": "Only +½ and −½. Nothing lands between the piles.",
+      "reason": "The two spin values along the magnet are $+\\frac{1}{2}$ and ____. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is -1/2. Only $+\\frac{1}{2}$ and $-\\frac{1}{2}$. Nothing lands between the piles."
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. On the screen Stern and Gerlach recorded. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: three piles",
+        "The law requires: The atoms landed in two piles: spin $+\\frac{1}{2}$ and spin $-\\frac{1}{2}$.",
+        "The law requires: one smear from top to bottom",
+        "The law requires: no atoms at all"
+      ],
+      "answer": 1,
+      "explain": "The atoms landed in two piles: spin +½ and spin −½.",
+      "reason": "Harder follow-up. On the screen Stern and Gerlach recorded. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Stern–Gerlach requires.",
+      "solution": "The law requires: The atoms landed in two piles: spin $+\\frac{1}{2}$ and spin $-\\frac{1}{2}$. The atoms landed in two piles: spin $+\\frac{1}{2}$ and spin $-\\frac{1}{2}$."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Stern-Gerlach — Electron Spin?",
+      "choices": [
+        "Below $T_c$ a Type-I superconductor is not just a perfect conductor — it actively expels magnetic flux from its bulk (Meissner effect) via persistent surface screening currents.",
+        "Above an onset voltage the meniscus becomes a Taylor cone and a thin jet is drawn out.",
+        "Plotting $KE_max$ vs $\\nu$ gives a line of slope h.",
+        "Silver atoms fly between the poles of an uneven magnet."
+      ],
+      "answer": 3,
+      "explain": "Silver atoms fly between the poles of an uneven magnet.",
+      "reason": "The principle of Stern–Gerlach is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Silver atoms fly between the poles of an uneven magnet."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Stern-Gerlach — Electron Spin?",
+      "choices": [
+        "Raise voltage → shorter $\\lambda_min$ and harder, more penetrating X-rays.",
+        "Info panel shows charge time and spark frequency.",
+        "Laser raster on the drum; toner on the discharged arc; paper strip picks up the image; fuser green = bond OK.",
+        "Both screens are on the board at once."
+      ],
+      "answer": 3,
+      "explain": "Both screens are on the board at once.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: Both screens are on the board at once."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Stern-Gerlach — Electron Spin, what does “How uneven the field is” change?",
+      "choices": [
+        "Applied electric field along the channel.",
+        "Starting displacement $(v_{0} = 0)$.",
+        "Zero means the two piles sit together in the middle. A stronger gradient pushes them apart.",
+        "Dephasing — FID envelope decays as exp(-t/T2)."
+      ],
+      "answer": 2,
+      "explain": "Zero means the two piles sit together in the middle. A stronger gradient pushes them apart.",
+      "reason": "In Stern-Gerlach — Electron Spin, what does “How uneven the field is” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Stern–Gerlach requires.",
+      "solution": "The required statement is: Zero means the two piles sit together in the middle. A stronger gradient pushes them apart."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Stern-Gerlach — Electron Spin actually require?",
+      "choices": [
+        "A glow discharge relies on a cold cathode and a large cathode-fall voltage to liberate electrons; an arc's cathode spot is hot enough for thermionic emission, so it sustains high…",
+        "The atoms landed in two piles: spin $+\\frac{1}{2}$ and spin $-\\frac{1}{2}$.",
+        "The law requires: The drum is first charged, then selectively exposed by the laser, then toner develops the latent image, which is transferred to paper and finally fused.",
+        "Diamagnetic repulsion from the Meissner screening currents supports the magnet's weight only while the puck is superconducting; once T $\\ge T_c$ the field simply penetrates and there…"
+      ],
+      "answer": 1,
+      "explain": "The atoms landed in two piles: spin +½ and spin −½.",
+      "reason": "Which statement does Stern-Gerlach — Electron Spin actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Stern–Gerlach requires.",
+      "solution": "The required statement is: The atoms landed in two piles: spin $+\\frac{1}{2}$ and spin $-\\frac{1}{2}$. The atoms landed in two piles: spin $+\\frac{1}{2}$ and spin $-\\frac{1}{2}$."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Stern-Gerlach — Electron Spin?",
+      "choices": [
+        "Electrorefining cell: $Cu^{2+}$ deposits at the cathode, copper anode dissolves — Faraday's laws relate mass deposited to current and time.",
+        "Silver atoms fly through an uneven magnet.",
+        "An atom can swallow a photon, emit one on its own, or be nudged to emit a second photon that matches the first.",
+        "Finite-difference eigenvalues in a square well — compare to exact $E_{n}$."
+      ],
+      "answer": 1,
+      "explain": "Silver atoms fly through an uneven magnet.",
+      "reason": "Which description matches Stern-Gerlach — Electron Spin? The other choices contradict this law or belong to a different experiment. Only one statement is the one Stern–Gerlach requires.",
+      "solution": "The required statement is: Silver atoms fly through an uneven magnet."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Stern-Gerlach — Electron Spin make?",
+      "choices": [
+        "Absorption: a photon arrives and the electron jumps up.",
+        "If the electron's magnet could point any way, the beam would blur.",
+        "Height of the curve is |$\\psi$|; colour is the phase $arg(\\psi)$.",
+        "Where the colour vanishes is a node."
+      ],
+      "answer": 1,
+      "explain": "If the electron's magnet could point any way, the beam would blur.",
+      "reason": "The principle of Stern–Gerlach is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: If the electron's magnet could point any way, the beam would blur."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which observation belongs in the lab Stern-Gerlach — Electron Spin?",
+      "choices": [
+        "Red arrows: U fission splits to medium A.",
+        "Start with Hot solid — smooth rainbow on screen.",
+        "2D overlay: curves agree at long $\\lambda$; classical shoots up in the UV while Planck rolls over.",
+        "The top one is the experiment."
+      ],
+      "answer": 3,
+      "explain": "The top one is the experiment.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: The top one is the experiment."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which full statement fits Stern-Gerlach — Electron Spin?",
+      "choices": [
+        "The law requires: $\\partial u/\\partial t=D\\nabla^{2}u$ is parabolic.",
+        "what a classical magnet would have done",
+        "The law requires: $^{235}U$ is fissile — thermal n capture can lead to fission with ~200 MeV released.",
+        "in different 2p orbitals, with parallel spins"
+      ],
+      "answer": 1,
+      "explain": "what a classical magnet would have done",
+      "reason": "Which full statement fits Stern-Gerlach — Electron Spin? The other choices contradict this law or belong to a different experiment. Only one statement is the one Stern–Gerlach requires.",
+      "solution": "The required statement is: what a classical magnet would have done."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "Which picture fits Stern-Gerlach — Electron Spin?",
+      "choices": [
+        "Click a hydrogen spectral line to watch the electron jump down and emit a photon.",
+        "Their charges are all multiples of one quantum — let an AI discover the elementary charge e.",
+        "Schroeder-style well: superpose n=1…8, watch phasors rotate, and see Re/Im or |$\\psi$|$^{2}$.",
+        "Classically the beam would smear."
+      ],
+      "answer": 3,
+      "explain": "Classically the beam would smear.",
+      "reason": "Which picture fits Stern-Gerlach — Electron Spin? The other choices contradict this law or belong to a different experiment. Only one statement is the one Stern–Gerlach requires.",
+      "solution": "The required statement is: Classically the beam would smear."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "Which of these does the principle of Stern-Gerlach — Electron Spin require?",
+      "choices": [
+        "Just inside the surface, B decays as B(x) = $B_{0}$ e^$-x/\\lambda_L$ over the London depth $\\lambda_L$.",
+        "The atoms land in two piles: spin up and spin down, ms = $+\\frac{1}{2}$ and ms = $-\\frac{1}{2}$.",
+        "A $\\gamma$ ray deposits energy in NaI(Tl).",
+        "Classical wave theory says electron energy should grow with light intensity, any frequency should work if bright enough, and dim light needs time to accumulate energy."
+      ],
+      "answer": 1,
+      "explain": "The atoms land in two piles: spin up and spin down, ms = +½ and ms = −½.",
+      "reason": "The principle of Stern–Gerlach is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: The atoms land in two piles: spin up and spin down, ms = $+\\frac{1}{2}$ and ms = $-\\frac{1}{2}$. The atoms land in two piles: spin up and spin down, ms = $+\\frac{1}{2}$ and ms = $-\\frac{1}{2}$."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}

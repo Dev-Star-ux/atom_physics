@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Pauli Principle and Periodicity — Learn</title>
+  <style>
+    body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; color: #1e293b; background: #fff; line-height: 1.6; }
+    .learn-doc { padding: 8px 6px 28px; max-width: 700px; }
+    h1 { font-size: 1.4rem; margin: 0 0 10px; color: #0f172a; font-weight: 750; letter-spacing: -0.02em; line-height: 1.25; }
+    h2 { font-size: 0.95rem; margin: 22px 0 8px; color: #0369a1; font-weight: 700; }
+    p { margin: 0 0 10px; color: #475569; }
+    .formula { margin: 10px 0 14px; padding: 14px 16px; border-radius: 12px; background: #f0f9ff; border: 1px solid #bae6fd; font-family: ui-monospace, Consolas, monospace; font-size: 0.95rem; color: #0c4a6e; white-space: pre-wrap; }
+    .step { padding: 12px 14px; margin: 8px 0; border-left: 3px solid #38bdf8; background: #f8fafc; border-radius: 0 12px 12px 0; color: #334155; }
+    .step strong { color: #0f172a; }
+    ul { margin: 6px 0 10px 18px; color: #475569; }
+    li { margin-bottom: 4px; }
+    .tag { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: #0369a1; background: #e0f2fe; padding: 4px 10px; border-radius: 999px; margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+  <article class="learn-doc" data-module="pauli_periodicity">
+    <div class="tag">Experiment guide</div>
+    <h1>Pauli Principle and Periodicity of Atoms</h1>
+    <p>Add electrons one at a time from hydrogen to krypton. The diagram shows why the filling rules exist, and why the periodic table repeats.</p>
+
+    <h2>1. Pauli principle</h2>
+    <div class="step"><strong>One orbital, two electrons, opposite spins.</strong> An orbital is one box. It can hold an up arrow and a down arrow. Two arrows pointing the same way in one box is not a real state. That is why the second electron in an orbital always pairs with the opposite spin.</div>
+
+    <h2>2. Hund's rule</h2>
+    <div class="step"><strong>Spread out, then pair.</strong> The three 2p orbitals (and the five 3d orbitals) have the same energy. Electrons enter different boxes first, all with the same spin. Only when every box has one electron does the next electron pair up. Carbon is 2p²: two single arrows in two different boxes, not a pair in the first box.</div>
+    <div class="formula">$$C 1s^{2} 2s^{2} 2p^{2} N 1s^{2} 2s^{2} 2p^{3} O 1s^{2} 2s^{2} 2p^{4}$$</div>
+    <ul>
+      <li>Carbon: ↑ ↑ · in 2p</li>
+      <li>Nitrogen: ↑ ↑ ↑ in 2p</li>
+      <li>Oxygen: ↑↓ ↑ ↑ in 2p — the fourth 2p electron is the one that pairs</li>
+    </ul>
+
+    <h2>3. Periodicity</h2>
+    <div class="step"><strong>The outer shell repeats.</strong> Helium, neon, argon, and krypton close a shell. The next electron opens a new period and sits in a new s orbital. Lithium, sodium, and potassium each have one outer electron, so they stand in the same column. The highlighted column in the table is that repeating pattern.</div>
+
+    <h2>4. What to do in the sim</h2>
+    <div class="step"><strong>Step the atomic number.</strong> The glowing box is the newest electron. Read the two lines above the orbitals: one is the filling rule, the other is the column in the table. The three pictures underneath show the allowed arrangement next to a Hund mistake and a Pauli mistake.</div>
+    <div class="step"><strong>Chromium and copper.</strong> Those two atoms do not follow the plain Aufbau order. A half-full or full 3d shell is more stable, which is Hund's rule showing up as an exception you can still see.</div>
+  </article>
+</body>
+</html>

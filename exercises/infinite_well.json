@@ -1,0 +1,214 @@
+{
+  "moduleId": "infinite_well",
+  "title": "Infinite Square Well — Exercises",
+  "problems": [
+    {
+      "id": "q1",
+      "type": "selection",
+      "prompt": "Infinite square well energies are $E_{n} \\propto$",
+      "choices": [
+        "1/n",
+        "n",
+        "$n^{3}$",
+        "$n^{2}$"
+      ],
+      "answer": 3,
+      "explain": "Eₙ = n² π² ħ² / (2 m L²).",
+      "reason": "Infinite square well energies are $E_{n} \\propto$. The other choices contradict this law or belong to a different experiment. Only one statement is the one Infinite Square Well requires.",
+      "solution": "The required statement is: $n^{2}$. $E_{n} = n^{2} \\pi^{2} \\hbar^{2} / (2$ m $L^{2})$."
+    },
+    {
+      "id": "q2",
+      "type": "blank",
+      "prompt": "$\\psi = 0$ at the ____ of an infinite well.",
+      "answer": "walls",
+      "accept": [
+        "walls",
+        "boundaries",
+        "edges"
+      ],
+      "explain": "Boundary condition.",
+      "reason": "$\\psi = 0$ at the ____ of an infinite well. The blank is the quantity the law is missing. Naming it shows which symbol plays that role.",
+      "solution": "The missing piece is walls. Boundary condition."
+    },
+    {
+      "id": "q3",
+      "type": "calculation",
+      "prompt": "$E_{2} / E_{1}$ for the infinite well equals?",
+      "answer": 4,
+      "tolerance": 0.01,
+      "unit": "",
+      "explain": "(2/1)² = 4.",
+      "reason": "$E_{2} / E_{1}$ for the infinite well equals. Substitute the given values into the law and keep the sign and the unit, instead of guessing a plausible size.",
+      "solution": "Start from the law and substitute. $(2/1)^{2} = 4.$"
+    },
+    {
+      "id": "q-hard",
+      "type": "selection",
+      "hard": true,
+      "prompt": "Harder follow-up. Infinite square well energies are $E_{n} \\propto$. Which statement is the one the law actually requires?",
+      "choices": [
+        "The law requires: $n^{3}$",
+        "The law requires: 1/n",
+        "The law requires: n",
+        "The law requires: $E_{n} = n^{2} \\pi^{2} \\hbar^{2} / (2$ m $L^{2})$."
+      ],
+      "answer": 3,
+      "explain": "Eₙ = n² π² ħ² / (2 m L²).",
+      "reason": "Harder follow-up. Infinite square well energies are $E_{n} \\propto$. Which statement is the one the law actually requires? The other choices contradict this law or belong to a different experiment. Only one statement is the one Infinite Square Well requires.",
+      "solution": "The law requires: $E_{n} = n^{2} \\pi^{2} \\hbar^{2} / (2$ m $L^{2})$. $E_{n} = n^{2} \\pi^{2} \\hbar^{2} / (2$ m $L^{2})$."
+    },
+    {
+      "id": "q-x1",
+      "type": "selection",
+      "prompt": "Which statement is part of the principle of Infinite Square Well?",
+      "choices": [
+        "In a PWR the water that touches the fuel stays in a closed loop and never mixes with the steam that spins the turbine.",
+        "A nuclear power plant does not burn fuel like coal.",
+        "Ionising alphas leave white droplet trails.",
+        "A particle between infinite walls has standing-wave eigenstates $\\psi_n \\propto sin(n\\pi x/a)$."
+      ],
+      "answer": 3,
+      "explain": "A particle between infinite walls has standing-wave eigenstates ψ_n ∝ sin(nπx/a).",
+      "reason": "The principle of Infinite Square Well is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: A particle between infinite walls has standing-wave eigenstates $\\psi_n \\propto sin(n\\pi x/a)$."
+    },
+    {
+      "id": "q-x2",
+      "type": "selection",
+      "prompt": "What should you watch in Infinite Square Well?",
+      "choices": [
+        "The bottom card follows the field slider.",
+        "A 1+2 superposition breathes as relative phase evolves.",
+        "Widen d → fringes squeeze; raise $\\lambda$ → fringes spread.",
+        "3D: detector glows when constructive."
+      ],
+      "answer": 1,
+      "explain": "A 1+2 superposition breathes as relative phase evolves.",
+      "reason": "The point is what the laboratory is built to show. The other observations belong to different experiments.",
+      "solution": "The required statement is: A 1+2 superposition breathes as relative phase evolves."
+    },
+    {
+      "id": "q-x3",
+      "type": "selection",
+      "prompt": "In Infinite Square Well, what does “Select eigenstate n” change?",
+      "choices": [
+        "X-band $\\approx 9.5$ GHz — sets resonance field via $h\\nu = g\\mu_BB$.",
+        "Sets a single energy eigenstate (clears other amplitudes).",
+        "About 1 tesla is a strong laboratory magnet. The drawing stretches the split so the three colours separate.",
+        "Scattering angle measured from the surface."
+      ],
+      "answer": 1,
+      "explain": "Sets a single energy eigenstate (clears other amplitudes).",
+      "reason": "In Infinite Square Well, what does “Select eigenstate n” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Infinite Square Well requires.",
+      "solution": "The required statement is: Sets a single energy eigenstate (clears other amplitudes)."
+    },
+    {
+      "id": "q-x4",
+      "type": "selection",
+      "prompt": "Which statement does Infinite Square Well actually require?",
+      "choices": [
+        "decreases exponentially with width",
+        "The law requires: $E_{n} = n^{2} \\pi^{2} \\hbar^{2} / (2$ m $L^{2})$.",
+        "The law requires: The curve peaks near $A\\approx56$ — most stable per nucleon.",
+        "$\\lambda =$ decay constant; $T\\frac{1}{2} = ln2/\\lambda$."
+      ],
+      "answer": 1,
+      "explain": "The law requires: Eₙ = n² π² ħ² / (2 m L²).",
+      "reason": "Which statement does Infinite Square Well actually require? The other choices contradict this law or belong to a different experiment. Only one statement is the one Infinite Square Well requires.",
+      "solution": "The law requires: $E_{n} = n^{2} \\pi^{2} \\hbar^{2} / (2$ m $L^{2})$. The law requires: $E_{n} = n^{2} \\pi^{2} \\hbar^{2} / (2$ m $L^{2})$."
+    },
+    {
+      "id": "q-x5",
+      "type": "selection",
+      "prompt": "Which description matches Infinite Square Well?",
+      "choices": [
+        "Light arrives as photons E = $h\\nu$.",
+        "$2\\times2$ matrix eigenvectors + string modes $sin(n\\pi x/L)$.",
+        "Schroeder-style well: superpose n=1…8, watch phasors rotate, and see Re/Im or |$\\psi$|$^{2}$.",
+        "Short-lived excited states have broad spectral lines."
+      ],
+      "answer": 2,
+      "explain": "Schroeder-style well: superpose n=1…8, watch phasors rotate, and see Re/Im or |ψ|².",
+      "reason": "Which description matches Infinite Square Well? The other choices contradict this law or belong to a different experiment. Only one statement is the one Infinite Square Well requires.",
+      "solution": "The required statement is: Schroeder-style well: superpose n=1…8, watch phasors rotate, and see Re/Im or |$\\psi$|$^{2}$."
+    },
+    {
+      "id": "q-x6",
+      "type": "selection",
+      "prompt": "How does Infinite Square Well use the measured law?",
+      "choices": [
+        "Born's rule says the hit density follows |$\\psi$|$^{2} \\propto exp(-x^{2}/\\sigma^{2})$.",
+        "The AI tries temperatures and minimises relative error vs noisy $u(\\lambda)$ measurements.",
+        "Each level energy depends on the box width: $E_n = n^{2}\\pi^{2}\\hbar^{2}/(2ma^{2})$.",
+        "Compton's formula is linear in $(1-cos \\theta)$ with slope $\\lambda_C$."
+      ],
+      "answer": 2,
+      "explain": "Each level energy depends on the box width: E_n = n²π²ℏ²/(2ma²).",
+      "reason": "How does Infinite Square Well use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Infinite Square Well requires.",
+      "solution": "The required statement is: Each level energy depends on the box width: $E_n = n^{2}\\pi^{2}\\hbar^{2}/(2ma^{2})$. Each level energy depends on the box width: $E_n = n^{2}\\pi^{2}\\hbar^{2}/(2ma^{2})$."
+    },
+    {
+      "id": "q-x7",
+      "type": "selection",
+      "prompt": "Which detail is true in Infinite Square Well?",
+      "choices": [
+        "Turns used steam back into water and dumps leftover heat. Then the water can be boiled again.",
+        "V = $\\infty$ outside — $\\psi$ must be zero at both walls.",
+        "Net nuclear magnetisation — precesses and relaxes.",
+        "Collects the amplified electron pulse — one photon became $\\delta^N$ electrons."
+      ],
+      "answer": 1,
+      "explain": "V = ∞ outside — ψ must be zero at both walls.",
+      "reason": "Which detail is true in Infinite Square Well? The other choices contradict this law or belong to a different experiment. Only one statement is the one Infinite Square Well requires.",
+      "solution": "The required statement is: V = $\\infty$ outside — $\\psi$ must be zero at both walls."
+    },
+    {
+      "id": "q-x8",
+      "type": "selection",
+      "prompt": "Which claim does the principle of Infinite Square Well make?",
+      "choices": [
+        "Below the threshold frequency $\\nu_{0} =$ W/h, no electrons emerge regardless of intensity.",
+        "High-purity germanium (~0.2%) resolves close lines but needs cryogenic cooling to keep leakage noise low.",
+        "Any state is a superposition of these; each amplitude rotates in the complex plane at a rate $\\propto E_n \\propto n^{2}$ — the picture used in Schroeder’s Quantum Square Well.",
+        "The same tip physics appears in lightning rods and ESP corona wires."
+      ],
+      "answer": 2,
+      "explain": "Any state is a superposition of these; each amplitude rotates in the complex plane at a rate ∝ E_n ∝ n² — the picture used in Schroeder’s Quantum Square Well.",
+      "reason": "The principle of Infinite Square Well is easy to mix up with a nearby law. This asks which sentence is the one this experiment actually uses.",
+      "solution": "The required statement is: Any state is a superposition of these; each amplitude rotates in the complex plane at a rate $\\propto E_n \\propto n^{2}$ — the picture used in Schroeder’s Quantum Square Well. Any state is a superposition of these; each amplitude rotates in the complex plane at a rate $\\propto E_n \\propto n^{2}$ — the picture used in Schroeder’s Quantum Square Well."
+    },
+    {
+      "id": "q-x9",
+      "type": "selection",
+      "prompt": "In Infinite Square Well, what does “Box width a” change?",
+      "choices": [
+        "Cells with radioactive isotopes are tinted. Gold = full decay series in this app (easiest to find U, Pu, Th, Ra).",
+        "Width of the infinite square well.",
+        "How many PDE steps run per frame.",
+        "Electrons emitted per impact at each dynode."
+      ],
+      "answer": 1,
+      "explain": "Width of the infinite square well.",
+      "reason": "In Infinite Square Well, what does “Box width a” change? The other choices contradict this law or belong to a different experiment. Only one statement is the one Infinite Square Well requires.",
+      "solution": "The required statement is: Width of the infinite square well."
+    },
+    {
+      "id": "q-x10",
+      "type": "selection",
+      "prompt": "How does Infinite Square Well use the measured law?",
+      "choices": [
+        "PMT gain grows as $\\delta$ raised to the number of dynodes.",
+        "Each spectral line wavelength is fixed by the Rydberg formula with one unknown scale factor $R_H$.",
+        "The AI scores candidate a values against noisy $E_n$ measurements.",
+        "Energies in a box scale as $E_n \\propto n^{2}/a^{2}$."
+      ],
+      "answer": 2,
+      "explain": "The AI scores candidate a values against noisy E_n measurements.",
+      "reason": "How does Infinite Square Well use the measured law? The other choices contradict this law or belong to a different experiment. Only one statement is the one Infinite Square Well requires.",
+      "solution": "The required statement is: The AI scores candidate a values against noisy $E_n$ measurements."
+    }
+  ],
+  "choiceOrder": "shuffled-v1",
+  "extraSet": "ten-v1"
+}
